@@ -50,12 +50,22 @@
       "living": false,
       "rating": "Family",
       "died": {
-        "place": "Seattle, Washington",
-        "rating": "Family"
+        "date": "6 Jan 2018",
+        "place": "Washington State (memorial at Crossroads Bible Church, Bellevue); family says Seattle",
+        "rating": "Probable",
+        "source": "legacy.com obituary pid=187852726 (snippet only)"
       },
       "candidates": [
-        "C1 probably ruled out (round 3)"
-      ]
+        "C1 linked round 7; daughters conflict unresolved"
+      ],
+      "occupation": {
+        "value": "nurse",
+        "rating": "Family"
+      },
+      "early_life": {
+        "value": "first half of her life in southern California; Hollywood High School",
+        "rating": "Probable, same source"
+      }
     },
     {
       "id": "P4",

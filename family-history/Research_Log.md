@@ -64,3 +64,12 @@ New FAMILY MEMORY: Jay lived near Bellevue, Washington.
 Search: Jay Gordon obituary Bellevue 2026: not found. Namesakes only (Gordon John Richards of Bellevue, d. Apr 2026; Vaughn "Jay" Gordon, d. 2015, Des Moines WA). Not linked. A recent notice may not be indexed yet.
 
 Re-opening C1 (Martha Gordon, d. 6 Jan 2018, memorial in Bellevue, husband John): Jay living near Bellevue and Martha dying in the Seattle area make C1 worth checking again. Against it: the snippet names two daughters and no sons. INFERENCE only: the "daughters" could be daughters-in-law or the snippet could be incomplete. Status stays Uncertain until the user reads the page or a Washington death index entry is found.
+
+## Round 7 (12 Dec 2026)
+New FAMILY MEMORY: Martha died in 2018 and was a nurse.
+
+Ruling on C1: now linked to P3, rated Probable. Matches: first name and surname, died 2018 (notice: 6 Jan 2018), Washington resident with memorial in Bellevue (Jay lived near Bellevue; family says she died in Seattle), husband John, grew up in southern California, guestbook signed by a friend from nursing school (family: she was a nurse).
+Conflict to resolve: the snippet mentions two daughters and no sons. Not explained. INFERENCE: daughters-in-law, or an incomplete snippet.
+Still needed: the full notice (user to open; legacy.com blocked here), and a record for her birth date and maiden name.
+
+Search: details-only search for the notice text: not found.
