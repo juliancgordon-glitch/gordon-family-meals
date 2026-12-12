@@ -69,15 +69,45 @@
     },
     {
       "id": "P6",
-      "name": "Margaret Congdon",
+      "name": "Margaret Woolridge (formerly Congdon, Leon; born Hall?)",
       "relation": "maternal grandmother",
-      "living": "unknown",
+      "living": false,
       "rating": "Family",
       "places": [
-        "Ballarat"
+        "Ballarat",
+        "Clunes"
       ],
       "candidates": [
-        "C2 in Research_Log round 2 (Uncertain)"
+        "C2 confirmed by family, round 4"
+      ],
+      "died": {
+        "date": "17 Sep 2016",
+        "place": "Ballarat Base Hospital, Victoria",
+        "age": 87,
+        "rating": "Probable",
+        "source": "Ballarat Courier death notice guestbook, legacy.com id 181457450 (snippet)"
+      },
+      "born": {
+        "year": "about 1928-1929",
+        "rating": "INFERENCE from age at death"
+      },
+      "maiden_name": {
+        "value": "Hall",
+        "rating": "Uncertain (INFERENCE from notice heading)"
+      },
+      "spouses": [
+        {
+          "name": "John Congdon",
+          "rating": "Family"
+        },
+        {
+          "name": "Leon (first name unknown)",
+          "rating": "Uncertain"
+        },
+        {
+          "name": "Ken Woolridge",
+          "rating": "Probable"
+        }
       ]
     },
     {

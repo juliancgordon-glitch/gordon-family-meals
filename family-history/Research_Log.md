@@ -39,3 +39,11 @@ Ruling on C1 (Martha Gordon, d. 2018, Bellevue WA): probably NOT our Martha. Her
 Searches:
 1. "John Gordon" Renmark citrus avocado grower: not found. Results were other Renmark growers and a Gordon Kimball of Santa Paula, California (different man).
 2. Gordon Renmark Riverland obituary: not found. One lead: a "Gordon Orchards" Facebook page, location and owners not checked. Not linked; may concern living people, so not followed up.
+
+## Round 4 (12 Dec 2026)
+Ruling on C2: the user confirms the Margaret Woolridge notice is their grandmother Margaret (she lived in Clunes). C2 now linked to P6.
+Rating: Probable (death notice match on first name, Congdon, Ballarat area and Clunes, plus family confirmation; notice itself seen only as a search snippet, not opened).
+Facts from the notice (snippet): died 17 Sep 2016 at Ballarat Base Hospital, aged 87; late of Clunes; wife of the late Ken (Woolridge); notice headed "(CONGDON, LEON, HALL) WOOLRIDGE".
+INFERENCE: born about 1928-1929; Hall probably her maiden name; Congdon and Leon earlier married names. Not yet shown by a record.
+
+Search: Congdon + Hall marriage Ballarat 1940s-1950s: not found on the open web. Next: Victorian BDM marriage index, John Congdon and Margaret Hall, about 1945-1955 (check the index's current end year).
