@@ -40,32 +40,72 @@
           "value": "near San Diego, California, before the 1970s",
           "rating": "Family"
         }
+      ],
+      "events": [
+        {
+          "value": "decorated Navy pilot in WWII; met Martha at Pensacola",
+          "rating": "Probable",
+          "source": "Bainbridge Review obituary, 26 Nov 2008 (snippet)"
+        },
+        {
+          "value": "avocado farm in San Diego County about 20 years after the war",
+          "rating": "Probable",
+          "source": "Bainbridge Review obituary, 26 Nov 2008 (snippet)"
+        }
       ]
     },
     {
       "id": "P3",
-      "name": "Martha Gordon",
-      "maiden_name": "Capps (user not sure)",
+      "name": "Martha Siefkin Gordon",
+      "maiden_name": {
+        "value": "Siefkin",
+        "rating": "Probable",
+        "source": "Bainbridge Review obituary, 26 Nov 2008 (snippet)",
+        "family_memory_earlier": "Capps"
+      },
       "relation": "paternal grandmother",
       "living": false,
       "rating": "Family",
       "died": {
-        "date": "6 Jan 2018",
-        "place": "Washington State (memorial at Crossroads Bible Church, Bellevue); family says Seattle",
+        "date": "26 Nov 2008",
+        "place": "Bainbridge Island, Washington",
+        "age": 86,
         "rating": "Probable",
-        "source": "legacy.com obituary pid=187852726 (snippet only)"
+        "source": "Bainbridge Review obituary, 26 Nov 2008 (snippet)"
       },
-      "candidates": [
-        "C1 linked round 7; daughters conflict unresolved"
+      "born": {
+        "year": 1922,
+        "place": "Wichita, Kansas",
+        "rating": "Probable",
+        "source": "Bainbridge Review obituary, 26 Nov 2008 (snippet)"
+      },
+      "events": [
+        {
+          "value": "grew up in Glencoe, Illinois; Swarthmore; AB University of Chicago 1943",
+          "rating": "Probable"
+        },
+        {
+          "value": "WWII WAVES, taught celestial navigation at NAS Pensacola; met John there",
+          "rating": "Probable"
+        },
+        {
+          "value": "about 20 years on an avocado farm in San Diego County, raising five sons",
+          "rating": "Probable"
+        },
+        {
+          "value": "high school librarian in Adelaide and Renmark; social work studies at Flinders University",
+          "rating": "Probable"
+        },
+        {
+          "value": "divorced 1980; Chicago; retired to Colorado 1993; Bainbridge Island 2000",
+          "rating": "Probable",
+          "source": "UChicago Magazine Oct 1998 and obituary"
+        }
       ],
-      "occupation": {
-        "value": "nurse",
-        "rating": "Family"
-      },
-      "early_life": {
-        "value": "first half of her life in southern California; Hollywood High School",
-        "rating": "Probable, same source"
-      }
+      "family_memory": [
+        "died 2018 and was a nurse (not supported; see rulings_round8)",
+        "holidays near Old Mission, Michigan; family beach properties there"
+      ]
     },
     {
       "id": "P4",
@@ -154,6 +194,26 @@
       "relation": "paternal uncle",
       "living": false,
       "rating": "Family"
+    },
+    {
+      "id": "P12",
+      "name": "Forest Siefkin",
+      "relation": "possible father of Martha",
+      "living": false,
+      "rating": "Uncertain",
+      "notes": "of Glencoe, Ill.; vice president and general counsel, International Harvester; brother of George Siefkin (1895-1954) of Wichita. INFERENCE only.",
+      "source": "Find a Grave 50403770"
+    },
+    {
+      "id": "P13",
+      "name": "George Siefkin",
+      "born": 1895,
+      "died": 1954,
+      "relation": "possible great-uncle",
+      "living": false,
+      "rating": "Uncertain",
+      "notes": "Wichita lawyer; founder of Stearman Airplane Co.; general counsel, Boeing Wichita",
+      "source": "Find a Grave 50403770"
     }
   ],
   "relationships": [

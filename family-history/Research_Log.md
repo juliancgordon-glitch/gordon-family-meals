@@ -73,3 +73,15 @@ Conflict to resolve: the snippet mentions two daughters and no sons. Not explain
 Still needed: the full notice (user to open; legacy.com blocked here), and a record for her birth date and maiden name.
 
 Search: details-only search for the notice text: not found.
+
+## Round 8 (12 Dec 2026)
+New FAMILY MEMORY: Martha's maiden name may be Siefkin (spelling uncertain). Ties to Michigan; family holidays near Old Mission (Old Mission Peninsula, Traverse City); family owned several beach properties there.
+
+Searches:
+1. Siefkin Old Mission Peninsula: not found.
+2. "Martha Siefkin" Gordon: found C3.
+   - Bainbridge Review obituary, https://www.bainbridgereview.com/2008/11/26/martha-gordon/ (snippets only; site blocked here). Martha Siefkin Gordon of Bainbridge Island died 26 Nov (2008) at Island Health & Rehabilitation, aged 86. Born Wichita, Kansas, 1922; grew up in Glencoe, Illinois; Swarthmore, then philosophy degree, University of Chicago. WWII: in the WAVES, taught celestial navigation to naval air cadets at NAS Pensacola, where she met her husband John, "a decorated Navy pilot". After the war they moved to California and for 20 years raised five sons on an avocado farm in San Diego County. High school librarian in Adelaide and Renmark, South Australia; later studied social work at Flinders University. Moved to Bainbridge Island in 2000 to be near family. Memorial 3 Jan, Eagle Harbor Congregational Church.
+   - University of Chicago Magazine, Oct 1998 alumni note, https://magazine.uchicago.edu/9810/html/news40.htm (snippet): Martha (Siefkin) Gordon, AB'43; divorced 1980, returned to Chicago to work; retired to Colorado 1993.
+   See Working/rulings_round8.md.
+3. Siefkin Glencoe Wichita: Find a Grave, George Siefkin (1895-1954), https://www.findagrave.com/memorial/50403770/george-siefkin : founder of the Stearman Airplane Co., general counsel for Boeing's Wichita division, came to Wichita 1917, died there 1954. His obituary (quoted on the memorial) names a brother Forest, of Glencoe, Ill., vice president and general counsel of International Harvester.
+   INFERENCE (Uncertain): Forest Siefkin of Glencoe is Martha's father (she was born in Wichita and grew up in Glencoe), and George her uncle. Not yet shown by any record naming her parents. Note the user's father is also named Forest.
