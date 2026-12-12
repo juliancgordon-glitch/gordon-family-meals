@@ -34,7 +34,13 @@
       "occupation": {
         "value": "citrus and avocado grower near Renmark, South Australia",
         "rating": "Family"
-      }
+      },
+      "places": [
+        {
+          "value": "near San Diego, California, before the 1970s",
+          "rating": "Family"
+        }
+      ]
     },
     {
       "id": "P3",
@@ -93,7 +99,8 @@
       },
       "maiden_name": {
         "value": "Hall",
-        "rating": "Uncertain (INFERENCE from notice heading)"
+        "rating": "Probable",
+        "source": "notice heading plus family"
       },
       "spouses": [
         {
@@ -111,10 +118,31 @@
       ]
     },
     {
-      "id": "P7",
-      "name": "four sons besides Forest",
-      "relation": "paternal uncles",
-      "living": "one recently died, three living",
+      "id": "P8",
+      "name": "Bruce",
+      "relation": "paternal uncle",
+      "living": true,
+      "rating": "Family"
+    },
+    {
+      "id": "P9",
+      "name": "Hector",
+      "relation": "paternal uncle",
+      "living": true,
+      "rating": "Family"
+    },
+    {
+      "id": "P10",
+      "name": "Scott",
+      "relation": "paternal uncle",
+      "living": true,
+      "rating": "Family"
+    },
+    {
+      "id": "P11",
+      "name": "Jay",
+      "relation": "paternal uncle",
+      "living": false,
       "rating": "Family"
     }
   ],
@@ -126,7 +154,12 @@
         "P2",
         "P3"
       ],
-      "siblings_note": "Forest is one of five brothers (Family)"
+      "siblings": [
+        "P8",
+        "P9",
+        "P10",
+        "P11"
+      ]
     },
     {
       "type": "parents",

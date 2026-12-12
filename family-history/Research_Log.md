@@ -47,3 +47,13 @@ Facts from the notice (snippet): died 17 Sep 2016 at Ballarat Base Hospital, age
 INFERENCE: born about 1928-1929; Hall probably her maiden name; Congdon and Leon earlier married names. Not yet shown by a record.
 
 Search: Congdon + Hall marriage Ballarat 1940s-1950s: not found on the open web. Next: Victorian BDM marriage index, John Congdon and Margaret Hall, about 1945-1955 (check the index's current end year).
+
+## Round 5 (12 Dec 2026)
+New FAMILY MEMORY from the user:
+- Margaret's maiden name was Hall (agrees with the notice heading; maiden name now Probable).
+- The Gordons lived near San Diego before the move to South Australia.
+- Father's brothers: Bruce, Hector, Scott (living; first names only, not searched) and Jay (recently died).
+
+Searches:
+1. Jay Gordon obituary 2026 (Renmark, Riverland, San Diego): not found. Namesakes: Jay C. Gordon (Texas, d. Jan 2026, brother Herman), Dr Jay T. Gordon (Texas, d. Jan 2026), Roger Gordon (San Diego, 1948-2026, brother Bruce but no Jay, Hector or Scott). None linked.
+2. Gordon death notice, Murray Pioneer / Riverland: not found. Riverland Funerals posts notices on its website and in the Murray Pioneer, Loxton News, River News and Advertiser; worth checking once Jay's death date and place are known.
