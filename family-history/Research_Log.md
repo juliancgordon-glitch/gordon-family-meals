@@ -57,3 +57,10 @@ New FAMILY MEMORY from the user:
 Searches:
 1. Jay Gordon obituary 2026 (Renmark, Riverland, San Diego): not found. Namesakes: Jay C. Gordon (Texas, d. Jan 2026, brother Herman), Dr Jay T. Gordon (Texas, d. Jan 2026), Roger Gordon (San Diego, 1948-2026, brother Bruce but no Jay, Hector or Scott). None linked.
 2. Gordon death notice, Murray Pioneer / Riverland: not found. Riverland Funerals posts notices on its website and in the Murray Pioneer, Loxton News, River News and Advertiser; worth checking once Jay's death date and place are known.
+
+## Round 6 (12 Dec 2026)
+New FAMILY MEMORY: Jay lived near Bellevue, Washington.
+
+Search: Jay Gordon obituary Bellevue 2026: not found. Namesakes only (Gordon John Richards of Bellevue, d. Apr 2026; Vaughn "Jay" Gordon, d. 2015, Des Moines WA). Not linked. A recent notice may not be indexed yet.
+
+Re-opening C1 (Martha Gordon, d. 6 Jan 2018, memorial in Bellevue, husband John): Jay living near Bellevue and Martha dying in the Seattle area make C1 worth checking again. Against it: the snippet names two daughters and no sons. INFERENCE only: the "daughters" could be daughters-in-law or the snippet could be incomplete. Status stays Uncertain until the user reads the page or a Washington death index entry is found.
