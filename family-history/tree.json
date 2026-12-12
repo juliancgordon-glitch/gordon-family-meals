@@ -197,12 +197,44 @@
     },
     {
       "id": "P12",
-      "name": "Forest Siefkin",
+      "name": "Forest DeWitt Siefkin",
       "relation": "possible father of Martha",
       "living": false,
-      "rating": "Uncertain",
+      "rating": "Uncertain (as Martha's father); facts about him Probable",
       "notes": "of Glencoe, Ill.; vice president and general counsel, International Harvester; brother of George Siefkin (1895-1954) of Wichita. INFERENCE only.",
-      "source": "Find a Grave 50403770"
+      "source": "Find a Grave 50403770",
+      "born": {
+        "date": "20 Dec 1891",
+        "rating": "Probable",
+        "source": "Prabook; Find a Grave 50403770"
+      },
+      "died": {
+        "date": "30 Jan 1964",
+        "age": 72,
+        "rating": "Probable",
+        "source": "Wikipedia citing Chicago Tribune 31 Jan 1964"
+      },
+      "events": [
+        {
+          "value": "JD University of Chicago 1919",
+          "rating": "Probable"
+        },
+        {
+          "value": "International Harvester from 1929; general attorney 1931-44; vice president and general counsel 1946-57",
+          "rating": "Probable"
+        },
+        {
+          "value": "Glencoe village trustee 1933-35, then village president",
+          "rating": "Probable"
+        },
+        {
+          "value": "appointed to the federal tax court by President Coolidge, served two years",
+          "rating": "Probable"
+        }
+      ],
+      "family_memory": [
+        "stories about International Harvester"
+      ]
     },
     {
       "id": "P13",
@@ -214,6 +246,26 @@
       "rating": "Uncertain",
       "notes": "Wichita lawyer; founder of Stearman Airplane Co.; general counsel, Boeing Wichita",
       "source": "Find a Grave 50403770"
+    },
+    {
+      "id": "P14",
+      "name": "Dedrick (Didrick) R. Siefkin",
+      "born": 1861,
+      "died": 1937,
+      "relation": "possible great-great-grandfather",
+      "living": false,
+      "rating": "Uncertain",
+      "source": "Find a Grave 50403770 family links"
+    },
+    {
+      "id": "P15",
+      "name": "Sarah E. LieVan Siefkin",
+      "born": 1863,
+      "died": 1930,
+      "relation": "possible great-great-grandmother",
+      "living": false,
+      "rating": "Uncertain",
+      "source": "Find a Grave 50403770 family links"
     }
   ],
   "relationships": [
@@ -238,6 +290,33 @@
         "P5",
         "P6"
       ]
+    },
+    {
+      "type": "parents",
+      "child": "P3",
+      "parents": [
+        "P12"
+      ],
+      "rating": "Uncertain"
+    },
+    {
+      "type": "parents",
+      "child": "P12",
+      "parents": [
+        "P14",
+        "P15"
+      ],
+      "rating": "Probable",
+      "note": "per Find a Grave family links"
+    },
+    {
+      "type": "parents",
+      "child": "P13",
+      "parents": [
+        "P14",
+        "P15"
+      ],
+      "rating": "Probable"
     }
   ]
 }

@@ -85,3 +85,18 @@ Searches:
    See Working/rulings_round8.md.
 3. Siefkin Glencoe Wichita: Find a Grave, George Siefkin (1895-1954), https://www.findagrave.com/memorial/50403770/george-siefkin : founder of the Stearman Airplane Co., general counsel for Boeing's Wichita division, came to Wichita 1917, died there 1954. His obituary (quoted on the memorial) names a brother Forest, of Glencoe, Ill., vice president and general counsel of International Harvester.
    INFERENCE (Uncertain): Forest Siefkin of Glencoe is Martha's father (she was born in Wichita and grew up in Glencoe), and George her uncle. Not yet shown by any record naming her parents. Note the user's father is also named Forest.
+
+## Round 9 (12 Dec 2026)
+FAMILY MEMORY: user confirms the Martha Siefkin Gordon obituary is their grandmother, and remembers family stories about International Harvester (supports the Forest Siefkin link).
+
+Searches:
+1. 1930/1940 census, Siefkin household in Glencoe: NOT FOUND on the open web. Census indexes are on FamilySearch (free with login) and Ancestry; neither reachable from this session. User to search.
+2. Forest Siefkin:
+   - Wikipedia "Forest D. Siefkin" (snippet; page blocked here): born 1891, died 30 Jan 1964 aged 72; joined International Harvester legal department 1929; general attorney 1931-44; vice president and general counsel 1946-57; retired 1957, director until 1959; president of the village of Glencoe; earlier appointed to the US Board of Tax Appeals/Tax Court by Coolidge, served two years. Cites Chicago Tribune, "F. D. Siefkin, Ex-Harvester Director, Dies", 31 Jan 1964.
+   - Prabook, Forest De Witt Siefkin (snippet): born 20 Dec 1891, died 30 Jan 1964; JD University of Chicago 1919; Glencoe village trustee 1933-35, then president; Glencoe Union Church.
+   - Find a Grave, George Siefkin (1895-1954), family links (snippet): parents Dedrick (Didrick) R. Siefkin 1861-1937 and Sarah E. LieVan Siefkin 1863-1930; siblings include Forest DeWitt Siefkin 1891-1964; six children in all. Also lists a Dora Tyner Siefkin 1891-1976 (Wichita); whose wife she was is NOT stated. Not linked.
+   - Sources disagree slightly on dates of Forest's Glencoe presidency (1935-40 vs to 1949).
+3. Siefkin + Old Mission / Traverse City: not found.
+
+INFERENCE (now stronger, still Uncertain): Forest moved from Wichita to the Chicago area by 1929 (International Harvester), which fits Martha being born in Wichita in 1922 and growing up in Glencoe. Needs a census or birth record naming Martha as his daughter.
+Wife of Forest: unknown.
