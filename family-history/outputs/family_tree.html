@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gordon and Congdon family tree</title>
+<meta name="claude:search" content="An interactive family tree drawn bottom-up, youngest at the bottom, with the father's line on the left and the mother's on the right. Each box shows how well the facts are supported, and opening a box lists its sources. Below the tree is the family story so far, written from the records, with family memories set beside what the records say.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f4ee,#121a15);--ink:light-dark(#18211b,#e9eee9);--mut:light-dark(#56615a,#a5b2a9);--card:light-dark(#ffffff,#1b2620);--line:light-dark(#c9cfc6,#3a4a40);--grove:#23402f;--gold:#e0a526;--goldink:light-dark(#8a5d00,#f0c25a);--fam:light-dark(#fff6df,#2a2416)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Spectral,Georgia,serif;line-height:1.05;margin:0}
+h1{font-size:clamp(32px,5vw,52px)}
+h2{font-size:clamp(26px,3.4vw,36px);margin-bottom:14px}
+h3{font-size:21px;margin:26px 0 8px}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--grove);color:#f4f1e6}
+header p{max-width:62ch;margin:12px 0 0;color:#d6dfd4}
+.key{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:14px;color:#d6dfd4}
+.key span{display:inline-flex;align-items:center;gap:8px}
+.key i{display:inline-block;width:26px;height:16px;border-radius:4px;background:#fff}
+.tree{background:var(--grove);padding-top:0}
+.sides{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(10px,2vw,28px)}
+.side h2{color:#f4f1e6;font-size:clamp(20px,2.6vw,28px);margin-bottom:6px}
+.side>p{color:#bccbbf;margin:0 0 14px;font-size:14px}
+.gen{display:flex;flex-direction:column;align-items:center;gap:8px;position:relative;padding-bottom:22px}
+.gen:not(:last-child)::after{content:"";position:absolute;bottom:2px;left:50%;width:2px;height:18px;background:#7c9784}
+.empty{color:#9fb3a5;font-size:14px;border:1px dashed #5d7866;border-radius:10px;padding:10px 14px;text-align:center;width:100%;max-width:420px}
+.couple{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;width:100%;max-width:520px}
+.couple.one{grid-template-columns:minmax(0,1fr);max-width:260px}
+button.p{font:inherit;text-align:left;color:var(--ink);background:var(--card);border:2px solid var(--ink);border-radius:10px;padding:10px 12px;min-height:44px;cursor:pointer;width:100%}
+button.p:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button.p b{display:block;font-family:Spectral,Georgia,serif;font-size:17px;line-height:1.15}
+button.p small{display:block;color:var(--mut);font-size:13px;margin-top:3px}
+button.p em{display:inline-block;font-style:normal;font-size:13px;margin-top:6px;padding:1px 8px;border-radius:99px;background:var(--bg)}
+.r-Probable{border-style:solid}
+.r-Uncertain{border-style:dashed!important;border-color:var(--mut)!important}
+.r-Family{border-style:dotted!important;border-color:var(--goldink)!important;background:var(--fam)!important}
+.r-Confirmed{border-width:3px!important}
+.sibs{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:100%}
+.sibs button.p{width:auto;padding:8px 12px}
+.sibs button.p b{font-size:15px}
+.sibs button.p small{display:none}
+.lead button.p{box-shadow:0 0 0 3px var(--gold)}
+.you{display:flex;justify-content:center;padding-top:8px}
+.you .couple{max-width:260px}
+.counts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;color:#f4f1e6}
+.counts div{font-size:14px;color:#bccbbf}
+.counts strong{display:block;font:700 30px/1 Spectral,Georgia,serif;color:var(--gold)}
+dialog{border:0;border-radius:14px;padding:0;max-width:min(640px,92vw);width:100%;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgb(0 0 0 / .55)}
+.dlg{padding:22px}
+.dlg h3{margin-top:0;font-size:26px}
+.dlg ul{padding-left:18px}
+.dlg li{margin-bottom:8px}
+.tag{font-size:13px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);margin-left:6px;white-space:nowrap}
+.close{font:inherit;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;float:right}
+.memo{background:var(--fam);border-left:4px solid var(--gold);padding:12px 16px;border-radius:6px;margin:14px 0}
+.memo p{margin:4px 0}
+.memo .rec{border-top:1px solid var(--line);margin-top:10px;padding-top:8px}
+.story{max-width:760px}
+.story p{max-width:68ch}
+.note{color:var(--mut);font-size:14px}
+.open li{margin-bottom:6px}
+.scroll{display:flex;gap:18px;overflow-x:auto;padding-bottom:4px;font-size:15px}
+.scroll a{flex:none;min-height:44px;display:inline-flex;align-items:center}
+ol.src li{margin-bottom:6px;overflow-wrap:anywhere}
+@media(max-width:640px){.sides{grid-template-columns:minmax(0,1fr)}.couple{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<h1>The Gordons and the Congdons</h1>
+<p>Five sons on an avocado farm near San Diego, a move to the Riverland, and a family that ran from Wichita to Glencoe on one side and to Clunes on the other. Youngest at the bottom; your father's family on the left, your mother's on the right. Open any box for its sources.</p>
+<div class="key">
+<span><i style="border:2px solid #18211b"></i>Probable: a notice or index matching two or more details</span>
+<span><i style="border:2px dashed #888"></i>Uncertain: a candidate, not yet proved</span>
+<span><i style="border:2px dotted #8a5d00;background:#fff6df"></i>Family: what the family remembers</span>
+</div>
+</div></header>
+
+<section class="band tree" aria-label="Family tree"><div class="wrap">
+<div class="sides">
+<div class="side" id="gordon"><h2>Gordon and Siefkin</h2><p>Your father's side</p></div>
+<div class="side" id="congdon"><h2>Congdon and Hall</h2><p>Your mother's side</p></div>
+</div>
+<div class="you" id="you"></div>
+<div class="counts" id="counts"></div>
+</div></section>
+
+<section class="band"><div class="wrap story">
+<nav class="scroll" aria-label="Sections"><a href="#s-gordon">The Gordons</a><a href="#s-siefkin">The Siefkins</a><a href="#s-congdon">The Congdons</a><a href="#s-open">Open questions</a><a href="#s-sources">Sources</a></nav>
+
+<h2 id="s-gordon" style="margin-top:24px">The Gordons: from Pensacola to the Riverland</h2>
+<p>Martha Siefkin met John Gordon during the Second World War at the Naval Air Station in Pensacola, Florida. She was in the WAVES, teaching celestial navigation to naval air cadets. He was, in the words of her obituary, a decorated Navy pilot.<sup>S1</sup></p>
+<p>After the war they moved to California, and for about twenty years they raised five sons on an avocado farm in San Diego County.<sup>S1</sup> The sons were Forest, Bruce, Hector, Scott and Jay.</p>
+<p>The family then moved to South Australia. Martha found that the schools there were short of library staff and became a high school librarian in Adelaide and Renmark. She later studied social work at Flinders University.<sup>S1</sup> She and John divorced in 1980, and she went back to Chicago to work.<sup>S2</sup></p>
+<div class="memo"><p><strong>Family memory.</strong> John farmed citrus and avocados near Renmark, moved the family there in about the 1970s, and died in South Australia.</p>
+<p class="rec"><strong>What the records say.</strong> Nothing yet. No record of John's farm, death or burial in South Australia has been found.</p></div>
+<p>Martha retired to Colorado in 1993<sup>S2</sup> and moved to Bainbridge Island, Washington, in 2000 to be near family. She taught bridge at the senior centre there. She died on the island on 26 November 2008, aged 86, and her memorial was held at Eagle Harbor Congregational Church.<sup>S1</sup></p>
+<div class="memo"><p><strong>Family memory.</strong> Martha died in 2018 and was a nurse. Her maiden name was Capps.</p>
+<p class="rec"><strong>What the records say.</strong> Her obituary gives 2008, a career as a librarian and later in social work, and the maiden name Siefkin. The family's second recollection, Siefkin, agrees with it.<sup>S1</sup></p></div>
+
+<h2 id="s-siefkin">The Siefkins: Wichita and Glencoe</h2>
+<p>Martha was born in Wichita, Kansas, in 1922 and grew up in Glencoe, a lakeside village north of Chicago. She studied at Swarthmore and took a degree in philosophy at the University of Chicago in 1943.<sup>S1 S2</sup></p>
+<p>Her father was probably Forest DeWitt Siefkin. This is not yet proved: no record found so far names Martha as his daughter. It rests on the places. Forest was a Wichita lawyer, joined the legal department of International Harvester in Chicago in 1929, and became president of the village of Glencoe.<sup>S4 S5</sup> He rose to vice president and general counsel of the company and died in January 1964, aged 72.<sup>S4</sup> His brother George stayed in Wichita, where he founded the Stearman Airplane Company.<sup>S3</sup> Their parents were Dedrick R. Siefkin (1861 to 1937) and Sarah E. LieVan Siefkin (1863 to 1930).<sup>S3</sup></p>
+<div class="memo"><p><strong>Family memory.</strong> Stories about International Harvester, and summers near Old Mission, Michigan, where the family owned property along the beach.</p>
+<p class="rec"><strong>What the records say.</strong> Forest Siefkin's career at International Harvester is on record.<sup>S4</sup> No record of Siefkin property at Old Mission has been found yet.</p></div>
+<p>Your father shares Forest Siefkin's first name.</p>
+
+<h2 id="s-congdon">The Congdons: Ballarat and Clunes</h2>
+<p>Your mother's mother was born Margaret Hall, in about 1929. She married John Congdon, and their children were Anne, Edward, Alison, Geoffrey, Jamie and Jeannie. She later carried the names Leon and Woolridge, and at her death she was the widow of Ken Woolridge. She lived in Clunes, north of Ballarat, and died at Ballarat Base Hospital on 17 September 2016, aged 87.<sup>S6</sup></p>
+<div class="memo"><p><strong>Family memory.</strong> The family's ties are to Ballarat and the Melbourne area. Margaret's husband was John Congdon.</p>
+<p class="rec"><strong>What the records say.</strong> Margaret's death notice lists Congdon among her names, and names a son, Edward.<sup>S6</sup> John Congdon has not yet been found in any record.</p></div>
+<p class="note">The order of Margaret's marriages is an inference from the order of the names on her notice.</p>
+
+<h2 id="s-open">Open questions</h2>
+<ul class="open" id="open"></ul>
+
+<h2 id="s-sources">Sources</h2>
+<p class="note">So far every source has been seen only as a search result, not opened page by page. That is why nothing on this tree is yet rated Confirmed.</p>
+<ol class="src" id="src"></ol>
+<p class="note">Living people appear by first name only. Updated <span id="upd"></span>.</p>
+</div></section>
+
+<dialog id="dlg" aria-labelledby="dh"><div class="dlg"><button class="close" id="dx" type="button">Close</button><div id="db"></div></div></dialog>
+
+<script id="data" type="application/json">{"project": "Gordon and Congdon family history", "updated": "12 Dec 2026", "rating_scale": {"Confirmed": "an image, or two independent records that agree", "Probable": "an index, transcript or notice matching on two or more details", "Uncertain": "a candidate only, never stated as fact", "Family": "what the family remembers"}, "sources": {"S1": {"title": "Martha Gordon obituary, Bainbridge Review, Nov 2008", "url": "https://www.bainbridgereview.com/2008/11/26/martha-gordon/", "note": "seen as search snippets only"}, "S2": {"title": "University of Chicago Magazine, alumni notes, Oct 1998", "url": "https://magazine.uchicago.edu/9810/html/news40.htm", "note": "seen as search snippet only"}, "S3": {"title": "Find a Grave memorial 50403770, George Siefkin (1895-1954)", "url": "https://www.findagrave.com/memorial/50403770/george-siefkin", "note": "seen as search snippets only"}, "S4": {"title": "Forest D. Siefkin, Wikipedia (cites Chicago Tribune, 31 Jan 1964)", "url": "https://en.wikipedia.org/wiki/Forest_D._Siefkin", "note": "seen as search snippet only"}, "S5": {"title": "Forest De Witt Siefkin, Prabook", "url": "https://prabook.com/web/forest_de_witt.siefkin/1077280", "note": "seen as search snippet only"}, "S6": {"title": "Margaret Woolridge death notice, Ballarat Courier guestbook, Sep 2016", "url": "https://www.legacy.com/guestbooks/thecourier-au/margaret-woolridge-congdon-leon-hall-condolences/181457450?cid=full", "note": "seen as search snippets only"}}, "people": [{"id": "P14", "name": "Dedrick R. Siefkin", "also": "Didrick", "side": "gordon", "gen": 5, "living": false, "rating": "Uncertain", "dates": "1861-1937", "relation": "possible great-great-grandfather", "facts": [{"text": "Born 1861, died 1937. Father of six, including Forest and George.", "rating": "Probable", "src": "S3"}]}, {"id": "P15", "name": "Sarah E. LieVan Siefkin", "side": "gordon", "gen": 5, "living": false, "rating": "Uncertain", "dates": "1863-1930", "relation": "possible great-great-grandmother", "facts": [{"text": "Born 1863, died 1930.", "rating": "Probable", "src": "S3"}]}, {"id": "P12", "name": "Forest DeWitt Siefkin", "side": "gordon", "gen": 4, "living": false, "rating": "Uncertain", "dates": "1891-1964", "relation": "possible great-grandfather (Martha's father)", "facts": [{"text": "Born 20 December 1891. Law degree, University of Chicago, 1919.", "rating": "Probable", "src": "S5"}, {"text": "Appointed to the federal tax court by President Coolidge; served two years.", "rating": "Probable", "src": "S4"}, {"text": "Joined International Harvester's legal department in 1929; vice president and general counsel 1946-57.", "rating": "Probable", "src": "S4"}, {"text": "Village trustee of Glencoe, Illinois, then village president.", "rating": "Probable", "src": "S5"}, {"text": "Died 30 January 1964, aged 72.", "rating": "Probable", "src": "S4"}, {"text": "Brother of George Siefkin of Wichita, founder of the Stearman Airplane Co.", "rating": "Probable", "src": "S3"}], "memory": ["Stories in the family about International Harvester."], "open": "No record yet names Martha as his daughter. INFERENCE from Wichita birth and Glencoe upbringing. Check the 1930 and 1940 censuses."}, {"id": "P2", "name": "John Gordon", "side": "gordon", "gen": 3, "living": false, "rating": "Probable", "relation": "paternal grandfather", "facts": [{"text": "A decorated Navy pilot in the Second World War; met Martha at Pensacola.", "rating": "Probable", "src": "S1"}, {"text": "Farmed avocados in San Diego County for about 20 years after the war.", "rating": "Probable", "src": "S1"}, {"text": "Divorced from Martha in 1980.", "rating": "Probable", "src": "S2"}], "memory": ["Farmed citrus and avocados near Renmark, South Australia.", "Moved the family to South Australia in about the 1970s.", "Died in South Australia."], "open": "Birth, death and full name not yet found."}, {"id": "P3", "name": "Martha Siefkin Gordon", "side": "gordon", "gen": 3, "living": false, "rating": "Probable", "dates": "1922-2008", "relation": "paternal grandmother", "facts": [{"text": "Born in Wichita, Kansas, in 1922; grew up in Glencoe, Illinois.", "rating": "Probable", "src": "S1"}, {"text": "Studied at Swarthmore, then philosophy at the University of Chicago (AB 1943).", "rating": "Probable", "src": "S2"}, {"text": "In the WAVES in the Second World War, teaching celestial navigation to naval air cadets at Pensacola.", "rating": "Probable", "src": "S1"}, {"text": "Raised five sons on an avocado farm in San Diego County.", "rating": "Probable", "src": "S1"}, {"text": "High school librarian in Adelaide and Renmark; later studied social work at Flinders University.", "rating": "Probable", "src": "S1"}, {"text": "Returned to Chicago after the divorce; retired to Colorado in 1993; moved to Bainbridge Island in 2000.", "rating": "Probable", "src": "S2"}, {"text": "Died on Bainbridge Island on 26 November 2008, aged 86. Memorial at Eagle Harbor Congregational Church.", "rating": "Probable", "src": "S1"}], "memory": ["Maiden name Siefkin (an earlier memory was Capps).", "Family holidays near Old Mission, Michigan, with family properties along the beach.", "Remembered as dying in 2018 and as a nurse; the 2008 obituary does not support either."]}, {"id": "P1", "name": "Forest", "nickname": "Frosty", "side": "gordon", "gen": 2, "living": true, "rating": "Family", "relation": "father"}, {"id": "P8", "name": "Bruce", "side": "gordon", "gen": 2, "living": true, "rating": "Family", "relation": "uncle", "sib": true}, {"id": "P9", "name": "Hector", "side": "gordon", "gen": 2, "living": true, "rating": "Family", "relation": "uncle", "sib": true}, {"id": "P10", "name": "Scott", "side": "gordon", "gen": 2, "living": true, "rating": "Family", "relation": "uncle", "sib": true}, {"id": "P11", "name": "Jay", "side": "gordon", "gen": 2, "living": false, "rating": "Family", "relation": "uncle", "sib": true, "memory": ["Lived near Bellevue, Washington. Died recently."]}, {"id": "P5", "name": "John Congdon", "side": "congdon", "gen": 3, "living": false, "rating": "Family", "relation": "maternal grandfather", "open": "Nothing found yet. Search the Victorian marriage index for John Congdon and Margaret Hall."}, {"id": "P6", "name": "Margaret Hall", "married": "Congdon, Leon, Woolridge", "side": "congdon", "gen": 3, "living": false, "rating": "Probable", "dates": "c.1929-2016", "relation": "maternal grandmother", "facts": [{"text": "Died 17 September 2016 at Ballarat Base Hospital, aged 87; late of Clunes.", "rating": "Probable", "src": "S6"}, {"text": "Notice headed (Congdon, Leon, Hall) Woolridge; wife of the late Ken.", "rating": "Probable", "src": "S6"}], "memory": ["Maiden name Hall.", "Lived in Clunes, near Ballarat."], "open": "Born about 1929 (INFERENCE from age at death)."}, {"id": "P4", "name": "Anne", "side": "congdon", "gen": 2, "living": true, "rating": "Family", "relation": "mother"}, {"id": "P16", "name": "Edward", "side": "congdon", "gen": 2, "living": true, "rating": "Family", "relation": "uncle", "sib": true, "memory": ["Margaret's 2016 notice names a son Edward, which agrees."]}, {"id": "P17", "name": "Alison", "side": "congdon", "gen": 2, "living": true, "rating": "Family", "relation": "aunt", "sib": true}, {"id": "P18", "name": "Geoffrey", "side": "congdon", "gen": 2, "living": true, "rating": "Family", "relation": "uncle", "sib": true}, {"id": "P19", "name": "Jamie", "side": "congdon", "gen": 2, "living": true, "rating": "Family", "relation": "mother's sibling", "sib": true}, {"id": "P20", "name": "Jeannie", "side": "congdon", "gen": 2, "living": false, "rating": "Family", "relation": "aunt", "sib": true}, {"id": "P0", "name": "You", "side": "both", "gen": 1, "living": true, "rating": "Family", "relation": "the person this is for"}], "unlinked": [{"name": "George Siefkin (1895-1954)", "note": "Forest's brother; Wichita lawyer, founder of the Stearman Airplane Co.", "rating": "Probable", "src": "S3"}, {"name": "Martha Gordon (d. Jan 2018, Bellevue)", "note": "Ruled out in round 8; see Working/rulings_round8.md."}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById('data').textContent);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const P=Object.fromEntries(D.people.map(p=>[p.id,p]));
+const sub=p=>p.living?esc(p.relation):[p.dates,p.relation].filter(Boolean).map(esc).join(' · ');
+const box=p=>`<button type="button" class="p r-${esc(p.rating)}" data-id="${esc(p.id)}"><b>${esc(p.name)}${p.nickname?' ("'+esc(p.nickname)+'")':''}</b><small>${sub(p)}</small><em>${esc(p.rating)}</em></button>`;
+const couple=ids=>{const ps=ids.map(i=>P[i]).filter(Boolean);return `<div class="couple${ps.length<2?' one':''}">${ps.map(box).join('')}</div>`};
+const L={gordon:[
+  {k:5,html:couple(['P14','P15'])},
+  {k:4,html:'<div class="couple">'+box(P.P12)+'<div class="empty" style="display:grid;place-items:center">Martha\'s mother: not yet found</div></div>'},
+  {k:3,html:couple(['P2','P3'])},
+  {k:2,html:'<div class="lead">'+couple(['P1'])+'</div><div class="sibs">'+['P8','P9','P10','P11'].map(i=>box(P[i])).join('')+'</div>'}],
+ congdon:[
+  {k:5,html:'<div class="empty">Not yet researched</div>'},
+  {k:4,html:'<div class="empty">Parents of John Congdon and Margaret Hall: not yet found</div>'},
+  {k:3,html:couple(['P5','P6'])},
+  {k:2,html:'<div class="lead">'+couple(['P4'])+'</div><div class="sibs">'+['P16','P17','P18','P19','P20'].map(i=>box(P[i])).join('')+'</div>'}]};
+for(const s of ['gordon','congdon'])document.getElementById(s).insertAdjacentHTML('beforeend',L[s].map(g=>`<div class="gen">${g.html}</div>`).join(''));
+document.getElementById('you').innerHTML=couple(['P0']);
+const dead=D.people.filter(p=>!p.living&&p.id!=='P0');
+const anc=D.people.filter(p=>p.gen>=3);
+const by=r=>D.people.filter(p=>p.rating===r).length;
+document.getElementById('counts').innerHTML=[[D.people.length,'people on the tree'],[anc.length,'direct and possible ancestors'],[by('Probable'),'rated Probable'],[by('Uncertain'),'Uncertain'],[by('Family'),'from family memory']].map(([n,t])=>`<div><strong>${n}</strong>${esc(t)}</div>`).join('');
+document.getElementById('open').innerHTML=D.people.filter(p=>p.open).map(p=>`<li><strong>${esc(p.name)}.</strong> ${esc(p.open)}</li>`).join('');
+document.getElementById('src').innerHTML=Object.entries(D.sources).map(([k,s])=>`<li><strong>${esc(k)}</strong> <a href="${esc(s.url)}">${esc(s.title)}</a>. <span class="note">${esc(s.note)}</span></li>`).join('');
+document.getElementById('upd').textContent=D.updated;
+const dlg=document.getElementById('dlg'),db=document.getElementById('db');
+const show=id=>{const p=P[id];if(!p)return;
+ const f=(p.facts||[]).map(x=>`<li>${esc(x.text)} <span class="tag">${esc(x.rating)} · ${esc(x.src)}</span></li>`).join('');
+ const m=(p.memory||[]).map(x=>`<p>${esc(x)}</p>`).join('');
+ db.innerHTML=`<h3 id="dh">${esc(p.name)}</h3><p class="note">${esc(p.relation)}${p.dates&&!p.living?' · '+esc(p.dates):''}${p.married?' · later names: '+esc(p.married):''} · <strong>${esc(p.rating)}</strong></p>`+
+ (f?`<h4>What the records say</h4><ul>${f}</ul>`:'')+
+ (m?`<div class="memo"><strong>Family memory</strong>${m}</div>`:'')+
+ (p.open?`<p class="note"><strong>Still open.</strong> ${esc(p.open)}</p>`:'')+
+ (p.living?'<p class="note">Living: first name and relationship only.</p>':'')+
+ (!f&&!m&&!p.open&&!p.living?'<p class="note">No records found yet.</p>':'');
+ try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}};
+document.body.addEventListener('click',e=>{const b=e.target.closest('button.p');if(b)show(b.dataset.id)});
+document.getElementById('dx').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+}
+</script>
+</body>
+</html>

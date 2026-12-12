@@ -1,322 +1,83 @@
 {
   "project": "Gordon and Congdon family history",
-  "rating_scale": [
-    "Confirmed",
-    "Probable",
-    "Uncertain",
-    "Family"
-  ],
+  "updated": "12 Dec 2026",
+  "rating_scale": {
+    "Confirmed": "an image, or two independent records that agree",
+    "Probable": "an index, transcript or notice matching on two or more details",
+    "Uncertain": "a candidate only, never stated as fact",
+    "Family": "what the family remembers"
+  },
+  "sources": {
+    "S1": {"title": "Martha Gordon obituary, Bainbridge Review, Nov 2008", "url": "https://www.bainbridgereview.com/2008/11/26/martha-gordon/", "note": "seen as search snippets only"},
+    "S2": {"title": "University of Chicago Magazine, alumni notes, Oct 1998", "url": "https://magazine.uchicago.edu/9810/html/news40.htm", "note": "seen as search snippet only"},
+    "S3": {"title": "Find a Grave memorial 50403770, George Siefkin (1895-1954)", "url": "https://www.findagrave.com/memorial/50403770/george-siefkin", "note": "seen as search snippets only"},
+    "S4": {"title": "Forest D. Siefkin, Wikipedia (cites Chicago Tribune, 31 Jan 1964)", "url": "https://en.wikipedia.org/wiki/Forest_D._Siefkin", "note": "seen as search snippet only"},
+    "S5": {"title": "Forest De Witt Siefkin, Prabook", "url": "https://prabook.com/web/forest_de_witt.siefkin/1077280", "note": "seen as search snippet only"},
+    "S6": {"title": "Margaret Woolridge death notice, Ballarat Courier guestbook, Sep 2016", "url": "https://www.legacy.com/guestbooks/thecourier-au/margaret-woolridge-congdon-leon-hall-condolences/181457450?cid=full", "note": "seen as search snippets only"}
+  },
   "people": [
-    {
-      "id": "P1",
-      "name": "Forest",
-      "nickname": "Frosty",
-      "relation": "father",
-      "living": "unknown, treated as living",
-      "rating": "Family",
-      "born": {
-        "year": "about 1950",
-        "place": "California",
-        "rating": "Family"
-      }
-    },
-    {
-      "id": "P2",
-      "name": "John Gordon",
-      "relation": "paternal grandfather",
-      "living": false,
-      "rating": "Family",
-      "died": {
-        "place": "South Australia",
-        "rating": "Family"
-      },
-      "notes": "moved the family to South Australia about the 1970s (Family)",
-      "occupation": {
-        "value": "citrus and avocado grower near Renmark, South Australia",
-        "rating": "Family"
-      },
-      "places": [
-        {
-          "value": "near San Diego, California, before the 1970s",
-          "rating": "Family"
-        }
-      ],
-      "events": [
-        {
-          "value": "decorated Navy pilot in WWII; met Martha at Pensacola",
-          "rating": "Probable",
-          "source": "Bainbridge Review obituary, 26 Nov 2008 (snippet)"
-        },
-        {
-          "value": "avocado farm in San Diego County about 20 years after the war",
-          "rating": "Probable",
-          "source": "Bainbridge Review obituary, 26 Nov 2008 (snippet)"
-        }
-      ]
-    },
-    {
-      "id": "P3",
-      "name": "Martha Siefkin Gordon",
-      "maiden_name": {
-        "value": "Siefkin",
-        "rating": "Probable",
-        "source": "Bainbridge Review obituary, 26 Nov 2008 (snippet)",
-        "family_memory_earlier": "Capps"
-      },
-      "relation": "paternal grandmother",
-      "living": false,
-      "rating": "Family",
-      "died": {
-        "date": "26 Nov 2008",
-        "place": "Bainbridge Island, Washington",
-        "age": 86,
-        "rating": "Probable",
-        "source": "Bainbridge Review obituary, 26 Nov 2008 (snippet)"
-      },
-      "born": {
-        "year": 1922,
-        "place": "Wichita, Kansas",
-        "rating": "Probable",
-        "source": "Bainbridge Review obituary, 26 Nov 2008 (snippet)"
-      },
-      "events": [
-        {
-          "value": "grew up in Glencoe, Illinois; Swarthmore; AB University of Chicago 1943",
-          "rating": "Probable"
-        },
-        {
-          "value": "WWII WAVES, taught celestial navigation at NAS Pensacola; met John there",
-          "rating": "Probable"
-        },
-        {
-          "value": "about 20 years on an avocado farm in San Diego County, raising five sons",
-          "rating": "Probable"
-        },
-        {
-          "value": "high school librarian in Adelaide and Renmark; social work studies at Flinders University",
-          "rating": "Probable"
-        },
-        {
-          "value": "divorced 1980; Chicago; retired to Colorado 1993; Bainbridge Island 2000",
-          "rating": "Probable",
-          "source": "UChicago Magazine Oct 1998 and obituary"
-        }
-      ],
-      "family_memory": [
-        "died 2018 and was a nurse (not supported; see rulings_round8)",
-        "holidays near Old Mission, Michigan; family beach properties there"
-      ]
-    },
-    {
-      "id": "P4",
-      "name": "Anne",
-      "maiden_name": "Congdon (assumed)",
-      "relation": "mother",
-      "living": "unknown, treated as living",
-      "rating": "Family"
-    },
-    {
-      "id": "P5",
-      "name": "John Congdon",
-      "relation": "maternal grandfather",
-      "living": "unknown",
-      "rating": "Family",
-      "notes": "first name not certain"
-    },
-    {
-      "id": "P6",
-      "name": "Margaret Woolridge (formerly Congdon, Leon; born Hall?)",
-      "relation": "maternal grandmother",
-      "living": false,
-      "rating": "Family",
-      "places": [
-        "Ballarat",
-        "Clunes"
-      ],
-      "candidates": [
-        "C2 confirmed by family, round 4"
-      ],
-      "died": {
-        "date": "17 Sep 2016",
-        "place": "Ballarat Base Hospital, Victoria",
-        "age": 87,
-        "rating": "Probable",
-        "source": "Ballarat Courier death notice guestbook, legacy.com id 181457450 (snippet)"
-      },
-      "born": {
-        "year": "about 1928-1929",
-        "rating": "INFERENCE from age at death"
-      },
-      "maiden_name": {
-        "value": "Hall",
-        "rating": "Probable",
-        "source": "notice heading plus family"
-      },
-      "spouses": [
-        {
-          "name": "John Congdon",
-          "rating": "Family"
-        },
-        {
-          "name": "Leon (first name unknown)",
-          "rating": "Uncertain"
-        },
-        {
-          "name": "Ken Woolridge",
-          "rating": "Probable"
-        }
-      ]
-    },
-    {
-      "id": "P8",
-      "name": "Bruce",
-      "relation": "paternal uncle",
-      "living": true,
-      "rating": "Family"
-    },
-    {
-      "id": "P9",
-      "name": "Hector",
-      "relation": "paternal uncle",
-      "living": true,
-      "rating": "Family"
-    },
-    {
-      "id": "P10",
-      "name": "Scott",
-      "relation": "paternal uncle",
-      "living": true,
-      "rating": "Family"
-    },
-    {
-      "id": "P11",
-      "name": "Jay",
-      "relation": "paternal uncle",
-      "living": false,
-      "rating": "Family"
-    },
-    {
-      "id": "P12",
-      "name": "Forest DeWitt Siefkin",
-      "relation": "possible father of Martha",
-      "living": false,
-      "rating": "Uncertain (as Martha's father); facts about him Probable",
-      "notes": "of Glencoe, Ill.; vice president and general counsel, International Harvester; brother of George Siefkin (1895-1954) of Wichita. INFERENCE only.",
-      "source": "Find a Grave 50403770",
-      "born": {
-        "date": "20 Dec 1891",
-        "rating": "Probable",
-        "source": "Prabook; Find a Grave 50403770"
-      },
-      "died": {
-        "date": "30 Jan 1964",
-        "age": 72,
-        "rating": "Probable",
-        "source": "Wikipedia citing Chicago Tribune 31 Jan 1964"
-      },
-      "events": [
-        {
-          "value": "JD University of Chicago 1919",
-          "rating": "Probable"
-        },
-        {
-          "value": "International Harvester from 1929; general attorney 1931-44; vice president and general counsel 1946-57",
-          "rating": "Probable"
-        },
-        {
-          "value": "Glencoe village trustee 1933-35, then village president",
-          "rating": "Probable"
-        },
-        {
-          "value": "appointed to the federal tax court by President Coolidge, served two years",
-          "rating": "Probable"
-        }
-      ],
-      "family_memory": [
-        "stories about International Harvester"
-      ]
-    },
-    {
-      "id": "P13",
-      "name": "George Siefkin",
-      "born": 1895,
-      "died": 1954,
-      "relation": "possible great-uncle",
-      "living": false,
-      "rating": "Uncertain",
-      "notes": "Wichita lawyer; founder of Stearman Airplane Co.; general counsel, Boeing Wichita",
-      "source": "Find a Grave 50403770"
-    },
-    {
-      "id": "P14",
-      "name": "Dedrick (Didrick) R. Siefkin",
-      "born": 1861,
-      "died": 1937,
-      "relation": "possible great-great-grandfather",
-      "living": false,
-      "rating": "Uncertain",
-      "source": "Find a Grave 50403770 family links"
-    },
-    {
-      "id": "P15",
-      "name": "Sarah E. LieVan Siefkin",
-      "born": 1863,
-      "died": 1930,
-      "relation": "possible great-great-grandmother",
-      "living": false,
-      "rating": "Uncertain",
-      "source": "Find a Grave 50403770 family links"
-    }
+    {"id": "P14", "name": "Dedrick R. Siefkin", "also": "Didrick", "side": "gordon", "gen": 5, "living": false, "rating": "Uncertain",
+     "dates": "1861-1937", "relation": "possible great-great-grandfather",
+     "facts": [{"text": "Born 1861, died 1937. Father of six, including Forest and George.", "rating": "Probable", "src": "S3"}]},
+    {"id": "P15", "name": "Sarah E. LieVan Siefkin", "side": "gordon", "gen": 5, "living": false, "rating": "Uncertain",
+     "dates": "1863-1930", "relation": "possible great-great-grandmother",
+     "facts": [{"text": "Born 1863, died 1930.", "rating": "Probable", "src": "S3"}]},
+    {"id": "P12", "name": "Forest DeWitt Siefkin", "side": "gordon", "gen": 4, "living": false, "rating": "Uncertain",
+     "dates": "1891-1964", "relation": "possible great-grandfather (Martha's father)",
+     "facts": [
+       {"text": "Born 20 December 1891. Law degree, University of Chicago, 1919.", "rating": "Probable", "src": "S5"},
+       {"text": "Appointed to the federal tax court by President Coolidge; served two years.", "rating": "Probable", "src": "S4"},
+       {"text": "Joined International Harvester's legal department in 1929; vice president and general counsel 1946-57.", "rating": "Probable", "src": "S4"},
+       {"text": "Village trustee of Glencoe, Illinois, then village president.", "rating": "Probable", "src": "S5"},
+       {"text": "Died 30 January 1964, aged 72.", "rating": "Probable", "src": "S4"},
+       {"text": "Brother of George Siefkin of Wichita, founder of the Stearman Airplane Co.", "rating": "Probable", "src": "S3"}],
+     "memory": ["Stories in the family about International Harvester."],
+     "open": "No record yet names Martha as his daughter. INFERENCE from Wichita birth and Glencoe upbringing. Check the 1930 and 1940 censuses."},
+    {"id": "P2", "name": "John Gordon", "side": "gordon", "gen": 3, "living": false, "rating": "Probable",
+     "relation": "paternal grandfather",
+     "facts": [
+       {"text": "A decorated Navy pilot in the Second World War; met Martha at Pensacola.", "rating": "Probable", "src": "S1"},
+       {"text": "Farmed avocados in San Diego County for about 20 years after the war.", "rating": "Probable", "src": "S1"},
+       {"text": "Divorced from Martha in 1980.", "rating": "Probable", "src": "S2"}],
+     "memory": ["Farmed citrus and avocados near Renmark, South Australia.", "Moved the family to South Australia in about the 1970s.", "Died in South Australia."],
+     "open": "Birth, death and full name not yet found."},
+    {"id": "P3", "name": "Martha Siefkin Gordon", "side": "gordon", "gen": 3, "living": false, "rating": "Probable",
+     "dates": "1922-2008", "relation": "paternal grandmother",
+     "facts": [
+       {"text": "Born in Wichita, Kansas, in 1922; grew up in Glencoe, Illinois.", "rating": "Probable", "src": "S1"},
+       {"text": "Studied at Swarthmore, then philosophy at the University of Chicago (AB 1943).", "rating": "Probable", "src": "S2"},
+       {"text": "In the WAVES in the Second World War, teaching celestial navigation to naval air cadets at Pensacola.", "rating": "Probable", "src": "S1"},
+       {"text": "Raised five sons on an avocado farm in San Diego County.", "rating": "Probable", "src": "S1"},
+       {"text": "High school librarian in Adelaide and Renmark; later studied social work at Flinders University.", "rating": "Probable", "src": "S1"},
+       {"text": "Returned to Chicago after the divorce; retired to Colorado in 1993; moved to Bainbridge Island in 2000.", "rating": "Probable", "src": "S2"},
+       {"text": "Died on Bainbridge Island on 26 November 2008, aged 86. Memorial at Eagle Harbor Congregational Church.", "rating": "Probable", "src": "S1"}],
+     "memory": ["Maiden name Siefkin (an earlier memory was Capps).", "Family holidays near Old Mission, Michigan, with family properties along the beach.", "Remembered as dying in 2018 and as a nurse; the 2008 obituary does not support either."]},
+    {"id": "P1", "name": "Forest", "nickname": "Frosty", "side": "gordon", "gen": 2, "living": true, "rating": "Family", "relation": "father"},
+    {"id": "P8", "name": "Bruce", "side": "gordon", "gen": 2, "living": true, "rating": "Family", "relation": "uncle", "sib": true},
+    {"id": "P9", "name": "Hector", "side": "gordon", "gen": 2, "living": true, "rating": "Family", "relation": "uncle", "sib": true},
+    {"id": "P10", "name": "Scott", "side": "gordon", "gen": 2, "living": true, "rating": "Family", "relation": "uncle", "sib": true},
+    {"id": "P11", "name": "Jay", "side": "gordon", "gen": 2, "living": false, "rating": "Family", "relation": "uncle", "sib": true,
+     "memory": ["Lived near Bellevue, Washington. Died recently."]},
+    {"id": "P5", "name": "John Congdon", "side": "congdon", "gen": 3, "living": false, "rating": "Family", "relation": "maternal grandfather",
+     "open": "Nothing found yet. Search the Victorian marriage index for John Congdon and Margaret Hall."},
+    {"id": "P6", "name": "Margaret Hall", "married": "Congdon, Leon, Woolridge", "side": "congdon", "gen": 3, "living": false, "rating": "Probable",
+     "dates": "c.1929-2016", "relation": "maternal grandmother",
+     "facts": [
+       {"text": "Died 17 September 2016 at Ballarat Base Hospital, aged 87; late of Clunes.", "rating": "Probable", "src": "S6"},
+       {"text": "Notice headed (Congdon, Leon, Hall) Woolridge; wife of the late Ken.", "rating": "Probable", "src": "S6"}],
+     "memory": ["Maiden name Hall.", "Lived in Clunes, near Ballarat."],
+     "open": "Born about 1929 (INFERENCE from age at death)."},
+    {"id": "P4", "name": "Anne", "side": "congdon", "gen": 2, "living": true, "rating": "Family", "relation": "mother"},
+    {"id": "P16", "name": "Edward", "side": "congdon", "gen": 2, "living": true, "rating": "Family", "relation": "uncle", "sib": true,
+     "memory": ["Margaret's 2016 notice names a son Edward, which agrees."]},
+    {"id": "P17", "name": "Alison", "side": "congdon", "gen": 2, "living": true, "rating": "Family", "relation": "aunt", "sib": true},
+    {"id": "P18", "name": "Geoffrey", "side": "congdon", "gen": 2, "living": true, "rating": "Family", "relation": "uncle", "sib": true},
+    {"id": "P19", "name": "Jamie", "side": "congdon", "gen": 2, "living": true, "rating": "Family", "relation": "mother's sibling", "sib": true},
+    {"id": "P20", "name": "Jeannie", "side": "congdon", "gen": 2, "living": false, "rating": "Family", "relation": "aunt", "sib": true},
+    {"id": "P0", "name": "You", "side": "both", "gen": 1, "living": true, "rating": "Family", "relation": "the person this is for"}
   ],
-  "relationships": [
-    {
-      "type": "parents",
-      "child": "P1",
-      "parents": [
-        "P2",
-        "P3"
-      ],
-      "siblings": [
-        "P8",
-        "P9",
-        "P10",
-        "P11"
-      ]
-    },
-    {
-      "type": "parents",
-      "child": "P4",
-      "parents": [
-        "P5",
-        "P6"
-      ]
-    },
-    {
-      "type": "parents",
-      "child": "P3",
-      "parents": [
-        "P12"
-      ],
-      "rating": "Uncertain"
-    },
-    {
-      "type": "parents",
-      "child": "P12",
-      "parents": [
-        "P14",
-        "P15"
-      ],
-      "rating": "Probable",
-      "note": "per Find a Grave family links"
-    },
-    {
-      "type": "parents",
-      "child": "P13",
-      "parents": [
-        "P14",
-        "P15"
-      ],
-      "rating": "Probable"
-    }
+  "unlinked": [
+    {"name": "George Siefkin (1895-1954)", "note": "Forest's brother; Wichita lawyer, founder of the Stearman Airplane Co.", "rating": "Probable", "src": "S3"},
+    {"name": "Martha Gordon (d. Jan 2018, Bellevue)", "note": "Ruled out in round 8; see Working/rulings_round8.md."}
   ]
 }

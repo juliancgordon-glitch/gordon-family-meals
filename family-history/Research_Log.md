@@ -100,3 +100,7 @@ Searches:
 
 INFERENCE (now stronger, still Uncertain): Forest moved from Wichita to the Chicago area by 1929 (International Harvester), which fits Martha being born in Wichita in 1922 and growing up in Glencoe. Needs a census or birth record naming Martha as his daughter.
 Wife of Forest: unknown.
+
+## Round 10 (12 Dec 2026): first tree output
+New FAMILY MEMORY: mother Anne's siblings are Edward, Alison, Geoffrey, Jamie (living) and Jeannie (died). Margaret's 2016 notice names a son Edward, which agrees.
+tree.json restructured with generation and side fields; outputs/family_tree.html built from it by build/build_tree.py.
