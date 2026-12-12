@@ -118,3 +118,13 @@ Searches:
 5. Hall of Valor, John Gordon Navy DFC: not found.
 
 Why John is thin: "John Gordon" is a very common name, and no middle name, birth year or death year is known yet. Next: his death in South Australia (date, or year), his middle name, the San Diego town, or his service branch details (Navy or Marine aviation, squadron).
+
+## Round 12 (12 Dec 2026): Fallbrook and Overland Corner
+New FAMILY MEMORY: the farm was near Fallbrook, San Diego County; Forest went to Fallbrook High School. John was among the first to irrigate and plant in the Renmark area, particularly near Overland Corner.
+
+Searches (all not found):
+1. Gordon + Overland Corner + irrigation/orchard/avocado/citrus.
+2. Overland Corner irrigation history 1970s + Gordon. Results cover only the 19th century (Chambers family, Overland Corner Hotel 1859; district in the Waikerie irrigation area from 1912).
+3. "John Gordon" Fallbrook avocado grower 1950s-60s: namesakes only (Oliver Atkins, Rudolph Hass, Charley Wolk, Gordon and Peggy Foster). Not linked.
+4. Riverland avocado industry pioneers / Californians: not found.
+Leads not yet tried: Fallbrook Historical Society; California Avocado Society yearbooks (avocadosource.com) for a Gordon of Fallbrook; Fallbrook Enterprise newspaper; Murray Pioneer 1970s (not on Trove; State Library of SA holds it); SA land titles; the 1950 US census (free) for the household near Fallbrook.
