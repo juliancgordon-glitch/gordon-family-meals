@@ -1,13 +1,98 @@
 {
   "project": "Gordon and Congdon family history",
-  "rating_scale": ["Confirmed", "Probable", "Uncertain", "Family"],
+  "rating_scale": [
+    "Confirmed",
+    "Probable",
+    "Uncertain",
+    "Family"
+  ],
   "people": [
-    {"id": "P1", "name": "Forest", "nickname": "Frosty", "relation": "father", "living": "unknown, treated as living", "rating": "Family"},
-    {"id": "P2", "name": "John Gordon", "relation": "paternal grandfather", "living": "unknown", "rating": "Family"},
-    {"id": "P3", "name": "Martha Gordon", "maiden_name": "Capps (user not sure)", "relation": "paternal grandmother", "living": "unknown", "rating": "Family"},
-    {"id": "P4", "name": "mother", "maiden_name": "Congdon (assumed)", "relation": "mother", "living": "unknown, treated as living", "rating": "Family"}
+    {
+      "id": "P1",
+      "name": "Forest",
+      "nickname": "Frosty",
+      "relation": "father",
+      "living": "unknown, treated as living",
+      "rating": "Family",
+      "born": {
+        "year": "about 1950",
+        "place": "California",
+        "rating": "Family"
+      }
+    },
+    {
+      "id": "P2",
+      "name": "John Gordon",
+      "relation": "paternal grandfather",
+      "living": false,
+      "rating": "Family",
+      "died": {
+        "place": "South Australia",
+        "rating": "Family"
+      },
+      "notes": "moved the family to South Australia about the 1970s (Family)"
+    },
+    {
+      "id": "P3",
+      "name": "Martha Gordon",
+      "maiden_name": "Capps (user not sure)",
+      "relation": "paternal grandmother",
+      "living": false,
+      "rating": "Family",
+      "died": {
+        "place": "Seattle, Washington",
+        "rating": "Family"
+      },
+      "candidates": [
+        "C1 in Research_Log round 2 (Uncertain)"
+      ]
+    },
+    {
+      "id": "P4",
+      "name": "Anne",
+      "maiden_name": "Congdon (assumed)",
+      "relation": "mother",
+      "living": "unknown, treated as living",
+      "rating": "Family"
+    },
+    {
+      "id": "P5",
+      "name": "John Congdon",
+      "relation": "maternal grandfather",
+      "living": "unknown",
+      "rating": "Family",
+      "notes": "first name not certain"
+    },
+    {
+      "id": "P6",
+      "name": "Margaret Congdon",
+      "relation": "maternal grandmother",
+      "living": "unknown",
+      "rating": "Family",
+      "places": [
+        "Ballarat"
+      ],
+      "candidates": [
+        "C2 in Research_Log round 2 (Uncertain)"
+      ]
+    }
   ],
   "relationships": [
-    {"type": "parents", "child": "P1", "parents": ["P2", "P3"]}
+    {
+      "type": "parents",
+      "child": "P1",
+      "parents": [
+        "P2",
+        "P3"
+      ]
+    },
+    {
+      "type": "parents",
+      "child": "P4",
+      "parents": [
+        "P5",
+        "P6"
+      ]
+    }
   ]
 }

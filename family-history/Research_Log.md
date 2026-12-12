@@ -12,3 +12,19 @@ Searches:
 3. Congdon family Melbourne Victoria: no matching family. Namesakes only (a Ballarat-born Congdon in WA, 1891; Congdons in Cornwall and NZ). Not linked: no second detail matches.
 
 Conclusion: names alone are too common to link. Need dates and places (see README questions).
+
+## Round 2 (12 Dec 2026): open web, no logins
+New FAMILY MEMORY from the user:
+- Father born about 1950 in California.
+- John and Martha Gordon both dead. Martha died in Seattle. John died in South Australia; he moved the family there in about the 1970s.
+- Mother: Anne. Her parents: John (user not sure) and Margaret Congdon. Ballarat connection confirmed by the user.
+
+Searches:
+1. "Martha Gordon" obituary Seattle Capps: candidate found (C1 below).
+2. "John Gordon" died South Australia, formerly California: not found. Results were namesakes (a WWI airman d. 1978, a judge d. 1923, a businessman d. 1909), with no California link. Not linked.
+3. "John Congdon" Margaret Ballarat: candidate found (C2 below). No John Congdon found in Victoria.
+4. legacy.com pages could not be opened from this session (host blocked). Details below come from search result snippets only, not from the pages themselves.
+
+Candidates (Uncertain; do not state as fact):
+- C1. Martha Gordon, died 6 Jan 2018, a Washington resident; spent the first half of her life in southern California (Hollywood High School); memorial at Crossroads Bible Church, Bellevue WA; guestbook names a husband John and two daughters (living, not recorded). Source: legacy.com obituary pid=187852726 (snippet). Matches: first name, surname, Washington, California, husband John. Against: no Capps, no Australia, no son mentioned in the snippet. Needs: the full page, or Washington death index entry.
+- C2. Margaret Woolridge, late of Clunes, died 17 Sep 2016 at Ballarat Base Hospital aged 87; guestbook headed "(CONGDON, LEON, HALL) WOOLRIDGE"; wife of the late Ken. Source: Ballarat Courier guestbook on legacy.com, id 181457450 (snippet). INFERENCE: Congdon and Leon may be earlier married names and Hall her maiden name; not stated in the source. Matches: first name, Congdon, Ballarat. Needs: a Victorian marriage index entry for a John Congdon and Margaret Hall (marriages index runs to about 1950).
