@@ -104,3 +104,17 @@ Wife of Forest: unknown.
 ## Round 10 (12 Dec 2026): first tree output
 New FAMILY MEMORY: mother Anne's siblings are Edward, Alison, Geoffrey, Jamie (living) and Jeannie (died). Margaret's 2016 notice names a son Edward, which agrees.
 tree.json restructured with generation and side fields; outputs/family_tree.html built from it by build/build_tree.py.
+
+## Round 11 (12 Dec 2026): John Gordon
+New FAMILY MEMORY: John was a pilot in WWII; he remarried in South Australia, to a woman named Dalia.
+
+Searches:
+1. "Dalia Gordon" South Australia: a directory listing for a Dalia Gordon working in Renmark. Probably living: NOT followed up, details not recorded. First name and relationship only in outputs.
+2. John Gordon, decorated WWII Navy pilot, avocado farm in San Diego County (Fallbrook, Escondido, Valley Center, Vista): not found. Namesakes only.
+3. Gordon, ex-Navy pilot, citrus/avocado, Renmark, Murray Pioneer: not found.
+4. Martha Siefkin wedding announcement (1943-45, Glencoe): not found on the open web. Chicago Tribune archives (newspapers.com, ProQuest) are paid or library-only.
+   BUT: the search snippet of Prabook's Forest De Witt Siefkin entry lists "Martha Siefkin" among his children (S5). And a Bainbridge Review snippet gives Martha's birth date as 14 February 1922, Wichita.
+   RULING: Forest DeWitt Siefkin as Martha's father moves from Uncertain to Probable (a biographical directory names her as his child; agrees with Wichita birth, Glencoe upbringing and family memory of International Harvester). Dedrick and Sarah as Martha's grandparents follow, Probable at one remove.
+5. Hall of Valor, John Gordon Navy DFC: not found.
+
+Why John is thin: "John Gordon" is a very common name, and no middle name, birth year or death year is known yet. Next: his death in South Australia (date, or year), his middle name, the San Diego town, or his service branch details (Navy or Marine aviation, squadron).
