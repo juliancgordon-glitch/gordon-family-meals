@@ -28,3 +28,14 @@ Searches:
 Candidates (Uncertain; do not state as fact):
 - C1. Martha Gordon, died 6 Jan 2018, a Washington resident; spent the first half of her life in southern California (Hollywood High School); memorial at Crossroads Bible Church, Bellevue WA; guestbook names a husband John and two daughters (living, not recorded). Source: legacy.com obituary pid=187852726 (snippet). Matches: first name, surname, Washington, California, husband John. Against: no Capps, no Australia, no son mentioned in the snippet. Needs: the full page, or Washington death index entry.
 - C2. Margaret Woolridge, late of Clunes, died 17 Sep 2016 at Ballarat Base Hospital aged 87; guestbook headed "(CONGDON, LEON, HALL) WOOLRIDGE"; wife of the late Ken. Source: Ballarat Courier guestbook on legacy.com, id 181457450 (snippet). INFERENCE: Congdon and Leon may be earlier married names and Hall her maiden name; not stated in the source. Matches: first name, Congdon, Ballarat. Needs: a Victorian marriage index entry for a John Congdon and Margaret Hall (marriages index runs to about 1950).
+
+## Round 3 (12 Dec 2026): open web, no logins
+New FAMILY MEMORY from the user:
+- Father had 4 brothers (one recently died; three living). No sisters mentioned.
+- John Gordon farmed citrus and avocados near Renmark, South Australia.
+
+Ruling on C1 (Martha Gordon, d. 2018, Bellevue WA): probably NOT our Martha. Her guestbook names two daughters and no sons; ours had five sons. Kept in the log, not linked.
+
+Searches:
+1. "John Gordon" Renmark citrus avocado grower: not found. Results were other Renmark growers and a Gordon Kimball of Santa Paula, California (different man).
+2. Gordon Renmark Riverland obituary: not found. One lead: a "Gordon Orchards" Facebook page, location and owners not checked. Not linked; may concern living people, so not followed up.

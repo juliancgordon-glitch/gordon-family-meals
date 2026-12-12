@@ -30,7 +30,11 @@
         "place": "South Australia",
         "rating": "Family"
       },
-      "notes": "moved the family to South Australia about the 1970s (Family)"
+      "notes": "moved the family to South Australia about the 1970s (Family)",
+      "occupation": {
+        "value": "citrus and avocado grower near Renmark, South Australia",
+        "rating": "Family"
+      }
     },
     {
       "id": "P3",
@@ -44,7 +48,7 @@
         "rating": "Family"
       },
       "candidates": [
-        "C1 in Research_Log round 2 (Uncertain)"
+        "C1 probably ruled out (round 3)"
       ]
     },
     {
@@ -75,6 +79,13 @@
       "candidates": [
         "C2 in Research_Log round 2 (Uncertain)"
       ]
+    },
+    {
+      "id": "P7",
+      "name": "four sons besides Forest",
+      "relation": "paternal uncles",
+      "living": "one recently died, three living",
+      "rating": "Family"
     }
   ],
   "relationships": [
@@ -84,7 +95,8 @@
       "parents": [
         "P2",
         "P3"
-      ]
+      ],
+      "siblings_note": "Forest is one of five brothers (Family)"
     },
     {
       "type": "parents",
