@@ -1,0 +1,13 @@
+{
+  "project": "Gordon and Congdon family history",
+  "rating_scale": ["Confirmed", "Probable", "Uncertain", "Family"],
+  "people": [
+    {"id": "P1", "name": "Forest", "nickname": "Frosty", "relation": "father", "living": "unknown, treated as living", "rating": "Family"},
+    {"id": "P2", "name": "John Gordon", "relation": "paternal grandfather", "living": "unknown", "rating": "Family"},
+    {"id": "P3", "name": "Martha Gordon", "maiden_name": "Capps (user not sure)", "relation": "paternal grandmother", "living": "unknown", "rating": "Family"},
+    {"id": "P4", "name": "mother", "maiden_name": "Congdon (assumed)", "relation": "mother", "living": "unknown, treated as living", "rating": "Family"}
+  ],
+  "relationships": [
+    {"type": "parents", "child": "P1", "parents": ["P2", "P3"]}
+  ]
+}
