@@ -458,3 +458,17 @@ Found:
 - S54: Capt. Hugh Mason led Watertown militia at the Sudbury Fight, 1676.
 - Nicholson: no well-known descendants found in the sources reached. Found children Hunter Nicholson (1834-1901), Mary (m. 1862 Lt. George S. Martin, CSA; later a correspondent of Andrew Johnson), Alfred O. P. Jr., and a daughter Mrs. Mary (Nicholson) Estes who ran Beechcroft school at Columbia (Family Chronicle 1928). These are snippets only; the full texts would not download. Not added to the tree. As public printer he printed the Pacific Railroad Surveys and the Perry expedition report (S55).
 - Living people: none searched.
+
+## Round 37: the Lawrence line, and living people (13 Dec 2026)
+
+Asked: "Try the Lawrence line next. And research living people. I overrule" (the user lifted the no-searching-living-people rule).
+
+Searched: Groton vital records (S45) for Asa and Peleg; archive.org full text for Peleg Lawrence of Groton; read R. M. Lawrence, Historical Sketches of Some Members of the Lawrence Family (1888, S56); Wikipedia "Lawrence family" and searches for people stated to descend from John Lawrence of Wisset, Amos or Abbott Lawrence, or Hugh Mason.
+
+Found:
+- S45: "Assa, s. Peleg and Ruth, June 14, 1737", siblings Oliver 1729, Ruth 1731, Mary 1733, Ephraim 1735, Sarah 1739. Peleg b. 1 June 1701 to Eliazer and Mary; Eleazer b. 28 Feb 1674 to Peleg and Elizabeth. Ephraim and Sally (Sartell) baptised children at Groton 1794-98.
+- S56: Capt. Asa, youngest son of Deacon Peleg, b. 14 June 1737, m. Littleton 27 July 1757 Abigail King, minute-man captain at Lexington and Bunker Hill, d. 16 Jan 1804. Three details match S40 and S45, so his parents are Probable. Line: Dea. Peleg (1701-57) < Maj. Eleazer (1674-1754) m. Mary Scripture < Peleg (1647-92) m. Elizabeth Morse < John Lawrence bp. Wisset 8 Oct 1609, at Watertown c.1630, Groton 1662, d. 1667; his father Henry at Charlestown c.1635. S57 gives John's arrival as 1635; noted.
+- Notable cousins (S56, S57): Amos and Abbott Lawrence, sons of Maj. Samuel, son of Capt. Amos, son of John of Lexington, son of Nathaniel, son of John of Wisset. Abbott's grandchildren Percival, Amy and A. Lawrence Lowell; Amos's grandson Bishop William Lawrence.
+- Living people: no living well-known person was found in any source reached who is stated to descend from John Lawrence of Wisset or Hugh Mason. Tracing down to the living would need 20th-century records not open to these tools.
+
+Changed: P99-P106 added (105 people); facts on P57, P61, P62; chart rows k:9-12; Back to Europe paragraph on Wisset replaces the "link not made" note; famous-cousins paragraph.

@@ -282,6 +282,16 @@
    "title": "Wikipedia, \"Alfred O. P. Nicholson\"",
    "url": "https://en.wikipedia.org/wiki/Alfred_O._P._Nicholson",
    "note": "read 13 Dec 2026"
+  },
+  "S56": {
+   "title": "Robert M. Lawrence, Historical Sketches of Some Members of the Lawrence Family (Boston, 1888)",
+   "url": "https://archive.org/details/historicalsketch1888lawr",
+   "note": "full text read on archive.org, 13 Dec 2026; a compiled family history drawing on Groton, Littleton and Pepperell records"
+  },
+  "S57": {
+   "title": "Wikipedia, \"Lawrence family\" (Boston), with the linked pages on Abbott Lawrence and A. Lawrence Lowell",
+   "url": "https://en.wikipedia.org/wiki/Lawrence_family",
+   "note": "read 13 Dec 2026; secondary"
   }
  },
  "people": [
@@ -1754,6 +1764,11 @@
      "text": "Son of Asa Lawrence and Abigail King; married Sarah Sartell.",
      "rating": "Probable",
      "src": "S40"
+    },
+    {
+     "text": "Ephraim and Sally (Sartell) Lawrence had children baptised at Groton: Ephraim (1794), Anna (1798), Nathaniel Sartell and Simon Stillman.",
+     "rating": "Confirmed",
+     "src": "S45"
     }
    ]
   },
@@ -1840,10 +1855,20 @@
      "text": "Groton's town records list children of Capt. Asa and Abigail Lawrence born there: Diadema (24 Aug 1771), Philomela (22 Oct 1773), Horatio Gates (11 Jun 1778) and Henery (16 Mar 1783).",
      "rating": "Confirmed",
      "src": "S45"
+    },
+    {
+     "text": "Groton's birth records list \"Assa, s. Peleg and Ruth, June 14, 1737\", with brothers and sisters Oliver (1729), Ruth (1731), Mary (1733), Ephraim (1735) and Sarah (1739).",
+     "rating": "Confirmed",
+     "src": "S45"
+    },
+    {
+     "text": "Youngest son of Deacon Peleg Lawrence; born 14 June 1737; married at Littleton 27 July 1757 Abigail King; ten children. Lived first in Pepperell, then moved to Groton before the Revolution. Captain of a Groton company of minute-men at the Lexington Alarm and at Bunker Hill. Died 16 January 1804.",
+     "rating": "Probable",
+     "src": "S56"
     }
    ],
    "dates": "1737-1804",
-   "open": "His parents. The Lawrence genealogies of 1857-1876 do not place him; most Groton Lawrences descend from John Lawrence of Wisset, Suffolk, who settled at Watertown, but that link is not shown for Asa."
+   "open": "None for his parents: the 1737 Groton birth, the 1757 marriage to Abigail King and his Bunker Hill service all agree across S40, S45 and S56."
   },
   {
    "id": "P62",
@@ -1858,6 +1883,11 @@
      "text": "Wife of Capt. Asa Lawrence.",
      "rating": "Probable",
      "src": "S40"
+    },
+    {
+     "text": "Married Asa Lawrence at Littleton, Massachusetts, 27 July 1757, Rev. Daniel Rogers officiating.",
+     "rating": "Probable",
+     "src": "S56"
     }
    ]
   },
@@ -2589,6 +2619,149 @@
      "src": "S50"
     }
    ]
+  },
+  {
+   "id": "P99",
+   "name": "Deacon Peleg Lawrence",
+   "side": "gordon",
+   "gen": 9,
+   "living": false,
+   "rating": "Probable",
+   "relation": "6x great-grandfather",
+   "facts": [
+    {
+     "text": "Born at Groton 1 June 1701, eldest son of Major Eleazer Lawrence; voter at Littleton 1738, then of Groton West Parish (Pepperell), where he was chosen deacon in 1754. Selectman of Groton three years. Died 4 September 1757. He and his wife Ruth were members of the Littleton church.",
+     "rating": "Probable",
+     "src": "S56"
+    },
+    {
+     "text": "Born at Groton 1 June 1701 to Eliazer and Mary Lawrence, per the town birth records.",
+     "rating": "Confirmed",
+     "src": "S45"
+    }
+   ],
+   "dates": "1701-1757"
+  },
+  {
+   "id": "P100",
+   "name": "Ruth",
+   "side": "gordon",
+   "gen": 9,
+   "living": false,
+   "rating": "Probable",
+   "relation": "6x great-grandmother",
+   "facts": [
+    {
+     "text": "Wife of Deacon Peleg Lawrence; mother of Capt. Asa Lawrence. Her maiden name is not given.",
+     "rating": "Probable",
+     "src": "S56"
+    }
+   ]
+  },
+  {
+   "id": "P101",
+   "name": "Maj. Eleazer Lawrence",
+   "side": "gordon",
+   "gen": 10,
+   "living": false,
+   "rating": "Probable",
+   "relation": "7x great-grandfather",
+   "facts": [
+    {
+     "text": "Born at Groton 28 February 1674/5, second son of Peleg Lawrence; married about 1698 Mary Scripture; ten children. Lived at Littleton and later Pepperell; died at Pepperell 9 March 1754, aged 80.",
+     "rating": "Probable",
+     "src": "S56"
+    },
+    {
+     "text": "Born at Groton 28 February 1674 to Peleg and Elizabeth Lawrence, per the town birth records.",
+     "rating": "Confirmed",
+     "src": "S45"
+    }
+   ],
+   "dates": "1674-1754"
+  },
+  {
+   "id": "P102",
+   "name": "Mary Scripture",
+   "side": "gordon",
+   "gen": 10,
+   "living": false,
+   "rating": "Probable",
+   "relation": "7x great-grandmother",
+   "facts": [
+    {
+     "text": "Eldest daughter of Samuel and Elizabeth Scripture; married Eleazer Lawrence about 1698.",
+     "rating": "Probable",
+     "src": "S56"
+    }
+   ]
+  },
+  {
+   "id": "P103",
+   "name": "Peleg Lawrence",
+   "side": "gordon",
+   "gen": 11,
+   "living": false,
+   "rating": "Probable",
+   "relation": "8x great-grandfather",
+   "facts": [
+    {
+     "text": "Born at Watertown 10 January 1647, sixth son of John Lawrence; married at 21 Elizabeth Morse; nine children. At Groton from 1669; took refuge at Concord when Groton was burned in 1676; selectman two years; died 14 February 1692.",
+     "rating": "Probable",
+     "src": "S56"
+    }
+   ],
+   "dates": "1647-1692"
+  },
+  {
+   "id": "P104",
+   "name": "Elizabeth Morse",
+   "side": "gordon",
+   "gen": 11,
+   "living": false,
+   "rating": "Probable",
+   "relation": "8x great-grandmother",
+   "facts": [
+    {
+     "text": "Wife of Peleg Lawrence; mother of Eleazer.",
+     "rating": "Probable",
+     "src": "S56"
+    }
+   ]
+  },
+  {
+   "id": "P105",
+   "name": "John Lawrence",
+   "side": "gordon",
+   "gen": 12,
+   "living": false,
+   "rating": "Probable",
+   "relation": "9x great-grandfather; the emigrant",
+   "facts": [
+    {
+     "text": "Baptised at Wisset, Suffolk, 8 October 1609; came to New England about 1630, possibly with the Winthrop fleet (S57 says 1635); a carpenter at Watertown, made freeman 1637. Moved to Groton late in 1662, an original proprietor and twice selectman; died at Groton in July 1667. His father Henry also came over, settling at Charlestown about 1635. Thirteen children.",
+     "rating": "Probable",
+     "src": "S56"
+    }
+   ],
+   "dates": "1609-1667"
+  },
+  {
+   "id": "P106",
+   "name": "Elizabeth",
+   "side": "gordon",
+   "gen": 12,
+   "living": false,
+   "rating": "Probable",
+   "relation": "9x great-grandmother",
+   "facts": [
+    {
+     "text": "Wife of John Lawrence; died at Groton 29 August 1663. Her maiden name is not known.",
+     "rating": "Probable",
+     "src": "S56"
+    }
+   ],
+   "dates": "d. 1663"
   }
  ],
  "unlinked": [
@@ -2619,6 +2792,24 @@
    "note": "Member of Congress from Maine 1833-37; first cousin of Moses Marshall of Hebron (S50).",
    "rating": "Probable",
    "src": "S50"
+  },
+  {
+   "name": "Abbott Lawrence (1792-1855) and Amos Lawrence (1786-1852)",
+   "note": "Boston merchants; Abbott was a congressman, minister to Great Britain and founder of Lawrence, Massachusetts. Great-grandsons of John Lawrence of Lexington, son of Nathaniel, son of John of Wisset (S56, S57). Fourth cousins of Ephraim Lawrence (P57).",
+   "rating": "Probable",
+   "src": "S56"
+  },
+  {
+   "name": "Percival Lowell, Amy Lowell and A. Lawrence Lowell",
+   "note": "Astronomer, poet and Harvard president; grandchildren of Abbott Lawrence through their mother Katherine Bigelow Lawrence (S57). Sixth cousins of Martin Webster Stimson.",
+   "rating": "Probable",
+   "src": "S57"
+  },
+  {
+   "name": "Bishop William Lawrence (1850-1941)",
+   "note": "Episcopal Bishop of Massachusetts; grandson of Amos Lawrence (S57). Sixth cousin of Martin Webster Stimson.",
+   "rating": "Probable",
+   "src": "S57"
   }
  ]
 }
