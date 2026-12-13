@@ -313,3 +313,9 @@ RULINGS: John's parents Hugh Taylor Gordon Jr. and Marion Louise Stimson: Confir
 Gen. John Brown Gordon: first cousin of John's grandfather Hugh Taylor Gordon (both grandsons of Chapman Gordon), per S30. Probable.
 Note: Martha's younger sister appears in the 1945 report; not named in outputs (may be living).
 Next: Hugh Jr.'s and Marion's death records (California Death Index; FamilySearch login). Marion's parents (Martin Webster Stimson; Newton, Mass.).
+
+## Round 29 (13 Dec 2026): Alfred's brothers
+FAMILY MEMORY (user, 13 Dec 2026): Alfred Tomlin Capps was a son of Stephen R. Capps and Rhoda Tomlin; Edward Capps (the classicist, Minister to Greece) and Stephen R. Capps Jr. (the geologist) were his brothers.
+RULING: the link Alfred -> Stephen and Rhoda now rests on family knowledge plus three record details (S24, S25). Rating of Stephen and Rhoda stays Probable under the method (Confirmed needs an original record that states it); the inference memo is replaced by family memory.
+Added P50 Edward Capps (1866-1950; S29, S27) and P51 Stephen Reid Capps Jr. (1881-1949; S27) as Alfred's brothers. Stephen Jr.'s children are not named (possibly living descendants' parents; not needed).
+Still wanted: Stephen R. Capps's obituary, Aug 1914, which would name all his children.

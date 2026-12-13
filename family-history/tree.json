@@ -271,7 +271,10 @@
           "src": "S25"
         }
       ],
-      "open": "A record that names his parents outright. His death in 1935 rests on a cemetery list only."
+      "open": "A record that names his parents outright. His death in 1935 rests on a cemetery list only.",
+      "memory": [
+        "The family confirms that Alfred Tomlin Capps was a son of Stephen R. Capps and Rhoda Tomlin, and a brother of Edward Capps and Stephen R. Capps Jr."
+      ]
     },
     {
       "id": "P31",
@@ -1013,12 +1016,15 @@
           "src": "S29"
         },
         {
-          "text": "INFERENCE: Alfred Tomlin Capps was his son. Three details point the same way: Alfred's middle name is Rhoda's maiden name; in 1914 Alfred and Harry M. Capps, who was Stephen's son, were given charge of Rhoda's estate; and Alfred's home in 1918, 504 North Church Street, is the house where Rhoda died in 1908. The Jacksonville Area Museum also calls Alfred's son Robert a great-grandson of Joseph Capps.",
+          "text": "Alfred Tomlin Capps was his son: the family confirms it, and three record details agree: Alfred's middle name is Rhoda's maiden name; in 1914 Alfred and Harry M. Capps, who was Stephen's son, were given charge of Rhoda's estate; and Alfred's home in 1918, 504 North Church Street, is the house where Rhoda died in 1908. The Jacksonville Area Museum also calls Alfred's son Robert a great-grandson of Joseph Capps.",
           "rating": "Probable",
           "src": "S24"
         }
       ],
-      "open": "No record yet names Alfred as Stephen's son in so many words. Stephen's 1914 obituary would; the Journal for August 1914 is not among the scanned issues."
+      "open": "No record seen yet names Alfred as Stephen's son in so many words; the family confirms it. Stephen's 1914 obituary would state it; the Journal for August 1914 is not among the scanned issues.",
+      "memory": [
+        "The family confirms that Alfred Tomlin Capps was a son of Stephen R. Capps and Rhoda Tomlin, and a brother of Edward Capps and Stephen R. Capps Jr."
+      ]
     },
     {
       "id": "P33",
@@ -1041,7 +1047,10 @@
           "src": "S28"
         }
       ],
-      "open": "Her parents. The Tomlin family history (Rachel Tomlin Rankin, 1932) should name them."
+      "open": "Her parents. The Tomlin family history (Rachel Tomlin Rankin, 1932) should name them.",
+      "memory": [
+        "The family confirms that Alfred Tomlin Capps was a son of Stephen R. Capps and Rhoda Tomlin, and a brother of Edward Capps and Stephen R. Capps Jr."
+      ]
     },
     {
       "id": "P34",
@@ -1358,6 +1367,71 @@
           "rating": "Uncertain",
           "src": "S30"
         }
+      ]
+    },
+    {
+      "id": "P50",
+      "name": "Edward Capps",
+      "side": "gordon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1866-1950",
+      "relation": "Alfred's brother (2x great-granduncle)",
+      "facts": [
+        {
+          "text": "Born in Jacksonville, Illinois, on 21 December 1866. Graduated from Illinois College in 1887; PhD, Yale, 1891.",
+          "rating": "Probable",
+          "src": "S29"
+        },
+        {
+          "text": "Professor of Greek at the new University of Chicago 1892-1907, then at Princeton 1907-36. An editor of the first volumes of the Loeb Classical Library. Chairman of the managing committee of the American School of Classical Studies at Athens 1919-39, when it acquired the Gennadius Library and began the excavation of the Athenian Agora; the school calls him its 'second founder'.",
+          "rating": "Probable",
+          "src": "S29"
+        },
+        {
+          "text": "American Red Cross commissioner to Greece after the First World War, decorated by the Greek government for his work with refugees; US Minister to Greece and Montenegro in 1920, appointed by his friend President Wilson. Died at Princeton on 21 August 1950.",
+          "rating": "Probable",
+          "src": "S29"
+        },
+        {
+          "text": "Named as Dr. Edward Capps of Princeton, a surviving brother, in the 1949 obituary of Stephen R. Capps Jr., youngest son of Stephen R. and Rhoda Tomlin Capps.",
+          "rating": "Probable",
+          "src": "S27"
+        }
+      ],
+      "memory": [
+        "The family confirms that Alfred Tomlin Capps was a son of Stephen R. Capps and Rhoda Tomlin, and a brother of Edward Capps and Stephen R. Capps Jr."
+      ]
+    },
+    {
+      "id": "P51",
+      "name": "Stephen Reid Capps Jr.",
+      "side": "gordon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1881-1949",
+      "relation": "Alfred's brother (2x great-granduncle)",
+      "facts": [
+        {
+          "text": "Born in Jacksonville in October 1881, the youngest of the five sons of Stephen R. and Rhoda Tomlin Capps. Two years at Illinois College, then the University of Chicago (1902) and a PhD in geology there.",
+          "rating": "Probable",
+          "src": "S27"
+        },
+        {
+          "text": "Joined the United States Geological Survey in 1907 and spent many years studying the geology and mineral resources of Alaska; sent on special missions to the Near East and South America. Married Isabel Webster of Chicago and lived in Washington, D.C.",
+          "rating": "Probable",
+          "src": "S27"
+        },
+        {
+          "text": "Died suddenly of coronary thrombosis in Washington, D.C., on the evening of Wednesday 19 January 1949.",
+          "rating": "Probable",
+          "src": "S27"
+        }
+      ],
+      "memory": [
+        "The family confirms that Alfred Tomlin Capps was a son of Stephen R. Capps and Rhoda Tomlin, and a brother of Edward Capps and Stephen R. Capps Jr."
       ]
     }
   ],
