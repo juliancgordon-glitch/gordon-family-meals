@@ -430,3 +430,17 @@ New hosts allowed this round: prov.vic.gov.au, www, api and images. Victorian BD
   - Cairngorm, Sep 1855 (Bk 12 p. 129): wife of Michael Barry, so excluded.
   - The registers give no parents, so no link is made. INFERENCE: the Admiral Boxer woman is the likelier (Geelong, 1857).
 - To settle it: the 1857 Victorian marriage certificate (a paid certificate; not bought) gives birthplaces and parents' names.
+
+## Round 35: the Stimson line and Marion's mother's side (13 Dec 2026)
+
+Asked: "try the Stimson line next".
+
+Searched: archive.org full text for Theophilus and Woodbury Stimson, Mary Lawrence of Gray, Moses Marshall of Hebron, Ruth Whittemore, Caroline Draper Newton, Isaac Whittemore; read Biographical Review (1896), History of Paris, Maine (1884), Descendants of Capt. Hugh Mason (1937), Annals of Oxford, Maine (1903), Encyclopedia of Massachusetts (1916).
+
+Found:
+- S50 (Mason 1937): Lucy Mason b. Newton 20 May 1753, dau. of Moses Mason and Lydia Knapp, d. Hebron 25 Apr 1824, second wife of David Marshall (b. Holliston 13 Dec 1750, d. Hebron 20 Nov 1828, son of Thomas Marshall and Beriah Grant). Their son Moses b. Hebron 25 Jul 1789, m. 1 Dec 1814 Ruth Whittemore (b. Hebron 10 Apr 1790, dau. of Isaac Whittemore and Deborah Weston); ten children incl. Moses Mason b. 9 Jun 1822. Mason line back to Capt. Hugh Mason, tanner, b. Maldon, Essex, c.1605, m. Hester Wells at Maldon 1632, sailed from Ipswich in the Francis, April 1634, settled at Watertown, d. 1678. Two independent details matched for the Lucy link: husband David Marshall b. Holliston 1750 (agrees with S38) and residence and death at Hebron.
+- S51 (Biographical Review 1896): Moses Marshall of Hebron, saw-mill and lumber; wife Ruth Whittemore; Moses Mason Marshall m. Caroline Newton, children Sylvester, Marion and "Elba". INFERENCE: Elba = Ella Caroline.
+- S52 (History of Paris 1884): Lucy (Mason) Marshall's account of the 1781 flight from Bethel. The book twice calls her husband Moses; treated as a slip (INFERENCE). Gives her death as 25 Aug 1824 (S50: 25 Apr).
+- Not found: parents of Capt. Theophilus Stimson; parents of Caroline Newton; parents of Isaac Whittemore. Find a Grave blocked by a bot check; not pursued.
+
+Changed: added P87-P98 (12 people, all Probable on S50); facts added to P55, P59, P60, P63, P64; new chart rows for gens 9-12; narrative paragraph on the Marshalls; "Maldon, Essex, 1634" in Back to Europe. Now 97 people.
