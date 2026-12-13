@@ -107,6 +107,51 @@
       "title": "The Treaty of Washington, concluded August 9, 1842 ... The James Bryce historical prize essay for 1907, by Hugh Taylor Gordon (University Press, 1908)",
       "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupname?key=University+of+California%2C+Berkeley",
       "note": "catalogue entry seen as search snippet only"
+    },
+    "S21": {
+      "title": "Jacksonville Daily Journal, 8 February 1918, p. 5: \"War time simplicity made nuptials notable\" (wedding of Mary Eleanor Capps and Forest Dewitt Siefkin)",
+      "url": "https://archive.org/details/jacksonville-daily-journal-1918-02-08",
+      "note": "read in full (OCR text of the scanned page)"
+    },
+    "S22": {
+      "title": "Jacksonville Daily Journal, 16, 17 and 18 August 1923: funeral notice, obituary and funeral report of Mrs. Alfred T. Capps (Anna Laura Huntley)",
+      "url": "https://archive.org/details/jacksonville-daily-journal-1923-08-17",
+      "note": "read in full (OCR text); see also issues of 16 and 18 August"
+    },
+    "S23": {
+      "title": "Catalogue of the Phi Alpha Society, Illinois College, 1845-1890, entry 651: Alfred Tomlin Capps",
+      "url": "https://archive.org/details/18451890catalogu00illi",
+      "note": "read in full"
+    },
+    "S24": {
+      "title": "Jacksonville Daily Journal: 30 Oct 1914 (probate court, estate of Rhoda S. Capps); 3 Nov 1918 (Lieut. Robert Capps with his parents Mr. and Mrs. Alfred T. Capps); 3 Jun 1921 (Charles Capps, son of Mr. and Mrs. Alfred T. Capps)",
+      "url": "https://archive.org/details/jacksonville-daily-journal-1914-10-30",
+      "note": "read in full (OCR text)"
+    },
+    "S25": {
+      "title": "Hutchison genealogy collection, Morgan County, Illinois: deaths Book 6 (death certificate abstracts) and Diamond Grove Cemetery list",
+      "url": "https://archive.org/details/hutchisoncoll25",
+      "note": "compiled abstracts; cemetery list at hutchisoncoll36; OCR columns, dates matched to names by position"
+    },
+    "S26": {
+      "title": "Charles M. Eames, Historic Morgan and Classic Jacksonville (Jacksonville, 1885), pp. 187-188, Jacksonville Woolen Mills",
+      "url": "https://archive.org/details/historicmorgancl00eame",
+      "note": "read in full"
+    },
+    "S27": {
+      "title": "Jacksonville Daily Journal, 21 January 1949: obituary of Stephen R. Capps Jr.",
+      "url": "https://archive.org/details/jacksonville-daily-journal-1949-01-21",
+      "note": "read in full (OCR text)"
+    },
+    "S28": {
+      "title": "Charles E. Watters, The First Hundred Years: A History of MacMurray College (1947)",
+      "url": "https://archive.org/details/firsthundredyear00watt",
+      "note": "read: pp. 126, 258 and the alumnae trustee list"
+    },
+    "S29": {
+      "title": "Wikipedia, Edward Capps",
+      "url": "https://en.wikipedia.org/wiki/Edward_Capps",
+      "note": "read in full"
     }
   },
   "people": [
@@ -151,44 +196,84 @@
       "side": "gordon",
       "gen": 5,
       "living": false,
-      "rating": "Uncertain",
-      "dates": "b. 1863",
+      "rating": "Confirmed",
+      "dates": "1863-1935",
       "relation": "2x great-grandfather (Eleanor's father)",
       "facts": [
         {
-          "text": "Of Jacksonville, Illinois. Compiled trees name him as the father of Eleanor Capps (b. 1891) and of Robert Miner Capps (b. 16 Nov 1894, Jacksonville).",
-          "rating": "Uncertain",
-          "src": "S17"
+          "text": "Born 19 November 1863 in Jacksonville, Illinois. Graduated from the city high school in 1880 and from Illinois College in 1885 with a B.A., giving the salutatory.",
+          "rating": "Confirmed",
+          "src": "S23"
         },
         {
-          "text": "The Jacksonville Area Museum names Robert Capps, born 16 November 1894 to Alfred and Anna Capps, as a great-grandson of Joseph and Sarah Capps, founders of the Jacksonville Woolen Mills (1839).",
+          "text": "Went into business with J. Capps and Sons, the Jacksonville Woolen Mills, and became a member of the company in 1886.",
+          "rating": "Confirmed",
+          "src": "S23"
+        },
+        {
+          "text": "Married Anna L. Huntley of Jacksonville on 17 October 1888.",
+          "rating": "Confirmed",
+          "src": "S22"
+        },
+        {
+          "text": "Gave away his daughter Mary Eleanor at her wedding to Forest Dewitt Siefkin, held at his home, 504 North Church Street, Jacksonville, on Thursday 7 February 1918.",
+          "rating": "Confirmed",
+          "src": "S21"
+        },
+        {
+          "text": "Children named in his wife's 1923 obituary: Julian Huntley Capps (Indianapolis), Eleanor Capps Siefkin (Washington, D.C.), Robert M. Capps (Jacksonville; the scan reads this name poorly), Charles W. Capps (Wichita, Kansas) and Alfred Capps Jr. (Jacksonville).",
+          "rating": "Confirmed",
+          "src": "S22"
+        },
+        {
+          "text": "Robert Capps, a lieutenant in the ordnance department in 1918, and Charles Capps, an art student in 1921, are each called a son of Mr. and Mrs. Alfred T. Capps.",
+          "rating": "Confirmed",
+          "src": "S24"
+        },
+        {
+          "text": "In October 1914 the probate court gave Alfred T. Capps and Harry M. Capps letters to administer the estate of Rhoda S. Capps.",
+          "rating": "Confirmed",
+          "src": "S24"
+        },
+        {
+          "text": "Died 1935; buried in Diamond Grove Cemetery, Jacksonville.",
           "rating": "Probable",
-          "src": "S18"
-        },
-        {
-          "text": "INFERENCE: his middle name Tomlin suggests he was a son of Stephen R. Capps and Rhoda Tomlin, which would make the classicist and US Minister to Greece Edward Capps (1866-1950) his younger brother.",
-          "rating": "Uncertain",
-          "src": "S18"
+          "src": "S25"
         }
       ],
-      "open": "Parents not shown by a record. Family business role (J. Capps & Sons) not yet shown."
+      "open": "A record that names his parents outright. His death in 1935 rests on a cemetery list only."
     },
     {
       "id": "P31",
-      "name": "Anna (Emma) Laura Huntley",
+      "name": "Anna Laura Huntley",
       "side": "gordon",
       "gen": 5,
       "living": false,
-      "rating": "Uncertain",
+      "rating": "Confirmed",
       "relation": "2x great-grandmother (Eleanor's mother)",
       "facts": [
         {
-          "text": "Named in compiled trees as the wife of Alfred Tomlin Capps and mother of Robert Miner Capps; the museum calls Robert's mother Anna.",
-          "rating": "Uncertain",
-          "src": "S17"
+          "text": "Born in Jacksonville on 14 July 1865, a daughter of William Franklin and Mary Morrison Huntley. Educated in the local schools; graduated from Jacksonville High School and the Illinois College Conservatory of Music.",
+          "rating": "Confirmed",
+          "src": "S22"
+        },
+        {
+          "text": "Married Alfred T. Capps on 17 October 1888.",
+          "rating": "Confirmed",
+          "src": "S22"
+        },
+        {
+          "text": "Died at 8.30 on the evening of Tuesday 14 August 1923. Her funeral was held at the family home on North Church Street and she was buried in Diamond Grove Cemetery. Forest Siefkin and her sons Julian, Robert and Charles were among the bearers.",
+          "rating": "Confirmed",
+          "src": "S22"
+        },
+        {
+          "text": "Survived by two brothers, Henry W. Huntley of Chicago and a brother in Philadelphia, and a sister, Mrs. Mary Huntley Welch.",
+          "rating": "Confirmed",
+          "src": "S22"
         }
       ],
-      "open": "Dates and family not found."
+      "dates": "1865-1923"
     },
     {
       "id": "P12",
@@ -204,6 +289,11 @@
           "text": "1950 census, Glencoe: head of household, aged 58, born in Iowa; with his wife Eleanor C. and daughter Elizabeth C., 22.",
           "rating": "Confirmed",
           "src": "S16"
+        },
+        {
+          "text": "Graduated from Illinois College in 1912. Worked for Hibbard, Spencer, Bartlett and Co. in Chicago, studied law at the University of Chicago and from 1917 at Harvard, then joined the army. In February 1918 he was a sergeant and ordnance instructor at the San Antonio arsenal.",
+          "rating": "Confirmed",
+          "src": "S21"
         },
         {
           "text": "A biographical directory lists Martha Siefkin among his children.",
@@ -247,7 +337,7 @@
     },
     {
       "id": "P28",
-      "name": "Eleanor Capps Siefkin",
+      "name": "Mary Eleanor Capps Siefkin",
       "side": "gordon",
       "gen": 4,
       "living": false,
@@ -255,6 +345,21 @@
       "dates": "1891-1986",
       "relation": "great-grandmother (Martha's mother)",
       "facts": [
+        {
+          "text": "Married Forest Dewitt Siefkin at 8 o'clock on the evening of Thursday 7 February 1918, at her parents' home, 504 North Church Street, Jacksonville. Her father, Alfred T. Capps, gave her away. Forest's sister Ruth Siefkin of Chicago was maid of honour.",
+          "rating": "Confirmed",
+          "src": "S21"
+        },
+        {
+          "text": "She and Forest met as students at Illinois College and both graduated in the class of 1912. She then taught German and English at the college for several years, took a master's degree in English at Radcliffe College, and in 1917-18 taught at the La Grange, Illinois, high school. She resigned to marry and go with Forest to his army post in the south.",
+          "rating": "Confirmed",
+          "src": "S21"
+        },
+        {
+          "text": "Named as Eleanor Capps Siefkin, of Washington, D.C., among her mother's children in 1923.",
+          "rating": "Confirmed",
+          "src": "S22"
+        },
         {
           "text": "Married Forest DeWitt Siefkin on 7 February 1918. Their daughters were Sarah Ann, Martha and Elizabeth.",
           "rating": "Probable",
@@ -269,17 +374,12 @@
           "text": "Eleanor Siefkin of Glencoe, Illinois: born 30 June 1891, died June 1986, aged 94.",
           "rating": "Probable",
           "src": "S14"
-        },
-        {
-          "text": "Compiled family trees give her father as Alfred Tomlin Capps of Jacksonville, Illinois.",
-          "rating": "Uncertain",
-          "src": "S17"
         }
       ],
       "memory": [
         "The family remembered Martha's maiden name as Capps. Capps was in fact her mother's maiden name."
       ],
-      "open": "Her parents rest on compiled family trees only. A birth or marriage record would confirm them."
+      "open": "A birth record would confirm her birth date."
     },
     {
       "id": "P29",
@@ -809,6 +909,151 @@
       "living": true,
       "rating": "Family",
       "relation": "the person this is for"
+    },
+    {
+      "id": "P32",
+      "name": "Stephen Reid Capps",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1838-1914",
+      "relation": "3x great-grandfather (Alfred's father)",
+      "facts": [
+        {
+          "text": "Eldest son of Joseph Capps. Became his father's partner in the woolen mill in 1857 and was senior member of the firm in 1885.",
+          "rating": "Confirmed",
+          "src": "S26"
+        },
+        {
+          "text": "Died 4 August 1914 at his home on North Church Street, Jacksonville, a widower, and was buried in Diamond Grove Cemetery. His parents are given as Joseph Capps and Sarah Reid. The cemetery list gives his birth as 27 August 1838; the death abstract says 1836, Morgan County.",
+          "rating": "Probable",
+          "src": "S25"
+        },
+        {
+          "text": "Husband of Rhoda Tomlin and a trustee of the Illinois Female College (later MacMurray College).",
+          "rating": "Probable",
+          "src": "S28"
+        },
+        {
+          "text": "Five sons, the youngest Stephen R. Capps Jr., born October 1881, a geologist with the US Geological Survey in Alaska. In 1949 Stephen Jr. was survived by his sister Mrs. C. H. Rammelkamp, his brother Harry M. Capps, his sister Mrs. Ralph Dunlap, and his brothers Dr. Joseph A. Capps of Chicago and Dr. Edward Capps of Princeton.",
+          "rating": "Probable",
+          "src": "S27"
+        },
+        {
+          "text": "Edward Capps, born in Jacksonville on 21 December 1866, a son of Stephen Reid and Rhoda (Tomlin) Capps per Who's Who listings, was a Princeton professor of Greek, an editor of the first Loeb Classical Library volumes, and US Minister to Greece and Montenegro in 1920. He died at Princeton in 1950.",
+          "rating": "Probable",
+          "src": "S29"
+        },
+        {
+          "text": "INFERENCE: Alfred Tomlin Capps was his son. Three details point the same way: Alfred's middle name is Rhoda's maiden name; in 1914 Alfred and Harry M. Capps, who was Stephen's son, were given charge of Rhoda's estate; and Alfred's home in 1918, 504 North Church Street, is the house where Rhoda died in 1908. The Jacksonville Area Museum also calls Alfred's son Robert a great-grandson of Joseph Capps.",
+          "rating": "Probable",
+          "src": "S24"
+        }
+      ],
+      "open": "No record yet names Alfred as Stephen's son in so many words. Stephen's 1914 obituary would; the Journal for August 1914 is not among the scanned issues."
+    },
+    {
+      "id": "P33",
+      "name": "Rhoda Smith Tomlin",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1841-1908",
+      "relation": "3x great-grandmother (Alfred's mother)",
+      "facts": [
+        {
+          "text": "Born at Pleasant Plains, Illinois. Died 14 May 1908 at 504 North Church Street, Jacksonville; buried in Diamond Grove Cemetery. The cemetery list gives her birth as 31 December 1841.",
+          "rating": "Probable",
+          "src": "S25"
+        },
+        {
+          "text": "Graduated from the Illinois Female College, Jacksonville, in 1862, and later served as an alumnae trustee. A Mr. Tomlin of Pleasant Plains sent six daughters to the college; whether he was her father is not stated.",
+          "rating": "Probable",
+          "src": "S28"
+        }
+      ],
+      "open": "Her parents. The Tomlin family history (Rachel Tomlin Rankin, 1932) should name them."
+    },
+    {
+      "id": "P34",
+      "name": "Joseph Capps",
+      "side": "gordon",
+      "gen": 7,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1811-1872",
+      "relation": "4x great-grandfather (Stephen's father)",
+      "facts": [
+        {
+          "text": "Came from Kentucky in the autumn of 1838, having learned his trade as a machinist in Louisville. Spent the winter at Waverly, Morgan County, then in spring 1839 set up a wool-carding business in Jacksonville, the start of the Jacksonville Woolen Mills. Took his eldest son Stephen R. into partnership in 1857, his second son William E. in 1862 (Joseph Capps and Sons), and his third son Joseph L. was admitted in 1878 after his death. Died 10 March 1872.",
+          "rating": "Confirmed",
+          "src": "S26"
+        },
+        {
+          "text": "Buried in Diamond Grove Cemetery, 1811-1872.",
+          "rating": "Probable",
+          "src": "S25"
+        }
+      ],
+      "open": "His parents. Search snippets name them as Caleb and Martha (Williams) Capps of Kentucky; not yet read in a source."
+    },
+    {
+      "id": "P35",
+      "name": "Sarah Reid",
+      "side": "gordon",
+      "gen": 7,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1819-1892",
+      "relation": "4x great-grandmother (Stephen's mother)",
+      "facts": [
+        {
+          "text": "Named as Stephen R. Capps's mother on his death certificate abstract. Sara H. Capps, 1819-1892, is buried in Diamond Grove Cemetery.",
+          "rating": "Probable",
+          "src": "S25"
+        },
+        {
+          "text": "Listed in 1878 as Sarah Capps, widow of Joseph, living on Church Street.",
+          "rating": "Probable",
+          "src": "S26"
+        }
+      ]
+    },
+    {
+      "id": "P36",
+      "name": "William Franklin Huntley",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "relation": "3x great-grandfather (Anna's father)",
+      "facts": [
+        {
+          "text": "Named as Anna Laura Huntley's father, already dead, in her 1923 obituary.",
+          "rating": "Probable",
+          "src": "S22"
+        }
+      ],
+      "open": "Dates not yet found. A William Franklin Huntley is buried in Diamond Grove Cemetery."
+    },
+    {
+      "id": "P37",
+      "name": "Mary Morrison",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "relation": "3x great-grandmother (Anna's mother)",
+      "facts": [
+        {
+          "text": "Named as Anna Laura Huntley's mother, Mary Morrison Huntley, in her 1923 obituary.",
+          "rating": "Probable",
+          "src": "S22"
+        }
+      ],
+      "open": "Dates not yet found. A Mary Morrison Huntley is buried in Diamond Grove Cemetery."
     }
   ],
   "unlinked": [
