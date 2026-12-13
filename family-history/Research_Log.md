@@ -212,3 +212,17 @@ Margaret Hall's parents: NOT FOUND. Free birth index ends 1924; she was born abo
 - Victorian BDM index, Hall + place Clunes: births 1900-1924, marriages 1900-1950, deaths 1930-1988: NO RESULTS (filter verified with a known Williamstown record). INFERENCE: Margaret's Hall family was not registered at Clunes; she probably came to Clunes later.
 - Hall deaths 1950-1988, all Victoria: 2,505 results; too many to use without a parent's name or a place.
 Best next source: the 1950 marriage certificate (reg. 4426/1950), which names both brides' parents, birthplaces and ages. Paid; needs the user to order (Claude does not buy).
+
+## Round 21 (13 Dec 2026): Gordon searches, run directly
+Read in full:
+- Martha Gordon obituary, Bainbridge Review, Nov 2008 (S1). New: first job as wage analyst, War Labor Board, Chicago; avocado farm in San Diego County for 20 years; family emigrated to Australia in 1967; 15 years planting citrus and avocado orchards on the Murray River, South Australia; librarian in Adelaide and Renmark; social work at Flinders; returned to the US in 1982; 5 years in Raleigh, North Carolina; then Boulder, Colorado; Bainbridge Island from 2000; "her beloved Old Mission, Mich., woodlands". Probable.
+  Conflict: the 1998 UChicago alumni note (S2) says she returned to Chicago and retired to Colorado in 1993. RULING: prefer the obituary for places (written by family, later and fuller); keep S2 for the 1980 divorce.
+- Forest D. Siefkin, Wikipedia (S4). New: Wichita lawyer; IRS trial division 1923; US Board of Tax Appeals 1927-29 (Coolidge); International Harvester legal department from 1929, VP and general counsel, retired 1957, director to 1959; Glencoe village president 1935-40; died 30 Jan 1964 aged 72 (Chicago Tribune 31 Jan 1964, p.16). Probable.
+Blocked: Prabook (Cloudflare check, stopped). Find a Grave (403). FamilySearch (login, not attempted).
+1950 census (National Archives site, S12):
+- Name index (machine-read handwriting) for San Diego County: "Gordon John" gives 3,773 + 5,487 loose hits; scanned all of them for a Gordon head with John or Martha: none matching.
+- Read by eye every page of the rural Fallbrook districts 37-83 (49 pages), 37-84 (55), 37-85 (42, includes Camp Pendleton and Naval Ammunition Depot housing) and 37-87 (10). No Gordon household.
+- Fallbrook town district 37-247: the two Gordon households are Douglas J. Gordon (41, b. New York) and Donald C. Gordon (41, b. Illinois). Neither is John and Martha.
+- Not read: Fallbrook town districts 37-247 and 37-248 in full; anywhere outside Fallbrook.
+INFERENCE: the family was not at Fallbrook on 1 April 1950. They may have bought the farm later in 1950, or still been elsewhere (Navy posting, Chicago, Michigan). Forest was born about 1950 in California; his birth record would place them.
+Next: 1950 census for Martha Gordon in Illinois (Cook County, Glencoe) and in Navy towns; California birth index for Forest (living, so not searched by Claude: ask the family where he was born).
