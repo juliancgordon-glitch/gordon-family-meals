@@ -260,3 +260,17 @@ Siefkin / Capps:
 - A user tree on genealogy.com (Harvey G. Tomlin) lists "Martha Eleanor Siefkin", Sarah Anne and Elizabeth (search snippet). genealogy.com host added; page blocked by Cloudflare. Stopped. Middle name Eleanor: Uncertain, not added to the tree.
 - Wichita State Tihen notes (Wichita Eagle and Beacon, yearly indexes) added as a host and searched in full for Siefkin and Capps: no Siefkin wedding or Capps family entry relevant (one Mae B. Siefkin, wife of Mac Short, 1948; one Laura Capps Conklin, 1945; links not established).
 Next: John's origins need a record the family holds or a paid source: his Navy service record (NARA, St Louis, OMPF; free to next of kin), his 1967 Australian migration file (NAA, free to view in reading room / digitisation on request), or Martha and John's marriage record (about 1944-46, probably Florida or Illinois).
+
+## Round 25 (13 Dec 2026): Siefkin and Capps lines; Hugh Taylor Gordon
+New FAMILY MEMORY: John's father was Hugh Taylor Gordon; family connection to General John Brown Gordon ("in Tennessee"); Simpson is a family name.
+- "Hugh Taylor Gordon": only hit is the author of the James Bryce Historical Prize Essay for 1907 (Treaty of Washington, 1842; University Press, 1908), catalogued under UC Berkeley. Identity with John's father NOT established. Uncertain lead.
+- 1950 census searched for Hugh Gordon (CA, IL, TN, GA, NY, WA, OR, AZ, KS, MI, FL, TX; first 8 index pages each): none. He may have died before 1950.
+- General John Brown Gordon (Wikipedia, read): born Upson County, Georgia, 1832; died Miami 1904; Confederate general, governor of Georgia. Georgia, not Tennessee. No link found.
+Siefkin:
+- 1950 census, Glencoe ED 16-473 sheet 1 lines 25-28 (image read): Forest D. Siefkin, head, 58, b. Iowa; Eleanor C., wife, 58, b. Illinois; Elizabeth C., daughter, 22, b. Ill.; plus a maid. (Index misread as "Suffin".) Confirmed for these entries.
+- Dedrick R. Siefkin's origin: not found (searches). George Siefkin co-founded Foulston Siefkin law firm, Wichita, 1919 (firm history snippet).
+Capps:
+- Ancestry record summaries (snippets, S17): Eleanor Capps b. 30 Jun 1891 Illinois, d. 1986 Glencoe, father Alfred Tomlin Capps; Robert Miner Capps b. 16 Nov 1894 Jacksonville, Morgan Co., IL, parents Alfred Tomlin Capps and Anna (Emma) Laura Huntley; Alfred b. 1863 (Tomlin descendants index). Uncertain (compiled trees).
+- Jacksonville Area Museum (snippet, S18): Robert, b. 16 Nov 1894 to Alfred and Anna Capps, great-grandson of Joseph and Sarah Capps (Jacksonville Woolen Mills, founded 1839; J. Capps & Sons). Stephen R. Capps (eldest son) married Rhoda Tomlin; their third son Edward Capps b. 1866.
+- INFERENCE (Uncertain): Alfred Tomlin Capps (b. 1863) was a son of Stephen R. Capps and Rhoda Tomlin (middle name; museum's great-grandson statement fits). Then Edward Capps (1866-1950), Princeton classicist and US Minister to Greece 1920, was Eleanor's uncle.
+- Source to read: Rachel Tomlin Rankin, The Tomlin Family (Torch Press, 1932), includes Capps.

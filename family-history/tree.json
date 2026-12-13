@@ -82,6 +82,31 @@
    "title": "Report from Australia, Ross Richards, California Avocado Society Yearbook 1994, 78:47-50",
    "url": "https://www.avocadosource.com/CAS_Yearbooks/CAS_78_1994/cas_1994_PG_047-050.pdf",
    "note": "page read in full by Claude, 13 Dec 2026"
+  },
+  "S16": {
+   "title": "1950 US Census, Glencoe, Cook County, Illinois, ED 16-473, sheet 1, lines 25-28 (Siefkin household)",
+   "url": "https://1950census.archives.gov/search/?county=Cook&ed=16-473&name=Siefkin&page=1&state=IL",
+   "note": "page image read by Claude, 13 Dec 2026"
+  },
+  "S17": {
+   "title": "Ancestry public record summaries: Eleanor Capps (b. 30 Jun 1891 Illinois, d. 1986 Glencoe), father Alfred Tomlin Capps; Robert Miner Capps (b. 16 Nov 1894 Jacksonville), parents Alfred Tomlin Capps and Anna (Emma) Laura Huntley",
+   "url": "https://www.ancestry.com/genealogy/records/results?firstName=eleanor&lastName=capps",
+   "note": "compiled family trees, seen as search snippets only"
+  },
+  "S18": {
+   "title": "Nice Threads! The History of J. Capps & Sons, Ltd, Jacksonville Area Museum; J. C. Capps & Sons collection, Chronicling Illinois",
+   "url": "http://www.jacksonvilleareamuseum.org/nice-threads-the-history-of-j-capps-sons-ltd/",
+   "note": "seen as search snippets only"
+  },
+  "S19": {
+   "title": "John Brown Gordon, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Brown_Gordon",
+   "note": "article read by Claude, 13 Dec 2026"
+  },
+  "S20": {
+   "title": "The Treaty of Washington, concluded August 9, 1842 ... The James Bryce historical prize essay for 1907, by Hugh Taylor Gordon (University Press, 1908)",
+   "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupname?key=University+of+California%2C+Berkeley",
+   "note": "catalogue entry seen as search snippet only"
   }
  },
  "people": [
@@ -121,6 +146,51 @@
    ]
   },
   {
+   "id": "P30",
+   "name": "Alfred Tomlin Capps",
+   "side": "gordon",
+   "gen": 5,
+   "living": false,
+   "rating": "Uncertain",
+   "dates": "b. 1863",
+   "relation": "2x great-grandfather (Eleanor's father)",
+   "facts": [
+    {
+     "text": "Of Jacksonville, Illinois. Compiled trees name him as the father of Eleanor Capps (b. 1891) and of Robert Miner Capps (b. 16 Nov 1894, Jacksonville).",
+     "rating": "Uncertain",
+     "src": "S17"
+    },
+    {
+     "text": "The Jacksonville Area Museum names Robert Capps, born 16 November 1894 to Alfred and Anna Capps, as a great-grandson of Joseph and Sarah Capps, founders of the Jacksonville Woolen Mills (1839).",
+     "rating": "Probable",
+     "src": "S18"
+    },
+    {
+     "text": "INFERENCE: his middle name Tomlin suggests he was a son of Stephen R. Capps and Rhoda Tomlin, which would make the classicist and US Minister to Greece Edward Capps (1866-1950) his younger brother.",
+     "rating": "Uncertain",
+     "src": "S18"
+    }
+   ],
+   "open": "Parents not shown by a record. Family business role (J. Capps & Sons) not yet shown."
+  },
+  {
+   "id": "P31",
+   "name": "Anna (Emma) Laura Huntley",
+   "side": "gordon",
+   "gen": 5,
+   "living": false,
+   "rating": "Uncertain",
+   "relation": "2x great-grandmother (Eleanor's mother)",
+   "facts": [
+    {
+     "text": "Named in compiled trees as the wife of Alfred Tomlin Capps and mother of Robert Miner Capps; the museum calls Robert's mother Anna.",
+     "rating": "Uncertain",
+     "src": "S17"
+    }
+   ],
+   "open": "Dates and family not found."
+  },
+  {
    "id": "P12",
    "name": "Forest DeWitt Siefkin",
    "side": "gordon",
@@ -130,6 +200,11 @@
    "dates": "1891-1964",
    "relation": "great-grandfather (Martha's father)",
    "facts": [
+    {
+     "text": "1950 census, Glencoe: head of household, aged 58, born in Iowa; with his wife Eleanor C. and daughter Elizabeth C., 22.",
+     "rating": "Confirmed",
+     "src": "S16"
+    },
     {
      "text": "A biographical directory lists Martha Siefkin among his children.",
      "rating": "Probable",
@@ -186,15 +261,47 @@
      "src": "S5"
     },
     {
+     "text": "1950 census, Glencoe: Eleanor C. Siefkin, wife, aged 58, born in Illinois.",
+     "rating": "Confirmed",
+     "src": "S16"
+    },
+    {
      "text": "Eleanor Siefkin of Glencoe, Illinois: born 30 June 1891, died June 1986, aged 94.",
      "rating": "Probable",
      "src": "S14"
+    },
+    {
+     "text": "Compiled family trees give her father as Alfred Tomlin Capps of Jacksonville, Illinois.",
+     "rating": "Uncertain",
+     "src": "S17"
     }
    ],
    "memory": [
     "The family remembered Martha's maiden name as Capps. Capps was in fact her mother's maiden name."
    ],
-   "open": "Parents and birthplace not found. Probably from Wichita, where she married, but not yet shown."
+   "open": "Her parents rest on compiled family trees only. A birth or marriage record would confirm them."
+  },
+  {
+   "id": "P29",
+   "name": "Hugh Taylor Gordon",
+   "side": "gordon",
+   "gen": 4,
+   "living": false,
+   "rating": "Family",
+   "relation": "great-grandfather (John's father)",
+   "facts": [
+    {
+     "text": "A Hugh Taylor Gordon wrote the James Bryce Historical Prize Essay for 1907, on the 1842 Treaty of Washington (published 1908). Whether he is the same man is not known.",
+     "rating": "Uncertain",
+     "src": "S20"
+    }
+   ],
+   "memory": [
+    "John's father was Hugh Taylor Gordon.",
+    "Simpson is a family name on this side.",
+    "The family has a connection to General John Brown Gordon."
+   ],
+   "open": "No record yet. Birth, marriage, wife's name and where he lived all unknown."
   },
   {
    "id": "P2",
