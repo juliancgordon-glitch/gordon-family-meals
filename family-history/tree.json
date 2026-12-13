@@ -307,6 +307,11 @@
    "title": "The Eastern Recorder (Kellerberrin, WA), Thursday 9 March 1950, p. 5, \"Wedding Bells: Congdon-Hall\"",
    "url": "https://trove.nla.gov.au/newspaper/",
    "note": "article text found on Trove and supplied by the user, 13 Dec 2026"
+  },
+  "S61": {
+   "title": "Benalla Standard (Vic.), Tuesday 28 November 1939, p. 5: \"Obituary: Mr. Frank Hall\"",
+   "url": "https://trove.nla.gov.au/newspaper/",
+   "note": "article text found on Trove and supplied by the user, 13 Dec 2026"
   }
  },
  "people": [
@@ -1144,7 +1149,7 @@
     "Maiden name Hall.",
     "Lived in Clunes, near Ballarat."
    ],
-   "open": "Born about 1929, probably in Western Australia (INFERENCE: she grew up at Daadenning Creek). Her mother's first name is not yet known; family memory, held loosely, says Anne. Next: Frank Hall's death before 1950 and the family at Daadenning Creek in the WA papers on Trove (Eastern Recorder, Merredin Mercury); Margaret's birth in the WA index.",
+   "open": "Her birth: probably in Victoria about 1928-29, before the family moved to Western Australia (INFERENCE from the 1939 obituary); the Victorian birth index is closed after 1924. Her brother Jack Hall was probably born about 1926.",
    "nickname": "Grandma Woolie"
   },
   {
@@ -2837,7 +2842,7 @@
   },
   {
    "id": "P107",
-   "name": "Frank Hall",
+   "name": "Frank Rogerson Hall",
    "side": "congdon",
    "gen": 4,
    "living": false,
@@ -2848,12 +2853,34 @@
      "text": "Of Daadenning Creek, Western Australia; described in March 1950 as \"the late Mr. Frank Hall\", so he died before then. Father of Margaret and of Jack Hall.",
      "rating": "Probable",
      "src": "S60"
+    },
+    {
+     "text": "Died at Kellerberrin, Western Australia, at 9.30 a.m. on 27 November 1939, aged 49; he had caught pneumonia, which affected his heart. Born at the old Hall homestead at Goorambat, near Benalla, and farmed there with his brothers. A keen member of the 8th and 16th Light Horse, where he gained his commission; among the first to enlist in 1914, and, the paper says, a lieutenant of the 4th Light Horse at the landing at Gallipoli. After the war he returned to Goorambat; married Miss Elsie Wilson of Lakes Entrance about 1925; about 1929 the couple moved to Kellerberrin, where he farmed. Survived by his wife, a son and a daughter. \"Of a happy and genial disposition.\"",
+     "rating": "Confirmed",
+     "src": "S61"
+    },
+    {
+     "text": "Brothers and sisters named in 1939: Jack (of Goorambat), Robert (dead), Bessie (Mrs. Frank Saunders, Goorambat), Susanne (Mrs. E. W. Parkes, dead), Marion (Mrs. W. Hair, dead), Margaret and Mary (Goorambat).",
+     "rating": "Confirmed",
+     "src": "S61"
+    },
+    {
+     "text": "Birth registered at Benalla in 1889 as Frank Rogerson Hall (18711/1889). Married Elsie Wilson in Victoria in 1925 (301/1925).",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "INFERENCE linking the obituary to Margaret's father: both describe a Frank Hall farming in the Kellerberrin district who was dead by 1950 and left one son and one daughter; the wedding report names the son Jack and the daughter Margaret.",
+     "rating": "Probable",
+     "src": "S60"
     }
-   ]
+   ],
+   "dates": "1889-1939",
+   "open": "His parents. The obituary calls him a son of the late Mr. and Mrs. John Hall of Goorambat. The Victorian birth index, as transcribed, gives his father as \"Jas Stimpson\" and his mother as \"Nicholas Johnson\", born Sharp; the same couple appear for a John Hall born at Benalla in 1880 (\"Nicholas Rogerson\", born Sharp), and a Margaret Hall born at Benalla in 1878 has James Hall and Matilda Sharp. John and Margaret match two of the siblings in the obituary. INFERENCE: his parents were James (Stimpson?) Hall and Matilda Sharp, and the \"John\" in the obituary is a slip; the birth certificate would settle it. His war service: the AIF service record (National Archives) has not been seen."
   },
   {
    "id": "P108",
-   "name": "Mrs. Hall",
+   "name": "Elsie Wilson",
    "side": "congdon",
    "gen": 4,
    "living": false,
@@ -2861,11 +2888,27 @@
    "relation": "great-grandmother (Margaret's mother)",
    "facts": [
     {
-     "text": "Widow of Frank Hall; in March 1950 \"now of Kooyong, Victoria\". She received the guests at Margaret's wedding reception at Kew. Her first name is not yet known; family memory, held loosely, says Anne.",
+     "text": "Miss Elsie Wilson of Lakes Entrance married Frank Hall about 1925.",
+     "rating": "Confirmed",
+     "src": "S61"
+    },
+    {
+     "text": "Married Frank Rogerson Hall in Victoria in 1925 (301/1925).",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "As Mrs. Hall, widow of Frank Hall of Daadenning Creek, she was living at Kooyong, Victoria, in March 1950 and received the guests at Margaret's wedding reception at Kew.",
      "rating": "Probable",
      "src": "S60"
+    },
+    {
+     "text": "Candidate death: Elsie Hall died at Mallacoota in 1978 aged 82, daughter of Robert James Wilson and Mary (5036/1978). Her Wilson maiden name and the East Gippsland setting, near Lakes Entrance, both fit; not yet proved.",
+     "rating": "Uncertain",
+     "src": "S11"
     }
-   ]
+   ],
+   "open": "Her birth and parents. The family thought one of Margaret's parents might be called Anne; the records name her mother Elsie."
   }
  ],
  "unlinked": [

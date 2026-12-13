@@ -516,3 +516,18 @@ INFERENCE: "Jack Congdon" is probably the John Edward Daniel Congdon who married
 Checked: Victorian deaths, Hall given Ann*, 1950-1995 (118 entries): no entry names a spouse Frank; the index rarely gives spouses before the 1980s, so this neither finds nor rules out Mrs. Hall.
 
 Next: WA papers on Trove (Eastern Recorder, Merredin Mercury) for Frank Hall's death and the Hall family at Daadenning Creek; Margaret's birth about 1929 in the WA index (its online site is not on this session's allowed hosts).
+
+## Round 44: Frank Hall's obituary (13 Dec 2026)
+
+Supplied by the user from Trove: Benalla Standard, Tue 28 Nov 1939, p. 5, "Obituary: Mr. Frank Hall" (S61). Died Kellerberrin WA "yesterday morning" [27 Nov 1939], aged 49; son of the late Mr. and Mrs. John Hall of Goorambat; Light Horse, lieutenant 4th LH at Gallipoli (per the paper); married Miss Elsie Wilson of Lakes Entrance about 1925; to Kellerberrin about 1929; wife, son and daughter; siblings Jack, Robert (dec.), Bessie (Mrs. Frank Saunders), Susanne (Mrs. E. W. Parkes, dec.), Marion (Mrs. W. Hair, dec.), Margaret, Mary.
+
+Link to Margaret: Kellerberrin district, dead by 1950, one son and one daughter (S60: Jack and Margaret). Probable.
+
+Victorian index (S11):
+- Marriage Frank Rogerson Hall / Elsie Wilson 1925, 301/1925 (agrees with "fourteen years ago").
+- Birth Frank Rogerson Hall, Benalla 1889, 18711/1889; parents as transcribed: father "Jas Stimpson", mother "Nicholas Johnson" née Sharp.
+- Births at Benalla: John 1880 (582/1880; father "Jas Stimpson", mother "Nicholas Rogerson" née Sharp); Margaret 1878 (6883/1878; father James Hall, mother Matilda née Sharp). John and Margaret match obituary siblings Jack and Margaret. INFERENCE: parents James (Stimpson?) Hall and Matilda Sharp; the obituary's "John Hall" may be a slip. Not settled.
+- Candidate death of Elsie: Elsie Hall, Mallacoota 1978, aged 82, parents Robert James Wilson and Mary (5036/1978). Uncertain.
+- Family memory "Anne" not supported: the records name Margaret's mother Elsie.
+
+Next: AIF service record of Frank Rogerson Hall (NAA B2455); Frank's birth certificate (paid; ask); Elsie Wilson's birth about 1896 near Lakes Entrance (index); Kellerberrin and Merredin papers on Trove for his WA years.
