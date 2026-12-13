@@ -338,3 +338,20 @@ Still wanted: Stephen R. Capps's obituary, Aug 1914, which would name all his ch
   - Martin's exact birth date;
   - the names of Martin's second daughter and of Marion's sister;
   - Julian's dates and family.
+
+## Round 31: tracing the lines back to Europe
+
+- Gordon: the 1934 book (S30) says John George Gordon, a Scot, landed at Charleston in 1724. He married Mary Sarah Chapman in Maryland and settled near Fredericksburg. The book gives no birthplace and cites no record. Added P69 and P70 (Uncertain).
+- Mouchemore: the Victorian death index (S11) gives Daniel Mouchemore, d. Queenscliff 1890 aged 62, with parents Wm Cole Mouchemore and Grace Laurence White. The Mitchelmore study (S9) gives his birthplace as Dartmouth, Devon. Index entries for William (b. Mordialloc 1862, d. 1895), Peter and John Whyet name the mother as Mouritz or Moritz. Daniel jr (husband of Mary Carver) has no death entry in Victoria to 1950, so his parents are still an INFERENCE. Added P71-P74 (Uncertain).
+- Congdon: genealogy.congdon.family is now reachable. Its tree, compiled from indexes (S44), gives:
+  - Edward Congdon, son of William, born about 1840; married Sophia Grace Molkin Jury at Adelaide in 1867; children born in Adelaide 1870-85 and at Footscray from 1888;
+  - Edward Randolph born at Adelaide in 1879 (the Victorian death index says Fitzroy: conflict);
+  - E.R.'s first marriage in 1908 to Hilda Jane Hannaford.
+  The Victorian index also has Edw. Congdon d. Footscray 1915 aged 76 (INFERENCE: the same man). Added P75 William Congdon (Uncertain). Birthplace in England not found.
+- Lawrence: Groton vital records (S45) list children of Capt. Asa and Abigail born 1771-83. Asa's own birth and parents are not in Groton births, and the Lawrence genealogies of 1857 and 1876 and Green (1907) do not place him. The link to John Lawrence of Wisset is not made.
+- Siefkin: D. R. Siefkin and Sarah E. Leivan, marriage licence, Dixon, Illinois, March 1888 (S46). Origin still not found.
+- Next sources:
+  - South Australian BDM index (Genealogy SA) for the Congdon and Jury births and the 1867 marriage;
+  - Daniel Mouchemore jr's death outside Victoria;
+  - assisted-passenger lists for Port Phillip (PROV) for Daniel White Mouchemore;
+  - an 1890s Iowa or Kansas county history for D. R. Siefkin.

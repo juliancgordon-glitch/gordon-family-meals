@@ -222,6 +222,21 @@
       "title": "Harvard College class reports: Marshall Stimson, born Cambridge, Mass., 21 May 1876, son of Martin Webster Stimson and Ella Caroline Marshall",
       "url": "https://archive.org/details/harvardcollegec06goog",
       "note": "search hit text"
+    },
+    "S44": {
+      "title": "Congdon / Truscott Genealogy (G. Congdon), \"Other Congdons: Edward Congdon, SA and Vic\", a descendant tree compiled from state indexes",
+      "url": "https://genealogy.congdon.family/others/congdon-odt05.php",
+      "note": "read; the compiler says certificates should be obtained to confirm it"
+    },
+    "S45": {
+      "title": "Vital Records of Groton, Massachusetts, to the end of the year 1849, vol. 1 (births)",
+      "url": "https://archive.org/details/vitalrecordsofgr0001vari",
+      "note": "read (OCR text)"
+    },
+    "S46": {
+      "title": "Dixon Evening Telegraph (Dixon, Illinois), 6 March 1888: marriage licences",
+      "url": "https://archive.org/details/dixon-evening-telegraph-1888-03-06",
+      "note": "read (OCR text)"
     }
   },
   "people": [
@@ -240,6 +255,11 @@
           "text": "Born 1861, died 1937. Father of six, including Forest and George.",
           "rating": "Probable",
           "src": "S3"
+        },
+        {
+          "text": "A marriage licence for D. R. Siefkin and Sarah E. Leivan was listed at Dixon, Illinois, in March 1888.",
+          "rating": "Probable",
+          "src": "S46"
         }
       ]
     },
@@ -777,6 +797,11 @@
           "text": "Children born at Williamstown include Mona Grace (1914), Helen Mary (1916), Geoffrey Mouchemore (1917), Keenie Sophia (1919) and Joan Olive (1924).",
           "rating": "Probable",
           "src": "S11"
+        },
+        {
+          "text": "A compiled tree gives his birth as Adelaide, 1879, where his older brothers and sisters were born; his Victorian death entry says Fitzroy. One of the two is wrong. The same tree gives a first marriage in 1908 to Hilda Jane Hannaford, who died in 1911, with a daughter born in 1909.",
+          "rating": "Uncertain",
+          "src": "S44"
         }
       ]
     },
@@ -818,8 +843,20 @@
           "text": "Named as a parent of Edward Randolph Congdon (and of Ralph Herbert Congdon) in the Victorian death index.",
           "rating": "Probable",
           "src": "S11"
+        },
+        {
+          "text": "Born about 1840; married Sophia Grace Molkin Jury at Adelaide, South Australia, in 1867. Their children were born in Adelaide from 1870 to 1885 and at Footscray, Victoria, from 1888.",
+          "rating": "Uncertain",
+          "src": "S44"
+        },
+        {
+          "text": "An Edw. Congdon died at Footscray in 1915 aged 76 (reg. 1433/1915); parents not stated. INFERENCE: probably this Edward, as the age fits a birth about 1839-40 and the family lived at Footscray.",
+          "rating": "Uncertain",
+          "src": "S11"
         }
-      ]
+      ],
+      "dates": "c.1840-?",
+      "open": "His birthplace and when he came to Australia. The surname is common in Cornwall and Devon, but no record yet says where he was born."
     },
     {
       "id": "P25",
@@ -834,8 +871,14 @@
           "text": "Named as a parent of Edward Randolph Congdon (and of Ralph Herbert Congdon) in the Victorian death index.",
           "rating": "Probable",
           "src": "S11"
+        },
+        {
+          "text": "Sophia Grace Molkin Jury, born about 1850; married at Adelaide in 1867; died at West Melbourne in 1905.",
+          "rating": "Uncertain",
+          "src": "S44"
         }
-      ]
+      ],
+      "dates": "c.1850-1905"
     },
     {
       "id": "P26",
@@ -1668,9 +1711,15 @@
           "text": "Born at Groton, Massachusetts, 1737; died at Gray, Maine, 1804. Commanded a company of Massachusetts militia at the Lexington Alarm and fought at Bunker Hill under Col. William Prescott; served 1778-79 in Col. Thomas Poor's regiment. Married Abigail King.",
           "rating": "Probable",
           "src": "S40"
+        },
+        {
+          "text": "Groton's town records list children of Capt. Asa and Abigail Lawrence born there: Diadema (24 Aug 1771), Philomela (22 Oct 1773), Horatio Gates (11 Jun 1778) and Henery (16 Mar 1783).",
+          "rating": "Confirmed",
+          "src": "S45"
         }
       ],
-      "dates": "1737-1804"
+      "dates": "1737-1804",
+      "open": "His parents. The Lawrence genealogies of 1857-1876 do not place him; most Groton Lawrences descend from John Lawrence of Wisset, Suffolk, who settled at Watertown, but that link is not shown for Asa."
     },
     {
       "id": "P62",
@@ -1815,6 +1864,137 @@
         }
       ],
       "dates": "1905-1985"
+    },
+    {
+      "id": "P69",
+      "name": "John George Gordon",
+      "side": "gordon",
+      "gen": 9,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "6x great-grandfather (Charles's father); the emigrant",
+      "facts": [
+        {
+          "text": "A young Scot, said to be of the noble Gordon family, who came to America in 1724, landing at Charleston, South Carolina. He moved to Maryland, married Mary Sarah Chapman there against her family's wishes, and settled near Fredericksburg, Virginia, where they raised a large family. The book gives no birthplace in Scotland and cites no record for the crossing.",
+          "rating": "Uncertain",
+          "src": "S30"
+        }
+      ],
+      "open": "His birthplace in Scotland. The book's claim of noble descent is not traced generation by generation."
+    },
+    {
+      "id": "P70",
+      "name": "Mary Sarah Chapman",
+      "side": "gordon",
+      "gen": 9,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "6x great-grandmother",
+      "facts": [
+        {
+          "text": "Niece of a Dr. Chapman, described as an English physician of note; disinherited after a secret marriage to John George Gordon in Maryland. Mother of Mary (b. 7 Nov 1728) and Charles (b. 8 Aug 1730).",
+          "rating": "Uncertain",
+          "src": "S30"
+        }
+      ]
+    },
+    {
+      "id": "P71",
+      "name": "Daniel White Mouchemore",
+      "side": "congdon",
+      "gen": 6,
+      "living": false,
+      "rating": "Uncertain",
+      "dates": "c.1828-1890",
+      "relation": "3x great-grandfather (INFERENCE: father of Daniel)",
+      "facts": [
+        {
+          "text": "Born at Dartmouth, Devon, England.",
+          "rating": "Uncertain",
+          "src": "S9"
+        },
+        {
+          "text": "Died at Queenscliff in 1890 aged 62; parents Wm Cole Mouchemore and Grace Laurence White (reg. 17262/1890).",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "Father, with Elizabeth Mouritz, of William (born Mordialloc 1862, died Queenscliff 1895), and of Peter and John Whyet, whose death entries name their mother as Caroline Moritz or Mouritz.",
+          "rating": "Probable",
+          "src": "S11"
+        }
+      ],
+      "open": "A record naming him as father of Daniel who married Mary Carver; and when he sailed for Victoria."
+    },
+    {
+      "id": "P72",
+      "name": "Elizabeth Caroline Mouritz",
+      "side": "congdon",
+      "gen": 6,
+      "living": false,
+      "rating": "Uncertain",
+      "dates": "1822-1904",
+      "relation": "3x great-grandmother (INFERENCE)",
+      "facts": [
+        {
+          "text": "Born in Dublin in 1822; died at Queenscliff in 1904.",
+          "rating": "Uncertain",
+          "src": "S9"
+        },
+        {
+          "text": "The Mitchelmore study also quotes a source giving Daniel White Mouchemore's wife as Elizabeth Caroline Wayth; whether that was an earlier married name is not known.",
+          "rating": "Uncertain",
+          "src": "S9"
+        }
+      ]
+    },
+    {
+      "id": "P73",
+      "name": "William Cole Mouchemore",
+      "side": "congdon",
+      "gen": 7,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "4x great-grandfather (INFERENCE)",
+      "facts": [
+        {
+          "text": "Named as father of Daniel Mouchemore in Daniel's 1890 death entry.",
+          "rating": "Uncertain",
+          "src": "S11"
+        }
+      ]
+    },
+    {
+      "id": "P74",
+      "name": "Grace Lawrence White",
+      "side": "congdon",
+      "gen": 7,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "4x great-grandmother (INFERENCE)",
+      "facts": [
+        {
+          "text": "Named as mother of Daniel Mouchemore in Daniel's 1890 death entry (spelled Grace Laurence White).",
+          "rating": "Uncertain",
+          "src": "S11"
+        }
+      ]
+    },
+    {
+      "id": "P75",
+      "name": "William Congdon",
+      "side": "congdon",
+      "gen": 6,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "3x great-grandfather (Edward's father)",
+      "facts": [
+        {
+          "text": "Given as the father of Edward Congdon in a descendant tree compiled from indexes.",
+          "rating": "Uncertain",
+          "src": "S44"
+        }
+      ]
     }
   ],
   "unlinked": [
