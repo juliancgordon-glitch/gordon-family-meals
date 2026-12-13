@@ -490,3 +490,7 @@ Facts: Mrs. Geoff Congdon, 27, of Twyford St, Williamstown; husband drowned Thur
 Checked: Victorian marriage index, Congdon 1930-1960, for Geoffrey's sisters: Mona Grace m. Thomas Lawn Deller 1938 (13660); Helen Mary m. Jas Alex Robertson 1942 (11716); Keenie Sophia m. Dedrick Geo Dyson 1940 (16800); Joan Olive m. Augustus Wm Hewet 1947 (10348). No Congdon-Ewart marriage. INFERENCE: "Mrs. J. Ewart" may be Mrs. Joan Hewet.
 
 To ask the family: the article's baby Robert; the family list of Anne's siblings has Geoffrey and Jeannie but no Robert.
+
+## Round 40: Robert and Jeannie (13 Dec 2026)
+
+Family memory from the user: the baby Robert in the 1957 Argus article is the uncle the family calls Geoffrey (he goes by his middle name). Jeannie was born later to another father and took the surname Leon. INFERENCE: her father was John Peter Leon, whom Margaret married in 1960 (S11). Anne, Edward, Alison, Geoffrey and Jamie moved from Family to Probable (the 1957 article and the family list agree). No living person searched.

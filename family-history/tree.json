@@ -1127,8 +1127,11 @@
    "side": "congdon",
    "gen": 2,
    "living": true,
-   "rating": "Family",
-   "relation": "mother"
+   "rating": "Probable",
+   "relation": "mother",
+   "memory": [
+    "Named as Anne in The Argus, 12 January 1957 (S59)."
+   ]
   },
   {
    "id": "P16",
@@ -1136,11 +1139,12 @@
    "side": "congdon",
    "gen": 2,
    "living": true,
-   "rating": "Family",
+   "rating": "Probable",
    "relation": "uncle",
    "sib": true,
    "memory": [
-    "Margaret's 2016 notice names a son Edward, which agrees."
+    "Margaret's 2016 notice names a son Edward, which agrees.",
+    "Named as Teddy, eldest of the five children, in The Argus, 12 January 1957 (S59)."
    ]
   },
   {
@@ -1149,9 +1153,12 @@
    "side": "congdon",
    "gen": 2,
    "living": true,
-   "rating": "Family",
+   "rating": "Probable",
    "relation": "aunt",
-   "sib": true
+   "sib": true,
+   "memory": [
+    "Named as Allison in The Argus, 12 January 1957 (S59)."
+   ]
   },
   {
    "id": "P18",
@@ -1159,9 +1166,12 @@
    "side": "congdon",
    "gen": 2,
    "living": true,
-   "rating": "Family",
+   "rating": "Probable",
    "relation": "uncle",
-   "sib": true
+   "sib": true,
+   "memory": [
+    "The baby named Robert in The Argus, 12 January 1957 (S59). The family says he goes by his middle name, Geoffrey."
+   ]
   },
   {
    "id": "P19",
@@ -1169,9 +1179,12 @@
    "side": "congdon",
    "gen": 2,
    "living": true,
-   "rating": "Family",
+   "rating": "Probable",
    "relation": "mother's sibling",
-   "sib": true
+   "sib": true,
+   "memory": [
+    "Named as Jamie in The Argus, 12 January 1957 (S59)."
+   ]
   },
   {
    "id": "P20",
@@ -1180,8 +1193,11 @@
    "gen": 2,
    "living": false,
    "rating": "Family",
-   "relation": "aunt",
-   "sib": true
+   "relation": "aunt (your mother's half-sister)",
+   "sib": true,
+   "memory": [
+    "Born after 1957 to Margaret and a later husband; the family says she took the surname Leon. INFERENCE: her father was John Peter Leon, whom Margaret married in 1960 (S11)."
+   ]
   },
   {
    "id": "P0",
