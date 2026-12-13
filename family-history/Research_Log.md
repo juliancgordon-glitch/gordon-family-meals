@@ -274,3 +274,10 @@ Capps:
 - Jacksonville Area Museum (snippet, S18): Robert, b. 16 Nov 1894 to Alfred and Anna Capps, great-grandson of Joseph and Sarah Capps (Jacksonville Woolen Mills, founded 1839; J. Capps & Sons). Stephen R. Capps (eldest son) married Rhoda Tomlin; their third son Edward Capps b. 1866.
 - INFERENCE (Uncertain): Alfred Tomlin Capps (b. 1863) was a son of Stephen R. Capps and Rhoda Tomlin (middle name; museum's great-grandson statement fits). Then Edward Capps (1866-1950), Princeton classicist and US Minister to Greece 1920, was Eleanor's uncle.
 - Source to read: Rachel Tomlin Rankin, The Tomlin Family (Torch Press, 1932), includes Capps.
+
+## Round 26 (13 Dec 2026): Hugh Taylor Gordon in Pasadena
+New FAMILY MEMORY: Hugh lived in Pasadena.
+- 1950 census index, Los Angeles County (Pasadena and Los Angeles), names "Gordon Hugh", "Gordon Hugh T", "Hugh Gordon", "Gordon Simpson" (4 index pages each): no match. Index reads handwriting by machine and misses names (see the Siefkin "Suffin" misreading), so this is not proof he was absent. Reading Pasadena by eye (hundreds of sheets) is not practical without a street address.
+- Web searches ("Hugh T. Gordon" / "Hugh Taylor Gordon" Pasadena; "Hugh Gordon" Pasadena obituary, Simpson; John D. Gordon Pasadena, Caltech, Pasadena Junior College, Navy): nothing relevant.
+- The 1907 Bryce prize essay by a Hugh Taylor Gordon is catalogued under UC Berkeley, which fits a California man, but the match rests on name and state only. Still Uncertain; not linked.
+Next: a street address or rough dates for Hugh would let us read the Pasadena 1930/1940/1950 census sheets directly. California Death Index (1940-1997) and Pasadena city directories are on Ancestry/FamilySearch (login needed; stopped).

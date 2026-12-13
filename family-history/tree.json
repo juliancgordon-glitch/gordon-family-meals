@@ -1,825 +1,826 @@
 {
- "project": "Gordon and Congdon family history",
- "updated": "2026-12-13",
- "rating_scale": {
-  "Confirmed": "an image, or two independent records that agree",
-  "Probable": "an index, transcript or notice matching on two or more details",
-  "Uncertain": "a candidate only, never stated as fact",
-  "Family": "what the family remembers"
- },
- "sources": {
-  "S1": {
-   "title": "Martha Gordon obituary, Bainbridge Review, Nov 2008",
-   "url": "https://www.bainbridgereview.com/2008/11/26/martha-gordon/",
-   "note": "full text read by Claude, 13 Dec 2026"
+  "project": "Gordon and Congdon family history",
+  "updated": "2026-12-13",
+  "rating_scale": {
+    "Confirmed": "an image, or two independent records that agree",
+    "Probable": "an index, transcript or notice matching on two or more details",
+    "Uncertain": "a candidate only, never stated as fact",
+    "Family": "what the family remembers"
   },
-  "S2": {
-   "title": "University of Chicago Magazine, alumni notes, Oct 1998",
-   "url": "https://magazine.uchicago.edu/9810/html/news40.htm",
-   "note": "seen as search snippet only"
-  },
-  "S3": {
-   "title": "Find a Grave memorial 50403770, George Siefkin (1895-1954)",
-   "url": "https://www.findagrave.com/memorial/50403770/george-siefkin",
-   "note": "seen as search snippets only"
-  },
-  "S4": {
-   "title": "Forest D. Siefkin, Wikipedia (cites Chicago Tribune, 31 Jan 1964)",
-   "url": "https://en.wikipedia.org/wiki/Forest_D._Siefkin",
-   "note": "full article read by Claude, 13 Dec 2026"
-  },
-  "S5": {
-   "title": "Forest De Witt Siefkin, Prabook",
-   "url": "https://prabook.com/web/forest_de_witt.siefkin/1077280",
-   "note": "seen as search snippets only; Prabook compiles Who's Who-style entries"
-  },
-  "S6": {
-   "title": "Margaret Woolridge death notice, Ballarat Courier guestbook, Sep 2016",
-   "url": "https://www.legacy.com/guestbooks/thecourier-au/margaret-woolridge-congdon-leon-hall-condolences/181457450?cid=full",
-   "note": "seen as search snippets only"
-  },
-  "S7": {
-   "title": "Canberra I (CA-70), Dictionary of American Naval Fighting Ships, Naval History and Heritage Command",
-   "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/c/canberra.html",
-   "note": "full text read (supplied by the user); passages in Documents/"
-  },
-  "S8": {
-   "title": "US Navy Overseas Loss List, October 1944, Aviation Archaeology",
-   "url": "https://www.aviationarchaeology.com/listpages/navy/asp/USN_Loss_1944Oct.asp",
-   "note": "seen as search snippet only"
-  },
-  "S9": {
-   "title": "Mitchelmore one-name study: Australian vital events and newspaper announcements (Victorian index extracts)",
-   "url": "https://mitchelmore.one-name.net/rawdata/australia/vitals/civil.htm",
-   "note": "pages read in full; extracts in Documents/"
-  },
-  "S10": {
-   "title": "MyHeritage and AncientFaces aggregated trees: Edward Randolph Congdon; Sophia Grace Jury Drew",
-   "url": "https://www.myheritage.com/names/edward_congdon",
-   "note": "aggregated trees, seen as snippets; leads only"
-  },
-  "S11": {
-   "title": "Births, Deaths and Marriages Victoria, historical index (searched by Claude, 13 Dec 2026)",
-   "url": "https://my.rio.bdm.vic.gov.au/efamily-history/",
-   "note": "index entries read directly; extracts in Documents/"
-  },
-  "S12": {
-   "title": "1950 US Census, National Archives (1950census.archives.gov), San Diego County, Fallbrook enumeration districts 37-83, 37-84, 37-85, 37-87, 37-247",
-   "url": "https://1950census.archives.gov/search/?county=San%20Diego&state=CA",
-   "note": "page images read by Claude, 13 Dec 2026; no John and Martha Gordon household found"
-  },
-  "S13": {
-   "title": "California Avocado Society Yearbooks (avocadosource.com): 1957 pp.20-21; 1964 p.17; 1968 pp.11-14; 1976 pp.14-17; 1979 p.76",
-   "url": "https://www.avocadosource.com/CAS_Yearbooks/CAS_63_1979/CAS_1979_PG_076.pdf",
-   "note": "pages read in full by Claude, 13 Dec 2026"
-  },
-  "S14": {
-   "title": "Eleanor Siefkin, Glencoe, Illinois, 1891-1986 (US Social Security death index, via AncientFaces)",
-   "url": "https://www.ancientfaces.com/surname/siefkin-family-history/836872",
-   "note": "seen as search snippet only"
-  },
-  "S15": {
-   "title": "Report from Australia, Ross Richards, California Avocado Society Yearbook 1994, 78:47-50",
-   "url": "https://www.avocadosource.com/CAS_Yearbooks/CAS_78_1994/cas_1994_PG_047-050.pdf",
-   "note": "page read in full by Claude, 13 Dec 2026"
-  },
-  "S16": {
-   "title": "1950 US Census, Glencoe, Cook County, Illinois, ED 16-473, sheet 1, lines 25-28 (Siefkin household)",
-   "url": "https://1950census.archives.gov/search/?county=Cook&ed=16-473&name=Siefkin&page=1&state=IL",
-   "note": "page image read by Claude, 13 Dec 2026"
-  },
-  "S17": {
-   "title": "Ancestry public record summaries: Eleanor Capps (b. 30 Jun 1891 Illinois, d. 1986 Glencoe), father Alfred Tomlin Capps; Robert Miner Capps (b. 16 Nov 1894 Jacksonville), parents Alfred Tomlin Capps and Anna (Emma) Laura Huntley",
-   "url": "https://www.ancestry.com/genealogy/records/results?firstName=eleanor&lastName=capps",
-   "note": "compiled family trees, seen as search snippets only"
-  },
-  "S18": {
-   "title": "Nice Threads! The History of J. Capps & Sons, Ltd, Jacksonville Area Museum; J. C. Capps & Sons collection, Chronicling Illinois",
-   "url": "http://www.jacksonvilleareamuseum.org/nice-threads-the-history-of-j-capps-sons-ltd/",
-   "note": "seen as search snippets only"
-  },
-  "S19": {
-   "title": "John Brown Gordon, Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/John_Brown_Gordon",
-   "note": "article read by Claude, 13 Dec 2026"
-  },
-  "S20": {
-   "title": "The Treaty of Washington, concluded August 9, 1842 ... The James Bryce historical prize essay for 1907, by Hugh Taylor Gordon (University Press, 1908)",
-   "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupname?key=University+of+California%2C+Berkeley",
-   "note": "catalogue entry seen as search snippet only"
-  }
- },
- "people": [
-  {
-   "id": "P14",
-   "name": "Dedrick R. Siefkin",
-   "also": "Didrick",
-   "side": "gordon",
-   "gen": 5,
-   "living": false,
-   "rating": "Probable",
-   "dates": "1861-1937",
-   "relation": "great-great-grandfather",
-   "facts": [
-    {
-     "text": "Born 1861, died 1937. Father of six, including Forest and George.",
-     "rating": "Probable",
-     "src": "S3"
+  "sources": {
+    "S1": {
+      "title": "Martha Gordon obituary, Bainbridge Review, Nov 2008",
+      "url": "https://www.bainbridgereview.com/2008/11/26/martha-gordon/",
+      "note": "full text read by Claude, 13 Dec 2026"
+    },
+    "S2": {
+      "title": "University of Chicago Magazine, alumni notes, Oct 1998",
+      "url": "https://magazine.uchicago.edu/9810/html/news40.htm",
+      "note": "seen as search snippet only"
+    },
+    "S3": {
+      "title": "Find a Grave memorial 50403770, George Siefkin (1895-1954)",
+      "url": "https://www.findagrave.com/memorial/50403770/george-siefkin",
+      "note": "seen as search snippets only"
+    },
+    "S4": {
+      "title": "Forest D. Siefkin, Wikipedia (cites Chicago Tribune, 31 Jan 1964)",
+      "url": "https://en.wikipedia.org/wiki/Forest_D._Siefkin",
+      "note": "full article read by Claude, 13 Dec 2026"
+    },
+    "S5": {
+      "title": "Forest De Witt Siefkin, Prabook",
+      "url": "https://prabook.com/web/forest_de_witt.siefkin/1077280",
+      "note": "seen as search snippets only; Prabook compiles Who's Who-style entries"
+    },
+    "S6": {
+      "title": "Margaret Woolridge death notice, Ballarat Courier guestbook, Sep 2016",
+      "url": "https://www.legacy.com/guestbooks/thecourier-au/margaret-woolridge-congdon-leon-hall-condolences/181457450?cid=full",
+      "note": "seen as search snippets only"
+    },
+    "S7": {
+      "title": "Canberra I (CA-70), Dictionary of American Naval Fighting Ships, Naval History and Heritage Command",
+      "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/c/canberra.html",
+      "note": "full text read (supplied by the user); passages in Documents/"
+    },
+    "S8": {
+      "title": "US Navy Overseas Loss List, October 1944, Aviation Archaeology",
+      "url": "https://www.aviationarchaeology.com/listpages/navy/asp/USN_Loss_1944Oct.asp",
+      "note": "seen as search snippet only"
+    },
+    "S9": {
+      "title": "Mitchelmore one-name study: Australian vital events and newspaper announcements (Victorian index extracts)",
+      "url": "https://mitchelmore.one-name.net/rawdata/australia/vitals/civil.htm",
+      "note": "pages read in full; extracts in Documents/"
+    },
+    "S10": {
+      "title": "MyHeritage and AncientFaces aggregated trees: Edward Randolph Congdon; Sophia Grace Jury Drew",
+      "url": "https://www.myheritage.com/names/edward_congdon",
+      "note": "aggregated trees, seen as snippets; leads only"
+    },
+    "S11": {
+      "title": "Births, Deaths and Marriages Victoria, historical index (searched by Claude, 13 Dec 2026)",
+      "url": "https://my.rio.bdm.vic.gov.au/efamily-history/",
+      "note": "index entries read directly; extracts in Documents/"
+    },
+    "S12": {
+      "title": "1950 US Census, National Archives (1950census.archives.gov), San Diego County, Fallbrook enumeration districts 37-83, 37-84, 37-85, 37-87, 37-247",
+      "url": "https://1950census.archives.gov/search/?county=San%20Diego&state=CA",
+      "note": "page images read by Claude, 13 Dec 2026; no John and Martha Gordon household found"
+    },
+    "S13": {
+      "title": "California Avocado Society Yearbooks (avocadosource.com): 1957 pp.20-21; 1964 p.17; 1968 pp.11-14; 1976 pp.14-17; 1979 p.76",
+      "url": "https://www.avocadosource.com/CAS_Yearbooks/CAS_63_1979/CAS_1979_PG_076.pdf",
+      "note": "pages read in full by Claude, 13 Dec 2026"
+    },
+    "S14": {
+      "title": "Eleanor Siefkin, Glencoe, Illinois, 1891-1986 (US Social Security death index, via AncientFaces)",
+      "url": "https://www.ancientfaces.com/surname/siefkin-family-history/836872",
+      "note": "seen as search snippet only"
+    },
+    "S15": {
+      "title": "Report from Australia, Ross Richards, California Avocado Society Yearbook 1994, 78:47-50",
+      "url": "https://www.avocadosource.com/CAS_Yearbooks/CAS_78_1994/cas_1994_PG_047-050.pdf",
+      "note": "page read in full by Claude, 13 Dec 2026"
+    },
+    "S16": {
+      "title": "1950 US Census, Glencoe, Cook County, Illinois, ED 16-473, sheet 1, lines 25-28 (Siefkin household)",
+      "url": "https://1950census.archives.gov/search/?county=Cook&ed=16-473&name=Siefkin&page=1&state=IL",
+      "note": "page image read by Claude, 13 Dec 2026"
+    },
+    "S17": {
+      "title": "Ancestry public record summaries: Eleanor Capps (b. 30 Jun 1891 Illinois, d. 1986 Glencoe), father Alfred Tomlin Capps; Robert Miner Capps (b. 16 Nov 1894 Jacksonville), parents Alfred Tomlin Capps and Anna (Emma) Laura Huntley",
+      "url": "https://www.ancestry.com/genealogy/records/results?firstName=eleanor&lastName=capps",
+      "note": "compiled family trees, seen as search snippets only"
+    },
+    "S18": {
+      "title": "Nice Threads! The History of J. Capps & Sons, Ltd, Jacksonville Area Museum; J. C. Capps & Sons collection, Chronicling Illinois",
+      "url": "http://www.jacksonvilleareamuseum.org/nice-threads-the-history-of-j-capps-sons-ltd/",
+      "note": "seen as search snippets only"
+    },
+    "S19": {
+      "title": "John Brown Gordon, Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/John_Brown_Gordon",
+      "note": "article read by Claude, 13 Dec 2026"
+    },
+    "S20": {
+      "title": "The Treaty of Washington, concluded August 9, 1842 ... The James Bryce historical prize essay for 1907, by Hugh Taylor Gordon (University Press, 1908)",
+      "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupname?key=University+of+California%2C+Berkeley",
+      "note": "catalogue entry seen as search snippet only"
     }
-   ]
   },
-  {
-   "id": "P15",
-   "name": "Sarah E. LieVan Siefkin",
-   "side": "gordon",
-   "gen": 5,
-   "living": false,
-   "rating": "Probable",
-   "dates": "1863-1930",
-   "relation": "great-great-grandmother",
-   "facts": [
+  "people": [
     {
-     "text": "Born 1863, died 1930.",
-     "rating": "Probable",
-     "src": "S3"
+      "id": "P14",
+      "name": "Dedrick R. Siefkin",
+      "also": "Didrick",
+      "side": "gordon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1861-1937",
+      "relation": "great-great-grandfather",
+      "facts": [
+        {
+          "text": "Born 1861, died 1937. Father of six, including Forest and George.",
+          "rating": "Probable",
+          "src": "S3"
+        }
+      ]
+    },
+    {
+      "id": "P15",
+      "name": "Sarah E. LieVan Siefkin",
+      "side": "gordon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1863-1930",
+      "relation": "great-great-grandmother",
+      "facts": [
+        {
+          "text": "Born 1863, died 1930.",
+          "rating": "Probable",
+          "src": "S3"
+        }
+      ]
+    },
+    {
+      "id": "P30",
+      "name": "Alfred Tomlin Capps",
+      "side": "gordon",
+      "gen": 5,
+      "living": false,
+      "rating": "Uncertain",
+      "dates": "b. 1863",
+      "relation": "2x great-grandfather (Eleanor's father)",
+      "facts": [
+        {
+          "text": "Of Jacksonville, Illinois. Compiled trees name him as the father of Eleanor Capps (b. 1891) and of Robert Miner Capps (b. 16 Nov 1894, Jacksonville).",
+          "rating": "Uncertain",
+          "src": "S17"
+        },
+        {
+          "text": "The Jacksonville Area Museum names Robert Capps, born 16 November 1894 to Alfred and Anna Capps, as a great-grandson of Joseph and Sarah Capps, founders of the Jacksonville Woolen Mills (1839).",
+          "rating": "Probable",
+          "src": "S18"
+        },
+        {
+          "text": "INFERENCE: his middle name Tomlin suggests he was a son of Stephen R. Capps and Rhoda Tomlin, which would make the classicist and US Minister to Greece Edward Capps (1866-1950) his younger brother.",
+          "rating": "Uncertain",
+          "src": "S18"
+        }
+      ],
+      "open": "Parents not shown by a record. Family business role (J. Capps & Sons) not yet shown."
+    },
+    {
+      "id": "P31",
+      "name": "Anna (Emma) Laura Huntley",
+      "side": "gordon",
+      "gen": 5,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "2x great-grandmother (Eleanor's mother)",
+      "facts": [
+        {
+          "text": "Named in compiled trees as the wife of Alfred Tomlin Capps and mother of Robert Miner Capps; the museum calls Robert's mother Anna.",
+          "rating": "Uncertain",
+          "src": "S17"
+        }
+      ],
+      "open": "Dates and family not found."
+    },
+    {
+      "id": "P12",
+      "name": "Forest DeWitt Siefkin",
+      "side": "gordon",
+      "gen": 4,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1891-1964",
+      "relation": "great-grandfather (Martha's father)",
+      "facts": [
+        {
+          "text": "1950 census, Glencoe: head of household, aged 58, born in Iowa; with his wife Eleanor C. and daughter Elizabeth C., 22.",
+          "rating": "Confirmed",
+          "src": "S16"
+        },
+        {
+          "text": "A biographical directory lists Martha Siefkin among his children.",
+          "rating": "Probable",
+          "src": "S5"
+        },
+        {
+          "text": "Born 20 December 1891. Law degree, University of Chicago, 1919.",
+          "rating": "Probable",
+          "src": "S5"
+        },
+        {
+          "text": "A Wichita lawyer; joined the Internal Revenue trial division in 1923, then served on the US Board of Tax Appeals 1927-29, appointed by President Coolidge.",
+          "rating": "Probable",
+          "src": "S4"
+        },
+        {
+          "text": "Joined International Harvester's legal department in 1929; vice president and general counsel 1946-57; a director until 1959.",
+          "rating": "Probable",
+          "src": "S4"
+        },
+        {
+          "text": "Village trustee of Glencoe, Illinois, then village president 1935-40.",
+          "rating": "Probable",
+          "src": "S4"
+        },
+        {
+          "text": "Died 30 January 1964, aged 72.",
+          "rating": "Probable",
+          "src": "S4"
+        },
+        {
+          "text": "Brother of George Siefkin of Wichita, founder of the Stearman Airplane Co.",
+          "rating": "Probable",
+          "src": "S3"
+        }
+      ],
+      "memory": [
+        "Stories in the family about International Harvester."
+      ]
+    },
+    {
+      "id": "P28",
+      "name": "Eleanor Capps Siefkin",
+      "side": "gordon",
+      "gen": 4,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1891-1986",
+      "relation": "great-grandmother (Martha's mother)",
+      "facts": [
+        {
+          "text": "Married Forest DeWitt Siefkin on 7 February 1918. Their daughters were Sarah Ann, Martha and Elizabeth.",
+          "rating": "Probable",
+          "src": "S5"
+        },
+        {
+          "text": "1950 census, Glencoe: Eleanor C. Siefkin, wife, aged 58, born in Illinois.",
+          "rating": "Confirmed",
+          "src": "S16"
+        },
+        {
+          "text": "Eleanor Siefkin of Glencoe, Illinois: born 30 June 1891, died June 1986, aged 94.",
+          "rating": "Probable",
+          "src": "S14"
+        },
+        {
+          "text": "Compiled family trees give her father as Alfred Tomlin Capps of Jacksonville, Illinois.",
+          "rating": "Uncertain",
+          "src": "S17"
+        }
+      ],
+      "memory": [
+        "The family remembered Martha's maiden name as Capps. Capps was in fact her mother's maiden name."
+      ],
+      "open": "Her parents rest on compiled family trees only. A birth or marriage record would confirm them."
+    },
+    {
+      "id": "P29",
+      "name": "Hugh Taylor Gordon",
+      "side": "gordon",
+      "gen": 4,
+      "living": false,
+      "rating": "Family",
+      "relation": "great-grandfather (John's father)",
+      "facts": [
+        {
+          "text": "A Hugh Taylor Gordon wrote the James Bryce Historical Prize Essay for 1907, on the 1842 Treaty of Washington (published 1908). Whether he is the same man is not known.",
+          "rating": "Uncertain",
+          "src": "S20"
+        }
+      ],
+      "memory": [
+        "John's father was Hugh Taylor Gordon.",
+        "Simpson is a family name on this side.",
+        "The family has a connection to General John Brown Gordon.",
+        "Hugh lived in Pasadena, California."
+      ],
+      "open": "No record yet. Birth, marriage, wife's name and his years in Pasadena all unknown. Not found in the 1950 census index for Pasadena or Los Angeles."
+    },
+    {
+      "id": "P2",
+      "name": "John Douglas Gordon",
+      "side": "gordon",
+      "gen": 3,
+      "living": false,
+      "rating": "Probable",
+      "relation": "paternal grandfather",
+      "facts": [
+        {
+          "text": "A decorated Navy pilot in the Second World War; met Martha at Pensacola.",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "Farmed avocados in San Diego County for about 20 years after the war.",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "Took the family to Australia in 1967; they planted citrus and avocado orchards on the Murray River for about 15 years.",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "On the California Avocado Society's avocado research committee in 1957.",
+          "rating": "Probable",
+          "src": "S13"
+        },
+        {
+          "text": "Co-chairman of the Society's Foreign Exploration Committee in 1964, which collected avocado seed in Latin America to find resistance to root rot.",
+          "rating": "Probable",
+          "src": "S13"
+        },
+        {
+          "text": "President of the California Avocado Society, 1966-67, while a grower at Fallbrook.",
+          "rating": "Probable",
+          "src": "S13"
+        },
+        {
+          "text": "In 1968 the Society named him a Director at Large, 'a former California avocado grower and past President of this Society who is now pioneering in the agricultural development of Australia'.",
+          "rating": "Probable",
+          "src": "S13"
+        },
+        {
+          "text": "A 1976 Society tour met him at Renmark: 'John and his family have pioneered a fine large citrus orchard and some avocado acreage overlooking the Murray River.'",
+          "rating": "Probable",
+          "src": "S13"
+        },
+        {
+          "text": "In September 1979 he wrote to the Society from Renmark as Chairman of the South Australian Avocado Improvement Committee, which had imported over 30 varieties of certified seed and budwood.",
+          "rating": "Probable",
+          "src": "S13"
+        },
+        {
+          "text": "Retired in 1994. The president of the South Australian Avocado Growers Association called him 'the first commercial avocado grower in my state (South Australia) and mentor to us all'.",
+          "rating": "Probable",
+          "src": "S15"
+        },
+        {
+          "text": "Divorced from Martha in 1980.",
+          "rating": "Probable",
+          "src": "S2"
+        },
+        {
+          "text": "21 June 1944, the day after the Battle of the Philippine Sea: Lt. (j.g.) John D. Gordon flew one of two USS Canberra OS2N-1 Kingfishers, with a radioman in the back seat, to rescue downed airmen. The two planes brought back three men from carrier torpedo squadrons.",
+          "rating": "Probable",
+          "src": "S7"
+        },
+        {
+          "text": "26 October 1944, as Lt. John D. Gordon: his Kingfisher hit a swell on take-off for a mail flight to Ulithi and overturned; he and another pilot were picked up by the destroyer Grayson; the plane was scuttled.",
+          "rating": "Probable",
+          "src": "S7"
+        },
+        {
+          "text": "A loss list dates a Canberra Kingfisher loss with Lt. J.D. Gordon to 1 October 1944. The Navy history does not mention this date; probably the same loss, misdated (INFERENCE).",
+          "rating": "Uncertain",
+          "src": "S8"
+        },
+        {
+          "text": "Not found in the 1950 census in any Fallbrook district (every page of the four rural districts and the town Gordon entries read). The family may have moved to the farm after April 1950, or been elsewhere that day.",
+          "rating": "Probable",
+          "src": "S12"
+        }
+      ],
+      "memory": [
+        "Middle name Douglas.",
+        "Naval aviator on USS Canberra in the Second World War; awarded the Air Medal for heroism on one mission (Uncle Bruce's research).",
+        "Moved the family to South Australia in about the 1970s (Martha's obituary gives 1967).",
+        "Remarried in South Australia, to Dalia.",
+        "The California farm was near Fallbrook.",
+        "Among the first to irrigate and plant in the Renmark area, particularly near Overland Corner; grew citrus and avocados.",
+        "Died in South Australia in about 2004-05."
+      ],
+      "open": "Birth and parents not found. Not yet found in the 1950 census (searched Fallbrook and Oceanside). Air Medal citation not yet found.",
+      "dates": "d. c.2005"
+    },
+    {
+      "id": "P3",
+      "name": "Martha Siefkin Gordon",
+      "side": "gordon",
+      "gen": 3,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1922-2008",
+      "relation": "paternal grandmother",
+      "facts": [
+        {
+          "text": "Born 14 February 1922 in Wichita, Kansas; grew up in Glencoe, Illinois.",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "Daughter of Forest DeWitt Siefkin and Eleanor Capps; sisters Sarah Ann and Elizabeth.",
+          "rating": "Probable",
+          "src": "S5"
+        },
+        {
+          "text": "Studied at Swarthmore, then philosophy at the University of Chicago (AB 1943).",
+          "rating": "Probable",
+          "src": "S2"
+        },
+        {
+          "text": "Her first job was as a wage analyst for the War Labor Board in Chicago.",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "In the WAVES in the Second World War, teaching celestial navigation to naval air cadets at Pensacola.",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "Raised five sons on an avocado farm in San Diego County for 20 years.",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "Emigrated with the family to Australia in 1967 and spent 15 years planting citrus and avocado orchards on the Murray River in South Australia.",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "High school librarian in Adelaide and Renmark; later studied social work at Flinders University.",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "Returned to the United States in 1982: five years in Raleigh, North Carolina, then Boulder, Colorado; moved to Bainbridge Island in 2000. (A 1998 alumni note gives Chicago and a 1993 move to Colorado; the obituary is preferred.)",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "Died on Bainbridge Island on 26 November 2008, aged 86. Memorial at Eagle Harbor Congregational Church.",
+          "rating": "Probable",
+          "src": "S1"
+        },
+        {
+          "text": "Her obituary mentions her love of the family woodlands at Old Mission, Michigan.",
+          "rating": "Probable",
+          "src": "S1"
+        }
+      ],
+      "memory": [
+        "Maiden name Siefkin (an earlier memory was Capps, which was her mother's maiden name).",
+        "Family holidays near Old Mission, Michigan, with family properties along the beach.",
+        "Remembered as dying in 2018 and as a nurse; the 2008 obituary does not support either."
+      ]
+    },
+    {
+      "id": "P21",
+      "name": "Dalia",
+      "side": "gordon",
+      "gen": 3,
+      "living": false,
+      "rating": "Family",
+      "relation": "John's second wife",
+      "memory": [
+        "Married John in South Australia.",
+        "Died a few years ago in Adelaide."
+      ],
+      "open": "Possibly a nurse (INFERENCE from a directory listing; Uncertain). The family memory of Martha as a nurse who died in 2018 may belong to Dalia."
+    },
+    {
+      "id": "P1",
+      "name": "Forest",
+      "nickname": "Frosty",
+      "side": "gordon",
+      "gen": 2,
+      "living": true,
+      "rating": "Family",
+      "relation": "father",
+      "memory": [
+        "Went to Fallbrook High School."
+      ]
+    },
+    {
+      "id": "P8",
+      "name": "Bruce",
+      "side": "gordon",
+      "gen": 2,
+      "living": true,
+      "rating": "Family",
+      "relation": "uncle",
+      "sib": true
+    },
+    {
+      "id": "P9",
+      "name": "Hector",
+      "side": "gordon",
+      "gen": 2,
+      "living": true,
+      "rating": "Family",
+      "relation": "uncle",
+      "sib": true
+    },
+    {
+      "id": "P10",
+      "name": "Scott",
+      "side": "gordon",
+      "gen": 2,
+      "living": true,
+      "rating": "Family",
+      "relation": "uncle",
+      "sib": true
+    },
+    {
+      "id": "P11",
+      "name": "Jay",
+      "side": "gordon",
+      "gen": 2,
+      "living": false,
+      "rating": "Family",
+      "relation": "uncle",
+      "sib": true,
+      "memory": [
+        "Lived near Bellevue, Washington. Died recently."
+      ]
+    },
+    {
+      "id": "P22",
+      "name": "Edward Randolph Congdon",
+      "side": "congdon",
+      "gen": 4,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1879-1953",
+      "relation": "great-grandfather",
+      "facts": [
+        {
+          "text": "Born at Fitzroy, son of Edward Congdon and Sophia Jury; died at Williamstown in 1953 aged 74 (reg. 11732/1953).",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "Married Olive Grace Mouchemore in Victoria in 1914.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Children born at Williamstown include Mona Grace (1914), Helen Mary (1916), Geoffrey Mouchemore (1917), Keenie Sophia (1919) and Joan Olive (1924).",
+          "rating": "Probable",
+          "src": "S11"
+        }
+      ]
+    },
+    {
+      "id": "P23",
+      "name": "Olive Grace Mouchemore",
+      "side": "congdon",
+      "gen": 4,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1887-1946",
+      "relation": "great-grandmother",
+      "facts": [
+        {
+          "text": "Born 1887 at Queenscliff, daughter of Daniel and Mary (née Carver) Mouchemore; baptised at Drysdale, 8 January 1888.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Died at Williamstown in 1946 aged 58 (reg. 3070/1946); notice in The Age, 16 April 1946.",
+          "rating": "Probable",
+          "src": "S11"
+        }
+      ],
+      "memory": [
+        "The family name Mouchemore."
+      ]
+    },
+    {
+      "id": "P24",
+      "name": "Edward Congdon",
+      "side": "congdon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "relation": "great-great-grandfather",
+      "facts": [
+        {
+          "text": "Named as a parent of Edward Randolph Congdon (and of Ralph Herbert Congdon) in the Victorian death index.",
+          "rating": "Probable",
+          "src": "S11"
+        }
+      ]
+    },
+    {
+      "id": "P25",
+      "name": "Sophia Grace Jury",
+      "side": "congdon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "relation": "great-great-grandmother",
+      "facts": [
+        {
+          "text": "Named as a parent of Edward Randolph Congdon (and of Ralph Herbert Congdon) in the Victorian death index.",
+          "rating": "Probable",
+          "src": "S11"
+        }
+      ]
+    },
+    {
+      "id": "P26",
+      "name": "Daniel Mouchemore",
+      "side": "congdon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "relation": "great-great-grandfather",
+      "facts": [
+        {
+          "text": "Born at Mordialloc; married Mary Carver in 1880. Children born at Queenscliff 1881-1896. Also indexed as David.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Son of Daniel White Mouchemore (born Dartmouth, England) and Elizabeth Caroline Mouritz (born Dublin 1822, died Queenscliff 1904). INFERENCE from the Mitchelmore study.",
+          "rating": "Uncertain",
+          "src": "S9"
+        }
+      ]
+    },
+    {
+      "id": "P27",
+      "name": "Mary Carver",
+      "side": "congdon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "relation": "great-great-grandmother",
+      "facts": [
+        {
+          "text": "Born at Drysdale, daughter of Richard Carver and Catherine Barry; died at Queenscliff in 1928 aged 68.",
+          "rating": "Probable",
+          "src": "S9"
+        }
+      ]
+    },
+    {
+      "id": "P5",
+      "name": "Geoffrey Mouchemore Congdon",
+      "side": "congdon",
+      "gen": 3,
+      "living": false,
+      "rating": "Probable",
+      "relation": "maternal grandfather",
+      "open": "The family remembers Anne's father as John. The records point to Geoffrey. A John Edward Daniel Congdon married in 1958 and may be Geoffrey's younger brother (INFERENCE). Ask the family.",
+      "memory": [
+        "Remembered as \"John Congdon\", born about 1925 in Williamstown.",
+        "The Congdons were connected to the Mouchemores."
+      ],
+      "dates": "1917-1957",
+      "facts": [
+        {
+          "text": "Born 13 September 1917 at Williamstown, son of Edward Randolph Congdon and Olive Grace Mouchemore.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Served in the RAAF, service no. 11987; next of kin Edward Congdon.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Married Margaret Jean Hall in Victoria in 1950 (reg. 4426/1950).",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "Died at Williamstown on 10 January 1957, aged 39 (reg. 4293/1957); buried 12 January 1957.",
+          "rating": "Probable",
+          "src": "S11"
+        }
+      ]
+    },
+    {
+      "id": "P6",
+      "name": "Margaret Jean Hall",
+      "married": "Congdon, Leon, Woolridge",
+      "side": "congdon",
+      "gen": 3,
+      "living": false,
+      "rating": "Probable",
+      "dates": "c.1929-2016",
+      "relation": "maternal grandmother",
+      "facts": [
+        {
+          "text": "Married Geoffrey Mouchemore Congdon in 1950 (reg. 4426/1950).",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "As Margaret Jean Congdon, married John Peter Leon in 1960 (reg. 5559/1960).",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "Died 17 September 2016 at Ballarat Base Hospital, aged 87; late of Clunes.",
+          "rating": "Probable",
+          "src": "S6"
+        },
+        {
+          "text": "Notice headed (Congdon, Leon, Hall) Woolridge; wife of the late Ken.",
+          "rating": "Probable",
+          "src": "S6"
+        }
+      ],
+      "memory": [
+        "Maiden name Hall.",
+        "Lived in Clunes, near Ballarat."
+      ],
+      "open": "Born about 1929 (INFERENCE from age at death). Parents not yet found: her 1950 marriage certificate would name them."
+    },
+    {
+      "id": "P4",
+      "name": "Anne",
+      "side": "congdon",
+      "gen": 2,
+      "living": true,
+      "rating": "Family",
+      "relation": "mother"
+    },
+    {
+      "id": "P16",
+      "name": "Edward",
+      "side": "congdon",
+      "gen": 2,
+      "living": true,
+      "rating": "Family",
+      "relation": "uncle",
+      "sib": true,
+      "memory": [
+        "Margaret's 2016 notice names a son Edward, which agrees."
+      ]
+    },
+    {
+      "id": "P17",
+      "name": "Alison",
+      "side": "congdon",
+      "gen": 2,
+      "living": true,
+      "rating": "Family",
+      "relation": "aunt",
+      "sib": true
+    },
+    {
+      "id": "P18",
+      "name": "Geoffrey",
+      "side": "congdon",
+      "gen": 2,
+      "living": true,
+      "rating": "Family",
+      "relation": "uncle",
+      "sib": true
+    },
+    {
+      "id": "P19",
+      "name": "Jamie",
+      "side": "congdon",
+      "gen": 2,
+      "living": true,
+      "rating": "Family",
+      "relation": "mother's sibling",
+      "sib": true
+    },
+    {
+      "id": "P20",
+      "name": "Jeannie",
+      "side": "congdon",
+      "gen": 2,
+      "living": false,
+      "rating": "Family",
+      "relation": "aunt",
+      "sib": true
+    },
+    {
+      "id": "P0",
+      "name": "You",
+      "side": "both",
+      "gen": 1,
+      "living": true,
+      "rating": "Family",
+      "relation": "the person this is for"
     }
-   ]
-  },
-  {
-   "id": "P30",
-   "name": "Alfred Tomlin Capps",
-   "side": "gordon",
-   "gen": 5,
-   "living": false,
-   "rating": "Uncertain",
-   "dates": "b. 1863",
-   "relation": "2x great-grandfather (Eleanor's father)",
-   "facts": [
+  ],
+  "unlinked": [
     {
-     "text": "Of Jacksonville, Illinois. Compiled trees name him as the father of Eleanor Capps (b. 1891) and of Robert Miner Capps (b. 16 Nov 1894, Jacksonville).",
-     "rating": "Uncertain",
-     "src": "S17"
+      "name": "George Siefkin (1895-1954)",
+      "note": "Forest's brother; Wichita lawyer, founder of the Stearman Airplane Co.",
+      "rating": "Probable",
+      "src": "S3"
     },
     {
-     "text": "The Jacksonville Area Museum names Robert Capps, born 16 November 1894 to Alfred and Anna Capps, as a great-grandson of Joseph and Sarah Capps, founders of the Jacksonville Woolen Mills (1839).",
-     "rating": "Probable",
-     "src": "S18"
-    },
-    {
-     "text": "INFERENCE: his middle name Tomlin suggests he was a son of Stephen R. Capps and Rhoda Tomlin, which would make the classicist and US Minister to Greece Edward Capps (1866-1950) his younger brother.",
-     "rating": "Uncertain",
-     "src": "S18"
+      "name": "Martha Gordon (d. Jan 2018, Bellevue)",
+      "note": "Ruled out in round 8; see Working/rulings_round8.md."
     }
-   ],
-   "open": "Parents not shown by a record. Family business role (J. Capps & Sons) not yet shown."
-  },
-  {
-   "id": "P31",
-   "name": "Anna (Emma) Laura Huntley",
-   "side": "gordon",
-   "gen": 5,
-   "living": false,
-   "rating": "Uncertain",
-   "relation": "2x great-grandmother (Eleanor's mother)",
-   "facts": [
-    {
-     "text": "Named in compiled trees as the wife of Alfred Tomlin Capps and mother of Robert Miner Capps; the museum calls Robert's mother Anna.",
-     "rating": "Uncertain",
-     "src": "S17"
-    }
-   ],
-   "open": "Dates and family not found."
-  },
-  {
-   "id": "P12",
-   "name": "Forest DeWitt Siefkin",
-   "side": "gordon",
-   "gen": 4,
-   "living": false,
-   "rating": "Probable",
-   "dates": "1891-1964",
-   "relation": "great-grandfather (Martha's father)",
-   "facts": [
-    {
-     "text": "1950 census, Glencoe: head of household, aged 58, born in Iowa; with his wife Eleanor C. and daughter Elizabeth C., 22.",
-     "rating": "Confirmed",
-     "src": "S16"
-    },
-    {
-     "text": "A biographical directory lists Martha Siefkin among his children.",
-     "rating": "Probable",
-     "src": "S5"
-    },
-    {
-     "text": "Born 20 December 1891. Law degree, University of Chicago, 1919.",
-     "rating": "Probable",
-     "src": "S5"
-    },
-    {
-     "text": "A Wichita lawyer; joined the Internal Revenue trial division in 1923, then served on the US Board of Tax Appeals 1927-29, appointed by President Coolidge.",
-     "rating": "Probable",
-     "src": "S4"
-    },
-    {
-     "text": "Joined International Harvester's legal department in 1929; vice president and general counsel 1946-57; a director until 1959.",
-     "rating": "Probable",
-     "src": "S4"
-    },
-    {
-     "text": "Village trustee of Glencoe, Illinois, then village president 1935-40.",
-     "rating": "Probable",
-     "src": "S4"
-    },
-    {
-     "text": "Died 30 January 1964, aged 72.",
-     "rating": "Probable",
-     "src": "S4"
-    },
-    {
-     "text": "Brother of George Siefkin of Wichita, founder of the Stearman Airplane Co.",
-     "rating": "Probable",
-     "src": "S3"
-    }
-   ],
-   "memory": [
-    "Stories in the family about International Harvester."
-   ]
-  },
-  {
-   "id": "P28",
-   "name": "Eleanor Capps Siefkin",
-   "side": "gordon",
-   "gen": 4,
-   "living": false,
-   "rating": "Probable",
-   "dates": "1891-1986",
-   "relation": "great-grandmother (Martha's mother)",
-   "facts": [
-    {
-     "text": "Married Forest DeWitt Siefkin on 7 February 1918. Their daughters were Sarah Ann, Martha and Elizabeth.",
-     "rating": "Probable",
-     "src": "S5"
-    },
-    {
-     "text": "1950 census, Glencoe: Eleanor C. Siefkin, wife, aged 58, born in Illinois.",
-     "rating": "Confirmed",
-     "src": "S16"
-    },
-    {
-     "text": "Eleanor Siefkin of Glencoe, Illinois: born 30 June 1891, died June 1986, aged 94.",
-     "rating": "Probable",
-     "src": "S14"
-    },
-    {
-     "text": "Compiled family trees give her father as Alfred Tomlin Capps of Jacksonville, Illinois.",
-     "rating": "Uncertain",
-     "src": "S17"
-    }
-   ],
-   "memory": [
-    "The family remembered Martha's maiden name as Capps. Capps was in fact her mother's maiden name."
-   ],
-   "open": "Her parents rest on compiled family trees only. A birth or marriage record would confirm them."
-  },
-  {
-   "id": "P29",
-   "name": "Hugh Taylor Gordon",
-   "side": "gordon",
-   "gen": 4,
-   "living": false,
-   "rating": "Family",
-   "relation": "great-grandfather (John's father)",
-   "facts": [
-    {
-     "text": "A Hugh Taylor Gordon wrote the James Bryce Historical Prize Essay for 1907, on the 1842 Treaty of Washington (published 1908). Whether he is the same man is not known.",
-     "rating": "Uncertain",
-     "src": "S20"
-    }
-   ],
-   "memory": [
-    "John's father was Hugh Taylor Gordon.",
-    "Simpson is a family name on this side.",
-    "The family has a connection to General John Brown Gordon."
-   ],
-   "open": "No record yet. Birth, marriage, wife's name and where he lived all unknown."
-  },
-  {
-   "id": "P2",
-   "name": "John Douglas Gordon",
-   "side": "gordon",
-   "gen": 3,
-   "living": false,
-   "rating": "Probable",
-   "relation": "paternal grandfather",
-   "facts": [
-    {
-     "text": "A decorated Navy pilot in the Second World War; met Martha at Pensacola.",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "Farmed avocados in San Diego County for about 20 years after the war.",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "Took the family to Australia in 1967; they planted citrus and avocado orchards on the Murray River for about 15 years.",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "On the California Avocado Society's avocado research committee in 1957.",
-     "rating": "Probable",
-     "src": "S13"
-    },
-    {
-     "text": "Co-chairman of the Society's Foreign Exploration Committee in 1964, which collected avocado seed in Latin America to find resistance to root rot.",
-     "rating": "Probable",
-     "src": "S13"
-    },
-    {
-     "text": "President of the California Avocado Society, 1966-67, while a grower at Fallbrook.",
-     "rating": "Probable",
-     "src": "S13"
-    },
-    {
-     "text": "In 1968 the Society named him a Director at Large, 'a former California avocado grower and past President of this Society who is now pioneering in the agricultural development of Australia'.",
-     "rating": "Probable",
-     "src": "S13"
-    },
-    {
-     "text": "A 1976 Society tour met him at Renmark: 'John and his family have pioneered a fine large citrus orchard and some avocado acreage overlooking the Murray River.'",
-     "rating": "Probable",
-     "src": "S13"
-    },
-    {
-     "text": "In September 1979 he wrote to the Society from Renmark as Chairman of the South Australian Avocado Improvement Committee, which had imported over 30 varieties of certified seed and budwood.",
-     "rating": "Probable",
-     "src": "S13"
-    },
-    {
-     "text": "Retired in 1994. The president of the South Australian Avocado Growers Association called him 'the first commercial avocado grower in my state (South Australia) and mentor to us all'.",
-     "rating": "Probable",
-     "src": "S15"
-    },
-    {
-     "text": "Divorced from Martha in 1980.",
-     "rating": "Probable",
-     "src": "S2"
-    },
-    {
-     "text": "21 June 1944, the day after the Battle of the Philippine Sea: Lt. (j.g.) John D. Gordon flew one of two USS Canberra OS2N-1 Kingfishers, with a radioman in the back seat, to rescue downed airmen. The two planes brought back three men from carrier torpedo squadrons.",
-     "rating": "Probable",
-     "src": "S7"
-    },
-    {
-     "text": "26 October 1944, as Lt. John D. Gordon: his Kingfisher hit a swell on take-off for a mail flight to Ulithi and overturned; he and another pilot were picked up by the destroyer Grayson; the plane was scuttled.",
-     "rating": "Probable",
-     "src": "S7"
-    },
-    {
-     "text": "A loss list dates a Canberra Kingfisher loss with Lt. J.D. Gordon to 1 October 1944. The Navy history does not mention this date; probably the same loss, misdated (INFERENCE).",
-     "rating": "Uncertain",
-     "src": "S8"
-    },
-    {
-     "text": "Not found in the 1950 census in any Fallbrook district (every page of the four rural districts and the town Gordon entries read). The family may have moved to the farm after April 1950, or been elsewhere that day.",
-     "rating": "Probable",
-     "src": "S12"
-    }
-   ],
-   "memory": [
-    "Middle name Douglas.",
-    "Naval aviator on USS Canberra in the Second World War; awarded the Air Medal for heroism on one mission (Uncle Bruce's research).",
-    "Moved the family to South Australia in about the 1970s (Martha's obituary gives 1967).",
-    "Remarried in South Australia, to Dalia.",
-    "The California farm was near Fallbrook.",
-    "Among the first to irrigate and plant in the Renmark area, particularly near Overland Corner; grew citrus and avocados.",
-    "Died in South Australia in about 2004-05."
-   ],
-   "open": "Birth and parents not found. Not yet found in the 1950 census (searched Fallbrook and Oceanside). Air Medal citation not yet found.",
-   "dates": "d. c.2005"
-  },
-  {
-   "id": "P3",
-   "name": "Martha Siefkin Gordon",
-   "side": "gordon",
-   "gen": 3,
-   "living": false,
-   "rating": "Probable",
-   "dates": "1922-2008",
-   "relation": "paternal grandmother",
-   "facts": [
-    {
-     "text": "Born 14 February 1922 in Wichita, Kansas; grew up in Glencoe, Illinois.",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "Daughter of Forest DeWitt Siefkin and Eleanor Capps; sisters Sarah Ann and Elizabeth.",
-     "rating": "Probable",
-     "src": "S5"
-    },
-    {
-     "text": "Studied at Swarthmore, then philosophy at the University of Chicago (AB 1943).",
-     "rating": "Probable",
-     "src": "S2"
-    },
-    {
-     "text": "Her first job was as a wage analyst for the War Labor Board in Chicago.",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "In the WAVES in the Second World War, teaching celestial navigation to naval air cadets at Pensacola.",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "Raised five sons on an avocado farm in San Diego County for 20 years.",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "Emigrated with the family to Australia in 1967 and spent 15 years planting citrus and avocado orchards on the Murray River in South Australia.",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "High school librarian in Adelaide and Renmark; later studied social work at Flinders University.",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "Returned to the United States in 1982: five years in Raleigh, North Carolina, then Boulder, Colorado; moved to Bainbridge Island in 2000. (A 1998 alumni note gives Chicago and a 1993 move to Colorado; the obituary is preferred.)",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "Died on Bainbridge Island on 26 November 2008, aged 86. Memorial at Eagle Harbor Congregational Church.",
-     "rating": "Probable",
-     "src": "S1"
-    },
-    {
-     "text": "Her obituary mentions her love of the family woodlands at Old Mission, Michigan.",
-     "rating": "Probable",
-     "src": "S1"
-    }
-   ],
-   "memory": [
-    "Maiden name Siefkin (an earlier memory was Capps, which was her mother's maiden name).",
-    "Family holidays near Old Mission, Michigan, with family properties along the beach.",
-    "Remembered as dying in 2018 and as a nurse; the 2008 obituary does not support either."
-   ]
-  },
-  {
-   "id": "P21",
-   "name": "Dalia",
-   "side": "gordon",
-   "gen": 3,
-   "living": false,
-   "rating": "Family",
-   "relation": "John's second wife",
-   "memory": [
-    "Married John in South Australia.",
-    "Died a few years ago in Adelaide."
-   ],
-   "open": "Possibly a nurse (INFERENCE from a directory listing; Uncertain). The family memory of Martha as a nurse who died in 2018 may belong to Dalia."
-  },
-  {
-   "id": "P1",
-   "name": "Forest",
-   "nickname": "Frosty",
-   "side": "gordon",
-   "gen": 2,
-   "living": true,
-   "rating": "Family",
-   "relation": "father",
-   "memory": [
-    "Went to Fallbrook High School."
-   ]
-  },
-  {
-   "id": "P8",
-   "name": "Bruce",
-   "side": "gordon",
-   "gen": 2,
-   "living": true,
-   "rating": "Family",
-   "relation": "uncle",
-   "sib": true
-  },
-  {
-   "id": "P9",
-   "name": "Hector",
-   "side": "gordon",
-   "gen": 2,
-   "living": true,
-   "rating": "Family",
-   "relation": "uncle",
-   "sib": true
-  },
-  {
-   "id": "P10",
-   "name": "Scott",
-   "side": "gordon",
-   "gen": 2,
-   "living": true,
-   "rating": "Family",
-   "relation": "uncle",
-   "sib": true
-  },
-  {
-   "id": "P11",
-   "name": "Jay",
-   "side": "gordon",
-   "gen": 2,
-   "living": false,
-   "rating": "Family",
-   "relation": "uncle",
-   "sib": true,
-   "memory": [
-    "Lived near Bellevue, Washington. Died recently."
-   ]
-  },
-  {
-   "id": "P22",
-   "name": "Edward Randolph Congdon",
-   "side": "congdon",
-   "gen": 4,
-   "living": false,
-   "rating": "Probable",
-   "dates": "1879-1953",
-   "relation": "great-grandfather",
-   "facts": [
-    {
-     "text": "Born at Fitzroy, son of Edward Congdon and Sophia Jury; died at Williamstown in 1953 aged 74 (reg. 11732/1953).",
-     "rating": "Probable",
-     "src": "S11"
-    },
-    {
-     "text": "Married Olive Grace Mouchemore in Victoria in 1914.",
-     "rating": "Probable",
-     "src": "S9"
-    },
-    {
-     "text": "Children born at Williamstown include Mona Grace (1914), Helen Mary (1916), Geoffrey Mouchemore (1917), Keenie Sophia (1919) and Joan Olive (1924).",
-     "rating": "Probable",
-     "src": "S11"
-    }
-   ]
-  },
-  {
-   "id": "P23",
-   "name": "Olive Grace Mouchemore",
-   "side": "congdon",
-   "gen": 4,
-   "living": false,
-   "rating": "Probable",
-   "dates": "1887-1946",
-   "relation": "great-grandmother",
-   "facts": [
-    {
-     "text": "Born 1887 at Queenscliff, daughter of Daniel and Mary (née Carver) Mouchemore; baptised at Drysdale, 8 January 1888.",
-     "rating": "Probable",
-     "src": "S9"
-    },
-    {
-     "text": "Died at Williamstown in 1946 aged 58 (reg. 3070/1946); notice in The Age, 16 April 1946.",
-     "rating": "Probable",
-     "src": "S11"
-    }
-   ],
-   "memory": [
-    "The family name Mouchemore."
-   ]
-  },
-  {
-   "id": "P24",
-   "name": "Edward Congdon",
-   "side": "congdon",
-   "gen": 5,
-   "living": false,
-   "rating": "Probable",
-   "relation": "great-great-grandfather",
-   "facts": [
-    {
-     "text": "Named as a parent of Edward Randolph Congdon (and of Ralph Herbert Congdon) in the Victorian death index.",
-     "rating": "Probable",
-     "src": "S11"
-    }
-   ]
-  },
-  {
-   "id": "P25",
-   "name": "Sophia Grace Jury",
-   "side": "congdon",
-   "gen": 5,
-   "living": false,
-   "rating": "Probable",
-   "relation": "great-great-grandmother",
-   "facts": [
-    {
-     "text": "Named as a parent of Edward Randolph Congdon (and of Ralph Herbert Congdon) in the Victorian death index.",
-     "rating": "Probable",
-     "src": "S11"
-    }
-   ]
-  },
-  {
-   "id": "P26",
-   "name": "Daniel Mouchemore",
-   "side": "congdon",
-   "gen": 5,
-   "living": false,
-   "rating": "Probable",
-   "relation": "great-great-grandfather",
-   "facts": [
-    {
-     "text": "Born at Mordialloc; married Mary Carver in 1880. Children born at Queenscliff 1881-1896. Also indexed as David.",
-     "rating": "Probable",
-     "src": "S9"
-    },
-    {
-     "text": "Son of Daniel White Mouchemore (born Dartmouth, England) and Elizabeth Caroline Mouritz (born Dublin 1822, died Queenscliff 1904). INFERENCE from the Mitchelmore study.",
-     "rating": "Uncertain",
-     "src": "S9"
-    }
-   ]
-  },
-  {
-   "id": "P27",
-   "name": "Mary Carver",
-   "side": "congdon",
-   "gen": 5,
-   "living": false,
-   "rating": "Probable",
-   "relation": "great-great-grandmother",
-   "facts": [
-    {
-     "text": "Born at Drysdale, daughter of Richard Carver and Catherine Barry; died at Queenscliff in 1928 aged 68.",
-     "rating": "Probable",
-     "src": "S9"
-    }
-   ]
-  },
-  {
-   "id": "P5",
-   "name": "Geoffrey Mouchemore Congdon",
-   "side": "congdon",
-   "gen": 3,
-   "living": false,
-   "rating": "Probable",
-   "relation": "maternal grandfather",
-   "open": "The family remembers Anne's father as John. The records point to Geoffrey. A John Edward Daniel Congdon married in 1958 and may be Geoffrey's younger brother (INFERENCE). Ask the family.",
-   "memory": [
-    "Remembered as \"John Congdon\", born about 1925 in Williamstown.",
-    "The Congdons were connected to the Mouchemores."
-   ],
-   "dates": "1917-1957",
-   "facts": [
-    {
-     "text": "Born 13 September 1917 at Williamstown, son of Edward Randolph Congdon and Olive Grace Mouchemore.",
-     "rating": "Probable",
-     "src": "S9"
-    },
-    {
-     "text": "Served in the RAAF, service no. 11987; next of kin Edward Congdon.",
-     "rating": "Probable",
-     "src": "S9"
-    },
-    {
-     "text": "Married Margaret Jean Hall in Victoria in 1950 (reg. 4426/1950).",
-     "rating": "Probable",
-     "src": "S11"
-    },
-    {
-     "text": "Died at Williamstown on 10 January 1957, aged 39 (reg. 4293/1957); buried 12 January 1957.",
-     "rating": "Probable",
-     "src": "S11"
-    }
-   ]
-  },
-  {
-   "id": "P6",
-   "name": "Margaret Jean Hall",
-   "married": "Congdon, Leon, Woolridge",
-   "side": "congdon",
-   "gen": 3,
-   "living": false,
-   "rating": "Probable",
-   "dates": "c.1929-2016",
-   "relation": "maternal grandmother",
-   "facts": [
-    {
-     "text": "Married Geoffrey Mouchemore Congdon in 1950 (reg. 4426/1950).",
-     "rating": "Probable",
-     "src": "S11"
-    },
-    {
-     "text": "As Margaret Jean Congdon, married John Peter Leon in 1960 (reg. 5559/1960).",
-     "rating": "Probable",
-     "src": "S11"
-    },
-    {
-     "text": "Died 17 September 2016 at Ballarat Base Hospital, aged 87; late of Clunes.",
-     "rating": "Probable",
-     "src": "S6"
-    },
-    {
-     "text": "Notice headed (Congdon, Leon, Hall) Woolridge; wife of the late Ken.",
-     "rating": "Probable",
-     "src": "S6"
-    }
-   ],
-   "memory": [
-    "Maiden name Hall.",
-    "Lived in Clunes, near Ballarat."
-   ],
-   "open": "Born about 1929 (INFERENCE from age at death). Parents not yet found: her 1950 marriage certificate would name them."
-  },
-  {
-   "id": "P4",
-   "name": "Anne",
-   "side": "congdon",
-   "gen": 2,
-   "living": true,
-   "rating": "Family",
-   "relation": "mother"
-  },
-  {
-   "id": "P16",
-   "name": "Edward",
-   "side": "congdon",
-   "gen": 2,
-   "living": true,
-   "rating": "Family",
-   "relation": "uncle",
-   "sib": true,
-   "memory": [
-    "Margaret's 2016 notice names a son Edward, which agrees."
-   ]
-  },
-  {
-   "id": "P17",
-   "name": "Alison",
-   "side": "congdon",
-   "gen": 2,
-   "living": true,
-   "rating": "Family",
-   "relation": "aunt",
-   "sib": true
-  },
-  {
-   "id": "P18",
-   "name": "Geoffrey",
-   "side": "congdon",
-   "gen": 2,
-   "living": true,
-   "rating": "Family",
-   "relation": "uncle",
-   "sib": true
-  },
-  {
-   "id": "P19",
-   "name": "Jamie",
-   "side": "congdon",
-   "gen": 2,
-   "living": true,
-   "rating": "Family",
-   "relation": "mother's sibling",
-   "sib": true
-  },
-  {
-   "id": "P20",
-   "name": "Jeannie",
-   "side": "congdon",
-   "gen": 2,
-   "living": false,
-   "rating": "Family",
-   "relation": "aunt",
-   "sib": true
-  },
-  {
-   "id": "P0",
-   "name": "You",
-   "side": "both",
-   "gen": 1,
-   "living": true,
-   "rating": "Family",
-   "relation": "the person this is for"
-  }
- ],
- "unlinked": [
-  {
-   "name": "George Siefkin (1895-1954)",
-   "note": "Forest's brother; Wichita lawyer, founder of the Stearman Airplane Co.",
-   "rating": "Probable",
-   "src": "S3"
-  },
-  {
-   "name": "Martha Gordon (d. Jan 2018, Bellevue)",
-   "note": "Ruled out in round 8; see Working/rulings_round8.md."
-  }
- ]
+  ]
 }
