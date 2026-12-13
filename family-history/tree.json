@@ -152,6 +152,36 @@
       "title": "Wikipedia, Edward Capps",
       "url": "https://en.wikipedia.org/wiki/Edward_Capps",
       "note": "read in full"
+    },
+    "S30": {
+      "title": "Frances Beal Smith Hodges, The Gordons of Spotsylvania County, Virginia (Wichita Falls, Texas, 1934)",
+      "url": "https://archive.org/details/gordonsofspotsyl00hodg",
+      "note": "compiled family genealogy; read in full (OCR text)"
+    },
+    "S31": {
+      "title": "Chicago Daily Tribune, 27 August 1945, society page: marriage of Lt. (j.g.) Martha Eleanor Siefkin and Lt. John Douglas Gordon",
+      "url": "https://archive.org/details/per_chicago-daily-tribune_1945-08-27_104_205",
+      "note": "read in full (OCR text)"
+    },
+    "S32": {
+      "title": "Oscar T. Shuck (ed.), History of the Bench and Bar of California (Los Angeles, 1912), biographical section pp. 328-329: George Basil Gordon, Hugh Gordon, Hugh Taylor Gordon",
+      "url": "https://archive.org/details/historyofbenchba00bate",
+      "note": "read in full (OCR text)"
+    },
+    "S33": {
+      "title": "Los Angeles Graphic, 29 April 1916: marriage of Miss Marion Louise Stimson and Hugh Taylor Gordon Jr.",
+      "url": "https://archive.org/details/cl_000819",
+      "note": "read in full (OCR text)"
+    },
+    "S34": {
+      "title": "Harvard Law School, list of graduates: Hugh Taylor Gordon Jr., L.B. (Univ. of California) 1908; Oakland Tribune, 15 May 1907: Bryce Historical Essay Prize to Hugh Taylor Gordon of the class of 1908",
+      "url": "https://archive.org/details/lawschoolofharv1122harv",
+      "note": "Harvard list read; Oakland Tribune seen as a search hit"
+    },
+    "S35": {
+      "title": "Wikipedia, Alfred O. P. Nicholson",
+      "url": "https://en.wikipedia.org/wiki/Alfred_O._P._Nicholson",
+      "note": "read"
     }
   },
   "people": [
@@ -383,26 +413,47 @@
     },
     {
       "id": "P29",
-      "name": "Hugh Taylor Gordon",
+      "name": "Hugh Taylor Gordon Jr.",
       "side": "gordon",
       "gen": 4,
       "living": false,
-      "rating": "Family",
+      "rating": "Confirmed",
       "relation": "great-grandfather (John's father)",
       "facts": [
         {
-          "text": "A Hugh Taylor Gordon wrote the James Bryce Historical Prize Essay for 1907, on the 1842 Treaty of Washington (published 1908). Whether he is the same man is not known.",
-          "rating": "Uncertain",
-          "src": "S20"
+          "text": "Born 19 November 1884 at Columbia, Tennessee, son of Hugh Taylor and Anna (Nicholson) Gordon; came to California in 1888. Graduated from the University of California (B.L.) and from Harvard Law School (LL.B. 1912); admitted to the California bar in September 1911; practised in his father's Los Angeles firm, Gordon and Gordon. Lived at Glendora.",
+          "rating": "Confirmed",
+          "src": "S32"
+        },
+        {
+          "text": "Married Miss Marion Louise Stimson on Wednesday evening [26 April 1916] at the home of her brother Marshall Stimson on Kensington Road, Los Angeles, before about fifty relatives and friends. It was the second marriage between the families: Hugh's sister was Mrs. Marshall Stimson.",
+          "rating": "Confirmed",
+          "src": "S33"
+        },
+        {
+          "text": "Named in 1945 as Mr. Hugh T. Gordon of San Marino, California, father of Lt. John Douglas Gordon.",
+          "rating": "Confirmed",
+          "src": "S31"
+        },
+        {
+          "text": "Children listed in 1934: Marion, John Douglas, Caroline and Hugh Taylor III.",
+          "rating": "Probable",
+          "src": "S30"
+        },
+        {
+          "text": "Won the University of California's Bryce Historical Prize Essay for 1907, on the 1842 Treaty of Washington (published 1908). The author was Hugh Taylor Gordon of the class of 1908; Harvard lists Hugh Taylor Gordon Jr. as a 1908 graduate of the University of California.",
+          "rating": "Probable",
+          "src": "S34"
         }
       ],
       "memory": [
         "John's father was Hugh Taylor Gordon.",
-        "Simpson is a family name on this side.",
-        "The family has a connection to General John Brown Gordon.",
-        "Hugh lived in Pasadena, California."
+        "Hugh was in Pasadena. (San Marino, where he lived in 1945, adjoins Pasadena.)",
+        "Simpson is a family name on this side. INFERENCE: probably Stimson, John's mother's family.",
+        "The family has a connection to General John Brown Gordon."
       ],
-      "open": "No record yet. Birth, marriage, wife's name and his years in Pasadena all unknown. Not found in the 1950 census index for Pasadena or Los Angeles."
+      "open": "His death date and place. A California death record would give it.",
+      "dates": "b. 1884"
     },
     {
       "id": "P2",
@@ -410,9 +461,19 @@
       "side": "gordon",
       "gen": 3,
       "living": false,
-      "rating": "Probable",
+      "rating": "Confirmed",
       "relation": "paternal grandfather",
       "facts": [
+        {
+          "text": "Lt. John Douglas Gordon of the naval air forces, son of Mr. and Mrs. Hugh T. Gordon of San Marino, California, married Lt. (j.g.) Martha Eleanor Siefkin of the WAVES on Friday [24 August 1945] in the chapel of the Bronson Field auxiliary air station, Florida. He had just returned from a year in the Pacific, where he was awarded the Air Medal, and was stationed at the naval air station at Jacksonville, Florida.",
+          "rating": "Confirmed",
+          "src": "S31"
+        },
+        {
+          "text": "Listed in 1934 as John Douglas Gordon, unmarried, a son of Hugh Taylor Gordon II and Marion Stimson. His brother and sisters were Marion, Caroline and Hugh.",
+          "rating": "Probable",
+          "src": "S30"
+        },
         {
           "text": "A decorated Navy pilot in the Second World War; met Martha at Pensacola.",
           "rating": "Probable",
@@ -496,14 +557,15 @@
         "Remarried in South Australia, to Dalia.",
         "The California farm was near Fallbrook.",
         "Among the first to irrigate and plant in the Renmark area, particularly near Overland Corner; grew citrus and avocados.",
-        "Died in South Australia in about 2004-05."
+        "Died in South Australia in about 2004-05.",
+        "Born 2 February 1919. His mother was Marion Stimson."
       ],
       "open": "Birth and parents not found. Not yet found in the 1950 census (searched Fallbrook and Oceanside). Air Medal citation not yet found.",
-      "dates": "d. c.2005"
+      "dates": "b. 1919"
     },
     {
       "id": "P3",
-      "name": "Martha Siefkin Gordon",
+      "name": "Martha Eleanor Siefkin Gordon",
       "side": "gordon",
       "gen": 3,
       "living": false,
@@ -520,6 +582,11 @@
           "text": "Daughter of Forest DeWitt Siefkin and Eleanor Capps; sisters Sarah Ann and Elizabeth.",
           "rating": "Probable",
           "src": "S5"
+        },
+        {
+          "text": "Married Lt. John Douglas Gordon, naval air forces, on Friday [24 August 1945] in the chapel at the Bronson Field auxiliary air station, Florida, where she was stationed as a lieutenant (junior grade) in the WAVES. Her sister was her only attendant.",
+          "rating": "Confirmed",
+          "src": "S31"
         },
         {
           "text": "Studied at Swarthmore, then philosophy at the University of Chicago (AB 1943).",
@@ -1054,6 +1121,244 @@
         }
       ],
       "open": "Dates not yet found. A Mary Morrison Huntley is buried in Diamond Grove Cemetery."
+    },
+    {
+      "id": "P38",
+      "name": "Marion Louise Stimson",
+      "side": "gordon",
+      "gen": 4,
+      "living": false,
+      "rating": "Confirmed",
+      "relation": "great-grandmother (John's mother)",
+      "facts": [
+        {
+          "text": "Daughter of Mrs. Martin Webster Stimson and sister of Marshall Stimson of Los Angeles. Married Hugh Taylor Gordon Jr. on Wednesday evening [26 April 1916] at her brother's home on Kensington Road, Los Angeles.",
+          "rating": "Confirmed",
+          "src": "S33"
+        },
+        {
+          "text": "Listed in 1934 as wife of Hugh Taylor Gordon II, mother of Marion, John Douglas, Caroline and Hugh.",
+          "rating": "Probable",
+          "src": "S30"
+        }
+      ],
+      "memory": [
+        "John's mother was Marion Stimson."
+      ],
+      "open": "Birth and death. A Miss Marion Stimson of Boston visited Los Angeles in 1906 and 1912, and a Miss Marion Stimson lived at Newton, Massachusetts, with a Mrs. M. W. Stimson; probably the same family, not yet shown."
+    },
+    {
+      "id": "P39",
+      "name": "Hugh Taylor Gordon",
+      "side": "gordon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1848-1931",
+      "relation": "2x great-grandfather (Hugh Jr.'s father)",
+      "facts": [
+        {
+          "text": "Born 12 June 1848 near Columbia, Tennessee, son of George Washington and Elizabeth (Bradshaw) Gordon. Educated at the University of Virginia (1870); read law with his brother William Bradshaw Gordon; admitted to the Tennessee bar in 1871. Justice of the peace at Columbia 1876-82. Married Anna Nicholson on 1 October 1874. Spent eighteen months in Arkansas from 1883, moved to California in 1887, admitted to the California bar in 1888, and practised in Los Angeles with his sons as Gordon and Gordon. Lived at Glendora.",
+          "rating": "Confirmed",
+          "src": "S32"
+        },
+        {
+          "text": "Died January 1931 at Glendora, California. Children: Mary (Mrs. Marshall Stimson), Charles Franklin, George Basil, Hugh Taylor II and Anna (Mrs. Hector MacKenzie).",
+          "rating": "Probable",
+          "src": "S30"
+        }
+      ]
+    },
+    {
+      "id": "P40",
+      "name": "Anna M. Nicholson",
+      "side": "gordon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "relation": "2x great-grandmother (Hugh Jr.'s mother)",
+      "facts": [
+        {
+          "text": "Married Hugh Taylor Gordon on 1 October 1874.",
+          "rating": "Confirmed",
+          "src": "S32"
+        },
+        {
+          "text": "Daughter of A. O. P. Nicholson and Caroline O'Reilly.",
+          "rating": "Probable",
+          "src": "S30"
+        }
+      ],
+      "open": "Her dates."
+    },
+    {
+      "id": "P41",
+      "name": "Martin Webster Stimson",
+      "side": "gordon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "relation": "2x great-grandfather (Marion's father)",
+      "facts": [
+        {
+          "text": "Marion Louise Stimson was described in 1916 as the daughter of Mrs. Martin Webster Stimson.",
+          "rating": "Probable",
+          "src": "S33"
+        }
+      ],
+      "open": "His dates, and his wife's name. Probably of Newton, Massachusetts (INFERENCE from a Mrs. M. W. Stimson and Miss Marion Stimson there; not yet shown)."
+    },
+    {
+      "id": "P42",
+      "name": "George Washington Gordon",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "relation": "3x great-grandfather (Hugh's father)",
+      "facts": [
+        {
+          "text": "Father of Hugh Taylor Gordon (born 1848).",
+          "rating": "Confirmed",
+          "src": "S32"
+        },
+        {
+          "text": "A son of Chapman Gordon. Married Elizabeth Bradshaw on 14 January 1834. Moved to Columbia, Tennessee, in 1858. An officer in the Confederate army; taken prisoner and carried to Vicksburg, where he died before he could be exchanged. Children included John Chapman (1835), Mary Brown (1836), Martha Eliza (1838), William Bradshaw (1839), Margaret Louise (1842), George Washington (1844), Charles Law (1846), Hugh Taylor (1848) and Thomas Edward (1850).",
+          "rating": "Probable",
+          "src": "S30"
+        }
+      ]
+    },
+    {
+      "id": "P43",
+      "name": "Elizabeth Bradshaw",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "relation": "3x great-grandmother (Hugh's mother)",
+      "facts": [
+        {
+          "text": "Mother of Hugh Taylor Gordon (born 1848).",
+          "rating": "Confirmed",
+          "src": "S32"
+        },
+        {
+          "text": "Married George Washington Gordon on 14 January 1834.",
+          "rating": "Probable",
+          "src": "S30"
+        }
+      ]
+    },
+    {
+      "id": "P44",
+      "name": "Alfred Osborn Pope Nicholson",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1808-1876",
+      "relation": "3x great-grandfather (Anna's father)",
+      "facts": [
+        {
+          "text": "A. O. P. Nicholson married Caroline O'Reilly; their children included Anna M. Nicholson, who married Hugh T. Gordon. Another son, Andrew, was killed in Georgia.",
+          "rating": "Probable",
+          "src": "S30"
+        },
+        {
+          "text": "Born 31 August 1808 near Franklin, Tennessee; lawyer and newspaper editor at Columbia, Tennessee; US Senator from Tennessee 1840-42 and 1859-61; Chief Justice of the Tennessee Supreme Court from 1870; died at Columbia on 23 March 1876.",
+          "rating": "Probable",
+          "src": "S35"
+        }
+      ],
+      "open": "INFERENCE: the A. O. P. Nicholson of the 1934 genealogy is taken to be the senator, as both lived at Columbia, Tennessee, and the name is unusual. Not yet shown by a record naming Anna as his daughter."
+    },
+    {
+      "id": "P45",
+      "name": "Caroline O'Reilly",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "relation": "3x great-grandmother (Anna's mother)",
+      "facts": [
+        {
+          "text": "Daughter of Dr. James O'Reilly of Tennessee and Mary Gordon (born 5 September 178-), who belonged to the same Spotsylvania Gordon family. Married A. O. P. Nicholson.",
+          "rating": "Probable",
+          "src": "S30"
+        }
+      ]
+    },
+    {
+      "id": "P46",
+      "name": "Chapman Gordon",
+      "side": "gordon",
+      "gen": 7,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1757-1813",
+      "relation": "4x great-grandfather (George Washington Gordon's father)",
+      "facts": [
+        {
+          "text": "Born 1757 near Fredericksburg, Spotsylvania County, Virginia; moved with his parents to Wilkes County, North Carolina, in 1770. Fought at King's Mountain with his older brothers Charles and Nathaniel; his Revolutionary War pension claim (W.356) shows service in Cleveland's North Carolina regiment, as infantry and cavalry. Married Charity King of South Carolina on 25 December 1786 in Newberry District. Died 12 June 1813 according to the pension file (the family letter says 1795).",
+          "rating": "Probable",
+          "src": "S30"
+        },
+        {
+          "text": "Children included the Rev. Zachariah Herndon Gordon (1790-1863), Mary Basil (Mrs. John Brown of Columbia, Tennessee), Sarah Chapman (Mrs. Law of Columbia), Charles Pennington, James Harvey, Wiley and George Washington Gordon.",
+          "rating": "Probable",
+          "src": "S30"
+        }
+      ]
+    },
+    {
+      "id": "P47",
+      "name": "Charity King",
+      "side": "gordon",
+      "gen": 7,
+      "living": false,
+      "rating": "Probable",
+      "relation": "4x great-grandmother (George Washington Gordon's mother)",
+      "facts": [
+        {
+          "text": "Of South Carolina. Married Chapman Gordon in 1786. Drew a widow's pension from 1849, aged 80, living in Walker County, Georgia; in 1853 moved with grandchildren to Maury County, Tennessee.",
+          "rating": "Probable",
+          "src": "S30"
+        }
+      ]
+    },
+    {
+      "id": "P48",
+      "name": "Charles Gordon",
+      "side": "gordon",
+      "gen": 8,
+      "living": false,
+      "rating": "Uncertain",
+      "dates": "b. 1730",
+      "relation": "5x great-grandfather (Chapman's father)",
+      "facts": [
+        {
+          "text": "Born 8 August 1730, son of the emigrant John George Gordon and Mary Sarah Chapman. Married Mrs. Mary (Boswell) Herndon, widow of Joseph Herndon of Spotsylvania County, Virginia; moved to Surry (now Wilkes) County, North Carolina, in 1770; a member of the North Carolina assembly that framed the state constitution; his will is recorded in 1811.",
+          "rating": "Uncertain",
+          "src": "S30"
+        }
+      ]
+    },
+    {
+      "id": "P49",
+      "name": "Mary Boswell",
+      "side": "gordon",
+      "gen": 8,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "5x great-grandmother (Chapman's mother)",
+      "facts": [
+        {
+          "text": "Widow of Joseph Herndon of Spotsylvania County, Virginia (died 1756); married Charles Gordon.",
+          "rating": "Uncertain",
+          "src": "S30"
+        }
+      ]
     }
   ],
   "unlinked": [
