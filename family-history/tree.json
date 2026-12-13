@@ -1,6 +1,6 @@
 {
   "project": "Gordon and Congdon family history",
-  "updated": "13 Dec 2026, round 15",
+  "updated": "13 Dec 2026, round 16",
   "rating_scale": {
     "Confirmed": "an image, or two independent records that agree",
     "Probable": "an index, transcript or notice matching on two or more details",
@@ -41,7 +41,7 @@
     "S7": {
       "title": "Canberra I (CA-70), Dictionary of American Naval Fighting Ships, Naval History and Heritage Command",
       "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/c/canberra.html",
-      "note": "seen as search snippet only"
+      "note": "full text read (supplied by the user); passages in Documents/"
     },
     "S8": {
       "title": "US Navy Overseas Loss List, October 1944, Aviation Archaeology",
@@ -160,18 +160,18 @@
           "src": "S2"
         },
         {
-          "text": "Lt. (j.g.) John D. Gordon flew one of USS Canberra's OS2N-1 Kingfisher floatplanes searching for downed airmen after the Battle of the Philippine Sea, 21 June 1944.",
+          "text": "21 June 1944, the day after the Battle of the Philippine Sea: Lt. (j.g.) John D. Gordon flew one of two USS Canberra OS2N-1 Kingfishers, with a radioman in the back seat, to rescue downed airmen. The two planes brought back three men from carrier torpedo squadrons.",
           "rating": "Probable",
           "src": "S7"
         },
         {
-          "text": "On 26 October 1944 his Kingfisher hit a swell on take-off for a mail flight and overturned; he and a fellow pilot were picked up by the destroyer Grayson.",
+          "text": "26 October 1944, as Lt. John D. Gordon: his Kingfisher hit a swell on take-off for a mail flight to Ulithi and overturned; he and another pilot were picked up by the destroyer Grayson; the plane was scuttled.",
           "rating": "Probable",
           "src": "S7"
         },
         {
-          "text": "A loss list dates a Canberra Kingfisher loss with Lt. J.D. Gordon as pilot to 1 October 1944; the two sources disagree on the date.",
-          "rating": "Probable",
+          "text": "A loss list dates a Canberra Kingfisher loss with Lt. J.D. Gordon to 1 October 1944. The Navy history does not mention this date; probably the same loss, misdated (INFERENCE).",
+          "rating": "Uncertain",
           "src": "S8"
         }
       ],

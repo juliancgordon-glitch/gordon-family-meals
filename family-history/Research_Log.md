@@ -160,3 +160,12 @@ RULING: full first name and middle initial now on an official Navy history: "Joh
 CONFLICT: the Aviation Archaeology loss list (S8) dates a Canberra OS2U-3 loss with Lt. J.D. Gordon to 1 October 1944; DANFS describes the capsizing on 26 October 1944. Possibly two incidents or a date error in one source. Not resolved.
 Air Medal: still no citation (Family).
 Outputs: the other pilot is named only in this log, not in outputs.
+
+## Round 16 (13 Dec 2026): DANFS text read in full
+The user pasted the full DANFS entry. Gordon passages transcribed in Documents/DANFS_Canberra_CA70_Gordon_passages.md.
+CORRECTION to round 15: the launch "at 1050 ... survivors 53 miles distant" was on 22 June 1944 and does not name Gordon. Gordon's flight was 21 June 1944, launched 1213, Kingfishers no.33 and no.22, Gordon with ARM1c William W. Danielson in the back seat, Ens. William F. Allen in the other, two fighters as cover, to 15°55'N 133°25'E. Canberra's aircrews brought back three men (two from Lexington's VT-16, one from Belleau Wood's VT-24). The entry does not say which plane carried which man.
+Rank: Lt. (j.g.) in June 1944, Lt. by 26 October 1944.
+26 Oct 1944: second mail-flight attempt, 0920; plane turned turtle; Gordon and another pilot picked up by Grayson "none the worse for wear"; plane scuttled by gunfire. (The first attempt at 0744 names no crew; not attributed to Gordon.)
+The 1 Oct 1944 date in the Aviation Archaeology loss list (S8) is not supported by DANFS; INFERENCE: the 26 Oct scuttling is probably the same loss, misdated in one source. Unresolved.
+Air Medal: not in DANFS. Still Family.
+Rating: Probable (one official secondary source, now read in full; based on the ship's war diary).
