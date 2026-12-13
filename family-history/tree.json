@@ -31,7 +31,7 @@
   "S5": {
    "title": "Forest De Witt Siefkin, Prabook",
    "url": "https://prabook.com/web/forest_de_witt.siefkin/1077280",
-   "note": "seen as search snippet only"
+   "note": "seen as search snippets only; Prabook compiles Who's Who-style entries"
   },
   "S6": {
    "title": "Margaret Woolridge death notice, Ballarat Courier guestbook, Sep 2016",
@@ -72,6 +72,16 @@
    "title": "California Avocado Society Yearbooks (avocadosource.com): 1957 pp.20-21; 1964 p.17; 1968 pp.11-14; 1976 pp.14-17; 1979 p.76",
    "url": "https://www.avocadosource.com/CAS_Yearbooks/CAS_63_1979/CAS_1979_PG_076.pdf",
    "note": "pages read in full by Claude, 13 Dec 2026"
+  },
+  "S14": {
+   "title": "Eleanor Siefkin, Glencoe, Illinois, 1891-1986 (US Social Security death index, via AncientFaces)",
+   "url": "https://www.ancientfaces.com/surname/siefkin-family-history/836872",
+   "note": "seen as search snippet only"
+  },
+  "S15": {
+   "title": "Report from Australia, Ross Richards, California Avocado Society Yearbook 1994, 78:47-50",
+   "url": "https://www.avocadosource.com/CAS_Yearbooks/CAS_78_1994/cas_1994_PG_047-050.pdf",
+   "note": "page read in full by Claude, 13 Dec 2026"
   }
  },
  "people": [
@@ -161,6 +171,32 @@
    ]
   },
   {
+   "id": "P28",
+   "name": "Eleanor Capps Siefkin",
+   "side": "gordon",
+   "gen": 4,
+   "living": false,
+   "rating": "Probable",
+   "dates": "1891-1986",
+   "relation": "great-grandmother (Martha's mother)",
+   "facts": [
+    {
+     "text": "Married Forest DeWitt Siefkin on 7 February 1918. Their daughters were Sarah Ann, Martha and Elizabeth.",
+     "rating": "Probable",
+     "src": "S5"
+    },
+    {
+     "text": "Eleanor Siefkin of Glencoe, Illinois: born 30 June 1891, died June 1986, aged 94.",
+     "rating": "Probable",
+     "src": "S14"
+    }
+   ],
+   "memory": [
+    "The family remembered Martha's maiden name as Capps. Capps was in fact her mother's maiden name."
+   ],
+   "open": "Parents and birthplace not found. Probably from Wichita, where she married, but not yet shown."
+  },
+  {
    "id": "P2",
    "name": "John Douglas Gordon",
    "side": "gordon",
@@ -213,6 +249,11 @@
      "text": "In September 1979 he wrote to the Society from Renmark as Chairman of the South Australian Avocado Improvement Committee, which had imported over 30 varieties of certified seed and budwood.",
      "rating": "Probable",
      "src": "S13"
+    },
+    {
+     "text": "Retired in 1994. The president of the South Australian Avocado Growers Association called him 'the first commercial avocado grower in my state (South Australia) and mentor to us all'.",
+     "rating": "Probable",
+     "src": "S15"
     },
     {
      "text": "Divorced from Martha in 1980.",
@@ -268,6 +309,11 @@
      "src": "S1"
     },
     {
+     "text": "Daughter of Forest DeWitt Siefkin and Eleanor Capps; sisters Sarah Ann and Elizabeth.",
+     "rating": "Probable",
+     "src": "S5"
+    },
+    {
      "text": "Studied at Swarthmore, then philosophy at the University of Chicago (AB 1943).",
      "rating": "Probable",
      "src": "S2"
@@ -314,7 +360,7 @@
     }
    ],
    "memory": [
-    "Maiden name Siefkin (an earlier memory was Capps).",
+    "Maiden name Siefkin (an earlier memory was Capps, which was her mother's maiden name).",
     "Family holidays near Old Mission, Michigan, with family properties along the beach.",
     "Remembered as dying in 2018 and as a nurse; the 2008 obituary does not support either."
    ]

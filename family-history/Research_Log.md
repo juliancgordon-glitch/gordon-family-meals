@@ -247,3 +247,16 @@ Found (all read in full, S13):
 - 1979 p.76: letter from John D. Gordon, Chairman, South Australian Avocado Improvement Committee, 19 Sep 1979; editor's note: "once was an avocado grower in Fallbrook, California, and served as president of this Society in 1966-67".
 RULING: these are our John (Fallbrook + Renmark + avocados + dates all match family memory and Martha's obituary). Probable.
 Note: the 1950 census "Douglas J. Gordon" at Fallbrook (37-247 sheet 25; 41, b. New York; wife Opal E.) is a different man.
+
+## Round 24 (13 Dec 2026): fleshing out the Gordon side
+John Douglas Gordon:
+- Avocado Society yearbooks 1984-2012 searched (all PDFs; Gordon): 1994 pp.47-50, Ross Richards, "Report from Australia": "The first commercial avocado grower in my state (South Australia) and mentor to us all has retired. Farewell and best wishes to John Gordon, former president (1966) of the California Avocado Society." (S15). No obituary found in 2003-2012 yearbooks.
+- Web searches for his birth, parents, hometown, wedding, obituary (Renmark, Murray Pioneer, Talking Avocados): nothing found.
+- National Archives of Australia RecordSearch: Cloudflare block. Stopped. (His 1967 migration file would give birth date and place.)
+Siefkin / Capps:
+- Prabook (snippet, S5): Forest De Witt Siefkin married Eleanor Capps, 7 Feb 1918; children Sarah Ann, Martha, Elizabeth. Probable.
+- AncientFaces (SSDI, snippet, S14): Eleanor Siefkin, Glencoe, b. 30 Jun 1891, d. Jun 1986. Two details match (name with Siefkin, Glencoe). Probable.
+- RULING: the family memory "Martha's maiden name was Capps" is explained: Capps was Martha's mother's maiden name.
+- A user tree on genealogy.com (Harvey G. Tomlin) lists "Martha Eleanor Siefkin", Sarah Anne and Elizabeth (search snippet). genealogy.com host added; page blocked by Cloudflare. Stopped. Middle name Eleanor: Uncertain, not added to the tree.
+- Wichita State Tihen notes (Wichita Eagle and Beacon, yearly indexes) added as a host and searched in full for Siefkin and Capps: no Siefkin wedding or Capps family entry relevant (one Mae B. Siefkin, wife of Mac Short, 1948; one Laura Capps Conklin, 1945; links not established).
+Next: John's origins need a record the family holds or a paid source: his Navy service record (NARA, St Louis, OMPF; free to next of kin), his 1967 Australian migration file (NAA, free to view in reading room / digitisation on request), or Martha and John's marriage record (about 1944-46, probably Florida or Illinois).
