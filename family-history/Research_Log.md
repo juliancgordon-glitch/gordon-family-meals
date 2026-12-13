@@ -472,3 +472,11 @@ Found:
 - Living people: no living well-known person was found in any source reached who is stated to descend from John Lawrence of Wisset or Hugh Mason. Tracing down to the living would need 20th-century records not open to these tools.
 
 Changed: P99-P106 added (105 people); facts on P57, P61, P62; chart rows k:9-12; Back to Europe paragraph on Wisset replaces the "link not made" note; famous-cousins paragraph.
+
+## Round 38: Geoffrey Congdon's drowning (13 Dec 2026)
+
+Told: Geoffrey drowned in Port Phillip Bay; there were newspaper articles about Margaret afterwards.
+
+Found: PROV Inquest Deposition Files, VPRS 24/P0000, 1957/497, "Geoffrey Mouchemore Congdon: Inquest", hearing 11 April 1957, Coroners Court Melbourne, cause of death "Drowned" (S58). The file is paper, open, held at North Melbourne; not seen. Copies are a paid service; not ordered.
+
+Not searched: Trove. Its API needs a key and the website has a bot check. The Age and the Williamstown Chronicle are on Trove only to 1954; The Argus runs to 19 January 1957, so it may carry the drowning report.

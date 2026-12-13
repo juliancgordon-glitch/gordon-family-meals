@@ -292,6 +292,11 @@
    "title": "Wikipedia, \"Lawrence family\" (Boston), with the linked pages on Abbott Lawrence and A. Lawrence Lowell",
    "url": "https://en.wikipedia.org/wiki/Lawrence_family",
    "note": "read 13 Dec 2026; secondary"
+  },
+  "S58": {
+   "title": "Public Record Office Victoria, Inquest Deposition Files (VPRS 24/P0000), item 1957/497: Geoffrey Mouchemore Congdon",
+   "url": "https://prov.vic.gov.au/search-the-collection",
+   "note": "catalogue entry read via the PROV public API, 13 Dec 2026; the paper file is open to the public but has not been seen"
   }
  },
  "people": [
@@ -1050,6 +1055,16 @@
      "text": "Died at Williamstown on 10 January 1957, aged 39 (reg. 4293/1957); buried 12 January 1957.",
      "rating": "Probable",
      "src": "S11"
+    },
+    {
+     "text": "An inquest into his death was heard at the Coroners Court, Melbourne, on 11 April 1957. The catalogue gives the cause of death as drowned.",
+     "rating": "Probable",
+     "src": "S58"
+    },
+    {
+     "text": "The family remembers that he drowned in Port Phillip Bay, leaving Margaret a widow.",
+     "rating": "Family",
+     "src": "S58"
     }
    ]
   },
@@ -1089,7 +1104,7 @@
     "Maiden name Hall.",
     "Lived in Clunes, near Ballarat."
    ],
-   "open": "Born about 1929 (INFERENCE from age at death). Parents not yet found: her 1950 marriage certificate would name them."
+   "open": "Born about 1929 (INFERENCE from age at death). Parents not yet found: her 1950 marriage certificate would name them. Newspaper articles about her after Geoffrey drowned in 1957 are remembered but not yet found: The Age for 1957 is not on Trove, and Trove searches need an API key."
   },
   {
    "id": "P4",
