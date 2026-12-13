@@ -494,3 +494,7 @@ To ask the family: the article's baby Robert; the family list of Anne's siblings
 ## Round 40: Robert and Jeannie (13 Dec 2026)
 
 Family memory from the user: the baby Robert in the 1957 Argus article is the uncle the family calls Geoffrey (he goes by his middle name). Jeannie was born later to another father and took the surname Leon. INFERENCE: her father was John Peter Leon, whom Margaret married in 1960 (S11). Anne, Edward, Alison, Geoffrey and Jamie moved from Family to Probable (the 1957 article and the family list agree). No living person searched.
+
+## Round 41: "John" withdrawn; Grandma Woolie (13 Dec 2026)
+
+The user says the family memory of Anne's father as "John" was a misremembering. Withdrawn; Geoffrey stands (S11, S59). The John Edward Daniel Congdon lead is no longer needed. Family memory: after marrying Ken Woolridge, Margaret was known to her grandchildren as Grandma Woolie.

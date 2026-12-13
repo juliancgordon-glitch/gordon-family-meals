@@ -1034,7 +1034,7 @@
    "living": false,
    "rating": "Probable",
    "relation": "maternal grandfather",
-   "open": "The family remembers Anne's father as John. The records point to Geoffrey. A John Edward Daniel Congdon married in 1958 and may be Geoffrey's younger brother (INFERENCE). Ask the family.",
+   "open": null,
    "memory": [
     "Remembered as \"John Congdon\", born about 1925 in Williamstown.",
     "The Congdons were connected to the Mouchemores."
@@ -1075,6 +1075,11 @@
      "text": "Drowned on the night of Thursday 10 January 1957 when he fell out of a rowing boat off Williamstown. He and Margaret were buying a six-roomed house in Twyford Street, Williamstown, under the War Service Homes scheme.",
      "rating": "Confirmed",
      "src": "S59"
+    },
+    {
+     "text": "The family once remembered Anne's father as \"John\"; the family now says that was a misremembering. The records and the 1957 article both show Geoffrey.",
+     "rating": "Family",
+     "src": "S59"
     }
    ]
   },
@@ -1113,13 +1118,19 @@
      "text": "Reported in January 1957 as Mrs. Geoff Congdon, aged 27, of Twyford Street, Williamstown, left with five young children: Teddy, Anne, Allison, Jamie and Robert, the youngest six weeks old. A welfare centre sister had called, and her sister-in-law, Mrs. J. Ewart, was helping her. Quoted: \"I haven't even thought about tomorrow, yet\" and \"I don't know what to do.\"",
      "rating": "Confirmed",
      "src": "S59"
+    },
+    {
+     "text": "After marrying Ken Woolridge she was known to her grandchildren as Grandma Woolie.",
+     "rating": "Family",
+     "src": "S6"
     }
    ],
    "memory": [
     "Maiden name Hall.",
     "Lived in Clunes, near Ballarat."
    ],
-   "open": "Born about 1929 (aged 27 in January 1957). Parents not yet found: her 1950 marriage certificate would name them, and a 1950 wedding report may too. The 1957 article names a baby Robert; the family list of Anne's siblings has Geoffrey and Jeannie but no Robert (to ask the family). Mrs. J. Ewart, \"sister-in-law\": none of Geoffrey's four sisters married an Ewart by 1957 in the Victorian index, but Joan Olive Congdon married Augustus William Hewet in 1947 (INFERENCE: \"Mrs. J. Ewart\" may be Mrs. Joan Hewet, misheard)."
+   "open": "Born about 1929 (aged 27 in January 1957). Parents not yet found: her 1950 marriage certificate would name them, and a 1950 wedding report may too. The 1957 article names a baby Robert; the family list of Anne's siblings has Geoffrey and Jeannie but no Robert (to ask the family). Mrs. J. Ewart, \"sister-in-law\": none of Geoffrey's four sisters married an Ewart by 1957 in the Victorian index, but Joan Olive Congdon married Augustus William Hewet in 1947 (INFERENCE: \"Mrs. J. Ewart\" may be Mrs. Joan Hewet, misheard).",
+   "nickname": "Grandma Woolie"
   },
   {
    "id": "P4",
