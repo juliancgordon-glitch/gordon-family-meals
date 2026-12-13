@@ -502,3 +502,17 @@ The user says the family memory of Anne's father as "John" was a misremembering.
 ## Round 42: a name for Margaret's parent (13 Dec 2026)
 
 Family memory, held loosely by the user: one of Margaret Hall's parents may have been named Anne. Recorded on P6 as an open lead. Not searched: Hall births in Victoria run to hundreds a year and the free index closes in 1924, so a first name alone would give a long list of unproved candidates.
+
+## Round 43: the 1950 wedding report (13 Dec 2026)
+
+Supplied by the user from Trove: The Eastern Recorder (Kellerberrin, WA), Thu 9 Mar 1950, p. 5, "Wedding Bells: Congdon-Hall" (S60).
+
+Facts: married 4 March 1950, Independent Church, Collins St, Melbourne. Bride Miss Margaret Hall, daughter of the late Mr. Frank Hall of Daadenning Creek and Mrs. Hall, now of Kooyong, Victoria; given away by her brother Mr. Jack Hall; bridesmaid Miss Betty Williams, cousin of the bride; groom Mr. Geoffrey Congdon of Williamstown, attended by his brother Mr. Jack Congdon; two nieces of the groom as flower girls; reception at the Masonic Hall, Kew, Mrs. Hall receiving. Matches the Victorian index (Hall-Congdon 1950, 4426/1950) on names, year and Williamstown.
+
+Added: P107 Frank Hall, P108 Mrs. Hall (first name unknown; family memory says perhaps Anne). Others named in the report who are not family are not entered in the tree.
+
+INFERENCE: "Jack Congdon" is probably the John Edward Daniel Congdon who married in 1958 (Jack being a usual short form of John); that may be where the family's "John Congdon" memory came from.
+
+Checked: Victorian deaths, Hall given Ann*, 1950-1995 (118 entries): no entry names a spouse Frank; the index rarely gives spouses before the 1980s, so this neither finds nor rules out Mrs. Hall.
+
+Next: WA papers on Trove (Eastern Recorder, Merredin Mercury) for Frank Hall's death and the Hall family at Daadenning Creek; Margaret's birth about 1929 in the WA index (its online site is not on this session's allowed hosts).

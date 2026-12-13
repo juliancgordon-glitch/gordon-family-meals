@@ -302,6 +302,11 @@
    "title": "The Argus (Melbourne), Saturday 12 January 1957, p. 7: \"Widow's lone struggle\"",
    "url": "https://trove.nla.gov.au/newspaper/",
    "note": "article text found on Trove and supplied by the user, 13 Dec 2026"
+  },
+  "S60": {
+   "title": "The Eastern Recorder (Kellerberrin, WA), Thursday 9 March 1950, p. 5, \"Wedding Bells: Congdon-Hall\"",
+   "url": "https://trove.nla.gov.au/newspaper/",
+   "note": "article text found on Trove and supplied by the user, 13 Dec 2026"
   }
  },
  "people": [
@@ -1080,6 +1085,11 @@
      "text": "The family once remembered Anne's father as \"John\"; the family now says that was a misremembering. The records and the 1957 article both show Geoffrey.",
      "rating": "Family",
      "src": "S59"
+    },
+    {
+     "text": "Married Miss Margaret Hall at the Independent Church, Collins Street, Melbourne, on 4 March 1950. His brother Mr. Jack Congdon was one of his attendants and two of his nieces were flower girls; the couple's future home was to be Williamstown.",
+     "rating": "Confirmed",
+     "src": "S60"
     }
    ]
   },
@@ -1123,13 +1133,18 @@
      "text": "After marrying Ken Woolridge she was known to her grandchildren as Grandma Woolie.",
      "rating": "Family",
      "src": "S6"
+    },
+    {
+     "text": "Married Geoffrey Congdon of Williamstown at the Independent Church, Collins Street, Melbourne, on 4 March 1950. Described as the daughter of the late Mr. Frank Hall of Daadenning Creek, Western Australia, and Mrs. Hall, now of Kooyong, Victoria. Given away by her brother, Mr. Jack Hall; a cousin, Miss Betty Williams, was a bridesmaid. The reception was at the Masonic Hall, Kew. The wedding was reported in the Kellerberrin paper as \"of interest to many folk in the District\", and old friends in WA sent telegrams.",
+     "rating": "Confirmed",
+     "src": "S60"
     }
    ],
    "memory": [
     "Maiden name Hall.",
     "Lived in Clunes, near Ballarat."
    ],
-   "open": "Born about 1929 (aged 27 in January 1957). Parents not yet found. Family memory, held loosely: one of her parents may have been named Anne. INFERENCE: if so, her daughter Anne may have been named for her grandmother. Records still needed: her 1950 marriage certificate would name them, and a 1950 wedding report may too. The 1957 article names a baby Robert; the family list of Anne's siblings has Geoffrey and Jeannie but no Robert (to ask the family). Mrs. J. Ewart, \"sister-in-law\": none of Geoffrey's four sisters married an Ewart by 1957 in the Victorian index, but Joan Olive Congdon married Augustus William Hewet in 1947 (INFERENCE: \"Mrs. J. Ewart\" may be Mrs. Joan Hewet, misheard).",
+   "open": "Born about 1929, probably in Western Australia (INFERENCE: she grew up at Daadenning Creek). Her mother's first name is not yet known; family memory, held loosely, says Anne. Next: Frank Hall's death before 1950 and the family at Daadenning Creek in the WA papers on Trove (Eastern Recorder, Merredin Mercury); Margaret's birth in the WA index.",
    "nickname": "Grandma Woolie"
   },
   {
@@ -2819,6 +2834,38 @@
     }
    ],
    "dates": "d. 1663"
+  },
+  {
+   "id": "P107",
+   "name": "Frank Hall",
+   "side": "congdon",
+   "gen": 4,
+   "living": false,
+   "rating": "Probable",
+   "relation": "great-grandfather (Margaret's father)",
+   "facts": [
+    {
+     "text": "Of Daadenning Creek, Western Australia; described in March 1950 as \"the late Mr. Frank Hall\", so he died before then. Father of Margaret and of Jack Hall.",
+     "rating": "Probable",
+     "src": "S60"
+    }
+   ]
+  },
+  {
+   "id": "P108",
+   "name": "Mrs. Hall",
+   "side": "congdon",
+   "gen": 4,
+   "living": false,
+   "rating": "Probable",
+   "relation": "great-grandmother (Margaret's mother)",
+   "facts": [
+    {
+     "text": "Widow of Frank Hall; in March 1950 \"now of Kooyong, Victoria\". She received the guests at Margaret's wedding reception at Kew. Her first name is not yet known; family memory, held loosely, says Anne.",
+     "rating": "Probable",
+     "src": "S60"
+    }
+   ]
   }
  ],
  "unlinked": [
