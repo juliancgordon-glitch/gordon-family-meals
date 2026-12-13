@@ -47,3 +47,17 @@ Notes: the 1957 index gives the father as "Geoffrey Randolph"; every other recor
 - No Victorian births 1850-1875 of Howlett children with mother Hogben.
 - Other East Gippsland Howlett families (not linked): Joseph Howlett and Mary McKinnon (Sale, Lucknow, Bairnsdale, 1871-75); Henry Howlett and Ellen Scott (Sale, Bairnsdale, 1870-75).
 - Possible father's death, unlinked: Wm Howlett 1906 Prahran (10668), 78, parents not recorded.
+
+## Hall, Haley and Sharp (searched 13 Dec 2026, round 50)
+- Marriage 1871/1859: James Stimpson HALL and Nicholes Johnstone SHARP.
+- Births, father James (Stimpson) Hall, mother Nicholas Sharp: Marion Rogerson 1872/21603 Benalla; James 1874/758 Benalla; Margaret 1878/6883 Benalla (mother indexed "Matilda"); John 1880/582 Benalla; Robert William 1882/8578 Devenish; Bessie Rachel 1884/23935 Devenish; Mary 1887/2501 Devenish; Frank Rogerson 1889/18711 Benalla.
+- Deaths: James 1876/4429 Goorambat, 2; John Stimpson 1946/17178 Mooroopna, 65; Mary 1948/17908 Benalla, 62; Margaret Ann 1961/8737 Mooroopna, 83, born Goorambat.
+- Births, father James Hall, mother Susannah (Haley): James Timson 1841/12596 Melbourne (mother's maiden name not given); Wm 1859/18741 Morang; Rachael 1864/860 Benalla.
+- Deaths, mother Susannah Haley: Jas Simpson 1892/6020 Devenish, 52; Wm 1903/4961 Carlton, 43 (father "Jas Stinson"); Joseph 1912/8587 Benalla, 63 (father "Jas Stimpson").
+- Susannah HALL d. 1883/10813 Devenish, 66; parents Samuel Haley and Susannah White.
+- Robert SHARP d. 1898/5444 Ellerslie, Burramine, 56, born St Mungo, Scotland; parents John Sharp and Mary Rogerson.
+
+## Congdon and Jury (searched 13 Dec 2026, round 50)
+- Sophia CONGDON d. 1905/2750 West Melbourne, 55; parents Richard Jury and Elizabeth Farmer.
+- Births, father Edward Congdon, mother Sophia Jury: Ralph Herbert 1888/11542 Footscray; Henry Edgar 1890/23093 and Kean Charles 1890/23094 Footscray. Henry Edgar d. 1890/11847 Footscray.
+- Edw CONGDON d. 1915/1433 Footscray, 76; parents unknown.

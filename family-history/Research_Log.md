@@ -571,3 +571,11 @@ Next: AIF service record of Frank Rogerson Hall (NAA B2455); Frank's birth certi
 - Not found: the Huntleys' and Morrisons' parents (W. F. Huntley searches matched other men).
 - 122 people.
 - Next: Clark County, Ky., probate for Caleb Capps (1862 will); Tomlins in Cape May County; Reid's widow.
+
+## Round 50 (13 Dec 2026): Halls and Congdons
+- Vic BDM index: James Stimpson Hall m. Nicholes Johnstone Sharp 1871; eight children 1872-1889 listed. His parents James (Stimpson) Hall and Susannah Haley; siblings Wm (1859), Rachael (1864), Joseph (d. 1912). Probable birth: James Timson Hall, Melbourne 1841. Devenish 1892 death moved to Probable. Susannah Hall d. Devenish 1883, 66, parents Samuel Haley and Susannah White.
+- PROV VPRS 14 (S77): Sharp family on the Bourneuf, Sept 1852, from Dumfries: John 32, Marion 40, Robert 10, Thomas 8, Nicholas 4. Robert Sharp d. 1898 Burramine, born St Mungo, parents John Sharp and Mary Rogerson. Page image saved.
+- A William Hall (son of James and Susannah Haley) married a Helen Sharp; her parents were Joseph Sharp and Mary Harrower, so not Nicholas's sister.
+- Congdon: Edward's 1915 death gives no parents. Sophia Congdon d. 1905, parents Richard Jury and Elizabeth Farmer. Genealogy SA free index: Richard Jury, Adelaide births of five daughters 1849-59, died Adelaide 1858 aged about 34. BISA entry members only (lookup $29.70; not bought).
+- Added P124 James Stimpson Hall sr, P125 Susannah Haley, P126 John Sharp, P127 Marion Rogerson, P128 Richard Jury, P129 Elizabeth Farmer. 128 people.
+- Next: Genealogy SA lookup for Richard Jury (paid, ask); Scottish OPR for the Sharps in St Mungo (paid, ask); 1839-41 Port Phillip arrivals for James Hall and Susannah; Edward Congdon's origin still open.
