@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gordon and Congdon family tree</title>
-<meta name="claude:search" content="An interactive family tree drawn bottom-up, youngest at the bottom, with the father's line on the left and the mother's on the right. Each box shows how well the facts are supported, and opening a box lists its sources. Below the tree is the family story so far, written from the records, with family memories set beside what the records say.">
+<meta name="claude:search" content="A family history site with an interactive tree. Eight ancestral lines are shown as bars measuring how many generations each reaches; tapping a line highlights it and opens a pedigree chart that runs back in time from left to right, with every person openable for their sources. Below is the family story written from the records, with family memories set beside what the records say.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -72,12 +72,62 @@ dialog::backdrop{background:rgb(0 0 0 / .55)}
 .scroll a{flex:none;min-height:44px;display:inline-flex;align-items:center}
 ol.src li{margin-bottom:6px;overflow-wrap:anywhere}
 @media(max-width:640px){.sides{grid-template-columns:minmax(0,1fr)}.couple{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.th{color:#f4f1e6;font-size:clamp(22px,3vw,30px);margin:6px 0 12px}
+.tree .sub{color:#bccbbf;margin:-4px 0 14px;font-size:15px}
+.near{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-bottom:34px}
+.nf{background:rgb(255 255 255 / .06);border-radius:12px;padding:12px}
+.nf h3{color:#f4f1e6;font-size:18px;margin:0 0 10px}
+.nf .row{display:flex;flex-wrap:wrap;gap:6px}
+.nf .row button.p{width:auto;flex:1 1 140px;padding:8px 10px}
+.nf .kids{margin-top:8px;padding-top:8px;border-top:1px dashed #5d7866}
+.nf .kids button.p small{display:none}
+.nf .row button.p em{display:none}
+.you1{grid-column:1/-1;display:flex;justify-content:center;background:none;padding:0}
+.you1 button.p{max-width:260px}
+.sd{color:#f4f1e6;font-size:19px;margin:22px 0 8px}
+.scale{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px;color:#9fb3a5;font-size:13px;padding:0 14px}
+.ticks{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px}
+.ticks i{font-style:normal;text-align:center;white-space:nowrap;overflow:hidden}
+.ln{margin-bottom:8px;border-radius:12px;background:rgb(255 255 255 / .06);transition:opacity .2s}
+.focus .ln:not(.open){opacity:.55}
+.focus .ln:not(.open):hover{opacity:1}
+.ln.open{background:var(--card);box-shadow:0 0 0 3px var(--c)}
+button.lh{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:4px 12px;align-items:center;width:100%;padding:12px 14px;min-height:56px;border-radius:12px;color:#f4f1e6}
+button.lh:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.ln.open button.lh{color:var(--ink)}
+.nm strong{display:block;font:700 21px/1.1 Spectral,Georgia,serif}
+.nm small{font-size:13px;opacity:.8}
+.bar{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:3px;height:22px}
+.bar b{border-radius:4px;background:rgb(255 255 255 / .1)}
+.ln.open .bar b{background:color-mix(in srgb,var(--ink) 10%,transparent)}
+.bar b.on{background:var(--c)!important;opacity:var(--o,1)}
+.far{grid-column:2;font-size:14px;opacity:.85}
+.lp{padding:0 14px 16px}
+.hint{color:var(--mut);font-size:14px;margin:0 0 8px}
+.cw{overflow-x:auto;padding-bottom:6px}
+.pc{position:relative}
+.gh{position:absolute;top:0;font-size:13px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl{position:absolute;left:0;top:0;pointer-events:none}
+.pl path{fill:none;stroke:var(--c);stroke-width:2}
+.pl .st{stroke-dasharray:3 3;stroke:var(--mut)}
+.pl circle{fill:none;stroke:var(--mut);stroke-width:1.5}
+button.pc1{position:absolute;padding:6px 9px;min-height:62px;border-width:2px;border-left:6px solid var(--c)}
+button.pc1 b{font-size:14.5px;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+button.pc1 small{margin-top:1px}
+.rel{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
+.rel span{color:var(--mut);font-size:14px}
+.rel button.p{width:auto;padding:6px 10px}
+.rel button.p small,.rel button.p em{display:none}
+.rel button.p b{font-size:15px}
+.more{margin:10px 0 0;font-size:15px}
+@media(max-width:640px){.near{grid-template-columns:minmax(0,1fr)}button.lh,.scale{grid-template-columns:minmax(0,1fr)}.far{grid-column:1}.scale span{display:none}.nm strong{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.ln{transition:none}}
 </style>
 </head>
 <body>
 <header class="band"><div class="wrap">
 <h1>The Gordons and the Congdons</h1>
-<p>Five sons on an avocado farm near San Diego, a move to the Riverland, and a family that ran from Wichita to Glencoe on one side and from Queenscliff to Clunes on the other. Youngest at the bottom; your father's family on the left, your mother's on the right. Open any box for its sources.</p>
+<p>Five sons on an avocado farm near San Diego, a move to the Riverland, and a family that ran from Wichita to Glencoe on one side and from Queenscliff to Clunes on the other. Below are your eight great-grandparents' lines, and how far back each one goes. Tap a line to open it; tap any person for their sources.</p>
 <div class="key">
 <span><i style="border:3px solid #18211b"></i>Confirmed: read in an original record of the time</span>
 <span><i style="border:2px solid #18211b"></i>Probable: a notice or index matching two or more details</span>
@@ -87,11 +137,12 @@ ol.src li{margin-bottom:6px;overflow-wrap:anywhere}
 </div></header>
 
 <section class="band tree" aria-label="Family tree"><div class="wrap">
-<div class="sides">
-<div class="side" id="gordon"><h2>Gordon and Siefkin</h2><p>Your father's side</p></div>
-<div class="side" id="congdon"><h2>Congdon and Hall</h2><p>Your mother's side</p></div>
-</div>
-<div class="you" id="you"></div>
+<h2 class="th">Closer in</h2>
+<div class="near" id="near"></div>
+<h2 class="th">Your eight lines</h2>
+<p class="sub">Each bar runs from your great-grandparents (left) back through the generations. Longer bars reach further back.</p>
+<div class="scale" id="scale" aria-hidden="true"></div>
+<div id="lines"></div>
 <div class="counts" id="counts"></div>
 </div></section>
 
@@ -209,30 +260,63 @@ const P=Object.fromEntries(D.people.map(p=>[p.id,p]));
 const sub=p=>p.living?esc(p.relation):[p.dates,p.relation].filter(Boolean).map(esc).join(' · ');
 const box=p=>`<button type="button" class="p r-${esc(p.rating)}" data-id="${esc(p.id)}"><b>${esc(p.name)}${p.nickname?' ("'+esc(p.nickname)+'")':''}</b><small>${sub(p)}</small><em>${esc(p.rating)}</em></button>`;
 const couple=ids=>{const ps=ids.map(i=>P[i]).filter(Boolean);return `<div class="couple${ps.length<2?' one':''}">${ps.map(box).join('')}</div>`};
-const L={gordon:[
-  {k:12,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">The emigrant: Mason and Wells</span></div>'+couple(['P93','P94'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">The emigrant: Lawrence of Wisset</span></div>'+couple(['P105', 'P106'])},
-  {k:11,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Mason and Hammond</span></div>'+couple(['P91','P92'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Lawrence and Morse</span></div>'+couple(['P103', 'P104'])},
-  {k:10,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Mason and Newcomb</span></div>'+couple(['P89','P90'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Lawrence and Scripture</span></div>'+couple(['P101', 'P102'])},
-  {k:9,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Mason and Knapp</span></div>'+couple(['P87','P88'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Lawrence and Ruth</span></div>'+couple(['P99', 'P100'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Marshall and Grant</span></div>'+couple(['P95','P96'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">The emigrant: Gordon and Chapman</span></div>'+couple(['P69','P70'])},
-  {k:8,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Gordon and Boswell</span></div>'+couple(['P48','P49'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Lawrence and King</span></div>'+couple(['P61','P62'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Marshall and Mason</span></div>'+couple(['P63','P64'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Whittemore and Weston</span></div>'+couple(['P97','P98'])},
-  {k:7,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Lawrence and Sartell</span></div>'+couple(['P57','P58'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Marshall and Whittemore</span></div>'+couple(['P59','P60'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Gordon and King</span></div>'+couple(['P46','P47'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Capps and Reid</span></div>'+couple(['P34','P35'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Lievan of the Rhine</span></div>'+couple(['P117','P118'])},
-  {k:6,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Stimson and Lawrence</span></div>'+couple(['P53','P54'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Marshall and Newton</span></div>'+couple(['P55','P56'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Gordon and Bradshaw</span></div>'+couple(['P42','P43'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Nicholson and O\'Reilly</span></div>'+couple(['P44','P45'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Capps and Tomlin</span></div>'+couple(['P32','P33'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Huntley and Morrison</span></div>'+couple(['P36','P37'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Lievan and Miller of South Dixon</span></div>'+couple(['P115','P116'])},
-  {k:5,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Gordon and Nicholson</span></div>'+couple(['P39','P40'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Stimson and Marshall</span></div>'+couple(['P41','P52'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Siefkin and LieVan</span></div>'+couple(['P14','P15'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Capps and Huntley</span></div>'+couple(['P30','P31'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Alfred\'s brothers</span>'+box(P.P50)+box(P.P51)+'</div>'},
-  {k:4,html:couple(['P29','P38'])+couple(['P12','P28'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Eleanor\'s brothers</span>'+['P65','P66','P67','P68'].map(i=>box(P[i])).join('')+'</div>'},
-  {k:3,html:couple(['P2','P3'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">John later married</span>'+box(P.P21)+'</div>'},
-  {k:2,html:'<div class="lead">'+couple(['P1'])+'</div><div class="sibs">'+['P8','P9','P10','P11'].map(i=>box(P[i])).join('')+'</div>'}],
- congdon:[
-  {k:10,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Blackawton, Devon: Michaelmore and Tolchard</span></div>'+couple(['P80','P81'])},
-  {k:9,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Michelmore and Cole</span></div>'+couple(['P78','P79'])},
-  {k:8,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Mouchemore and Farleigh</span></div>'+couple(['P76','P77'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Laverance and White</span></div>'+couple(['P82','P83'])},
-  {k:7,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Mouchemore and Laverance</span></div>'+couple(['P73','P74'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Barry</span></div>'+couple(['P86'])},
-  {k:6,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Congdon</span></div>'+couple(['P75'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Mouchemore and Mouritz: the emigrant</span></div>'+couple(['P71','P72'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Carver and Barry</span></div>'+couple(['P84','P85'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Howlett and Hogben of Morwell</span></div>'+couple(['P113','P114'])},
-  {k:5,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Congdon and Jury</span></div>'+couple(['P24','P25'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Mouchemore and Carver</span></div>'+couple(['P26','P27'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Hall and Sharp of Goorambat</span></div>'+couple(['P109','P110'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Wilson and Howlett of Lakes Entrance</span></div>'+couple(['P111','P112'])},
-  {k:4,html:'<div class="couple">'+box(P.P22)+box(P.P23)+'</div>'+couple(['P107','P108'])},
-  {k:3,html:couple(['P5','P6'])},
-  {k:2,html:'<div class="lead">'+couple(['P4'])+'</div><div class="sibs">'+['P16','P17','P18','P19','P20'].map(i=>box(P[i])).join('')+'</div>'}]};
-for(const s of ['gordon','congdon'])document.getElementById(s).insertAdjacentHTML('beforeend',L[s].map(g=>`<div class="gen">${g.html}</div>`).join(''));
-document.getElementById('you').innerHTML=couple(['P0']);
+const PAR=D.parents||{};
+const LINES=[
+ {id:'P29',name:'Gordon',side:'f',via:'P2',c:'#2e7d5b',sec:'s-gordon'},
+ {id:'P38',name:'Stimson',side:'f',via:'P2',c:'#2f8aa8',sec:'s-europe'},
+ {id:'P12',name:'Siefkin',side:'f',via:'P3',c:'#6c8c1f',sec:'s-siefkin',rel:[]},
+ {id:'P28',name:'Capps',side:'f',via:'P3',c:'#7d68b8',sec:'s-siefkin',rel:['P65','P66','P67','P68','P50','P51']},
+ {id:'P22',name:'Congdon',side:'m',via:'P5',c:'#c4701f',sec:'s-congdon'},
+ {id:'P23',name:'Mouchemore',side:'m',via:'P5',c:'#b8484a',sec:'s-congdon'},
+ {id:'P107',name:'Hall',side:'m',via:'P6',c:'#b38a12',sec:'s-congdon'},
+ {id:'P108',name:'Wilson',side:'m',via:'P6',c:'#9a4f86',sec:'s-congdon'}];
+const ancs=id=>{const out=[];const st=[id];while(st.length){const x=st.pop();if(!P[x])continue;out.push(P[x]);for(const y of PAR[x]||[])if(y)st.push(y)}return out};
+const MAXG=Math.max(...D.people.map(p=>p.gen));
+const gname=g=>g===1?'You':g===2?'Parents':g===3?'Grandparents':g===4?'Great-grandparents':g===5?'2x great':`${g-3}x great`;
+const yr=p=>{const m=String(p.dates||'').match(/\d{4}/);return m?+m[0]:null};
+const deepest=a=>{const g=Math.max(...a.map(p=>p.gen));const top=a.filter(p=>p.gen===g);return top.find(yr)||top[0]};
+document.getElementById('near').innerHTML=[
+ ['Your father\'s family',['P2','P3'],['P1','P8','P9','P10','P11'],['P21']],
+ ['Your mother\'s family',['P5','P6'],['P4','P16','P17','P18','P19','P20'],[]]].map(([h,g,k,x])=>
+ `<div class="nf"><h3>${esc(h)}</h3><div class="row">${g.map(i=>box(P[i])).join('')}${x.map(i=>box(P[i])).join('')}</div><div class="row kids">${k.map(i=>box(P[i])).join('')}</div></div>`).join('')+
+ `<div class="nf you1">${box(P.P0)}</div>`;
+document.getElementById('scale').innerHTML='<span></span><div class="ticks">'+Array.from({length:MAXG-3},(_,i)=>`<i>${i+4<=5?gname(i+4).replace('Great-grandparents','Great-gp'):(i+4-3)+'x'}</i>`).join('')+'</div>';
+const lineHTML=L=>{const a=ancs(L.id);const g=Math.max(...a.map(p=>p.gen));const top=deepest(a);
+ const segs=Array.from({length:MAXG-3},(_,i)=>{const n=a.filter(p=>p.gen===i+4).length;return `<b class="${n?'on':''}" style="${n?'--o:'+Math.min(1,.35+n/Math.pow(2,i+1)):''}"></b>`}).join('');
+ return `<div class="ln" style="--c:${L.c}" id="ln-${L.id}">
+ <button type="button" class="lh" aria-expanded="false" aria-controls="lp-${L.id}" data-line="${L.id}">
+  <span class="nm"><strong>${esc(L.name)}</strong><small>through ${esc(P[L.via].name.split(' ')[0])} · ${a.length} ancestor${a.length>1?'s':''}</small></span>
+  <span class="bar">${segs}</span>
+  <span class="far">Reaches your ${g===4?'great-grandparents':esc(gname(g))+'-grandparents'} · earliest: ${esc(top.name)}${top.dates?' ('+esc(top.dates)+')':''}</span>
+ </button>
+ <div class="lp" id="lp-${L.id}" hidden></div></div>`};
+document.getElementById('lines').innerHTML=[['f','Your father\'s side'],['m','Your mother\'s side']].map(([s,h])=>`<h3 class="sd">${h}</h3>`+LINES.filter(L=>L.side===s).map(lineHTML).join('')).join('');
+const chart=(L,host)=>{
+ const nodes=[];let leaf=0;
+ const walk=(id,gen)=>{const p=P[id];const n={p,gen,kids:[]};nodes.push(n);const ps=(PAR[id]||[]).filter(x=>x&&P[x]);
+  if(ps.length){n.kids=ps.map(x=>walk(x,gen+1));n.y=n.kids.reduce((s,k)=>s+k.y,0)/n.kids.length}else{n.y=leaf++;n.stub=true}return n};
+ walk(L.id,4);
+ const cols=Math.max(...nodes.map(n=>n.gen))-3;
+ const W=host.clientWidth||600;const cw=Math.max(158,Math.min(230,Math.floor((W-8)/cols)));const rh=W<600?74:76;
+ const H=leaf*rh+34;
+ let h=`<div class="pc" style="width:${cols*cw}px;height:${H}px">`;
+ for(let i=0;i<cols;i++)h+=`<span class="gh" style="left:${i*cw}px;width:${cw-14}px">${esc(gname(i+4))}</span>`;
+ let sv=`<svg class="pl" width="${cols*cw}" height="${H}" aria-hidden="true">`;
+ for(const n of nodes){const x=(n.gen-4)*cw,y=34+n.y*rh;
+  h+=`<button type="button" class="p pc1 r-${esc(n.p.rating)}" data-id="${esc(n.p.id)}" style="left:${x}px;top:${y}px;width:${cw-22}px"><b>${esc(n.p.name)}</b><small>${esc(n.p.dates||'')}</small></button>`;
+  for(const k of n.kids){const x1=x+cw-22,y1=y+31,x2=(k.gen-4)*cw,y2=34+k.y*rh+31,mx=x1+11;sv+=`<path d="M${x1} ${y1}H${mx}V${y2}H${x2}"/>`}
+  if(n.stub)sv+=`<path class="st" d="M${x+cw-22} ${y+31}h10"/><circle cx="${x+cw-8}" cy="${y+31}" r="4"/>`}
+ host.querySelector('.cw').innerHTML=h+sv+'</svg></div>'};
+const open=id=>{const L=LINES.find(l=>l.id===id);const el=document.getElementById('ln-'+id);const b=el.querySelector('.lh');const lp=el.querySelector('.lp');
+ const on=b.getAttribute('aria-expanded')!=='true';b.setAttribute('aria-expanded',on);el.classList.toggle('open',on);lp.hidden=!on;
+ document.getElementById('lines').classList.toggle('focus',!!document.querySelector('.ln.open'));
+ if(on){const rel=(L.rel||[]).map(i=>P[i]).filter(Boolean);
+  lp.innerHTML=`<p class="hint">Older generations to the right. Dashed ends mark where the trail stops for now.${innerWidth<700?' Swipe sideways to follow it back.':''}</p><div class="cw"></div>`+
+  (rel.length?`<div class="rel"><span>Also on this line:</span>${rel.map(box).join('')}</div>`:'')+
+  `<p class="more"><a href="#${L.sec}">Read the ${esc(L.name)} story</a></p>`;
+  chart(L,lp)}};
+document.getElementById('lines').addEventListener('click',e=>{const b=e.target.closest('.lh');if(b)open(b.dataset.line)});
+let rw=0;const ro=new ResizeObserver(()=>{const w=document.getElementById('lines').clientWidth;if(Math.abs(w-rw)<20)return;rw=w;for(const el of document.querySelectorAll('.ln.open'))chart(LINES.find(l=>'ln-'+l.id===el.id),el.querySelector('.lp'))});ro.observe(document.getElementById('lines'));
 const dead=D.people.filter(p=>!p.living&&p.id!=='P0');
 const anc=D.people.filter(p=>p.gen>=3);
 const by=r=>D.people.filter(p=>p.rating===r).length;
