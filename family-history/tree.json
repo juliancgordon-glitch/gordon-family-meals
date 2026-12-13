@@ -1,6 +1,6 @@
 {
   "project": "Gordon and Congdon family history",
-  "updated": "13 Dec 2026, round 14",
+  "updated": "13 Dec 2026, round 15",
   "rating_scale": {
     "Confirmed": "an image, or two independent records that agree",
     "Probable": "an index, transcript or notice matching on two or more details",
@@ -160,12 +160,17 @@
           "src": "S2"
         },
         {
-          "text": "A Lt. Gordon flew one of USS Canberra's Kingfisher floatplanes on rescue flights after the Battle of the Philippine Sea, June 1944.",
+          "text": "Lt. (j.g.) John D. Gordon flew one of USS Canberra's OS2N-1 Kingfisher floatplanes searching for downed airmen after the Battle of the Philippine Sea, 21 June 1944.",
           "rating": "Probable",
           "src": "S7"
         },
         {
-          "text": "An OS2U-3 Kingfisher of USS Canberra was lost on 1 October 1944 with Lt. J.D. Gordon as pilot.",
+          "text": "On 26 October 1944 his Kingfisher hit a swell on take-off for a mail flight and overturned; he and a fellow pilot were picked up by the destroyer Grayson.",
+          "rating": "Probable",
+          "src": "S7"
+        },
+        {
+          "text": "A loss list dates a Canberra Kingfisher loss with Lt. J.D. Gordon as pilot to 1 October 1944; the two sources disagree on the date.",
           "rating": "Probable",
           "src": "S8"
         }

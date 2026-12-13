@@ -149,3 +149,14 @@ Search: USS Canberra CA-70 Kingfisher pilot Gordon:
 - Naval History and Heritage Command, DANFS "Canberra I (CA-70)", https://www.history.navy.mil/research/histories/ship-histories/danfs/c/canberra.html (snippet): a Lt. Gordon flew one of Canberra's Kingfishers (OS2U floatplanes) on rescue flights after the Battle of the Philippine Sea, June 1944.
 - Aviation Archaeology, US Navy Overseas Loss List, October 1944, https://www.aviationarchaeology.com/listpages/navy/asp/USN_Loss_1944Oct.asp (snippet): OS2U-3 of CA-70 (Canberra) lost 1 Oct 1944, pilot LT J.D. GORDON, fate code "S" (meaning of code not checked).
 Rating: Probable that "Lt. Gordon" of Canberra is our John (surname, ship, aviator role, family memory). Middle initial D: Probable (one source). Air Medal: Family, no citation found yet.
+
+## Round 15 (13 Dec 2026): DANFS, Canberra I (CA-70)
+User sent the link. The page itself is blocked from this session; passages read through search snippets restricted to history.navy.mil.
+From DANFS, Canberra I (CA-70), Naval History and Heritage Command (S7):
+- June 1944 (21 June): after the Battle of the Philippine Sea, Canberra catapulted her Kingfishers to search for survivors ("At 1050, the cruiser catapulted her Kingfishers, survivors having been reported only 53 miles distant, bearing 335°"). Lt. (j.g.) John D. Gordon flew one, a Naval Aircraft Factory OS2N-1 Kingfisher, with a crewman in the back seat.
+- 26 October 1944: on a mail flight, a Kingfisher "began to take off but hit a swell and turned turtle, hurling Lt. Norman E. Westphal and Lt. John D. Gordon (who had figured in the rescue flights in the wake of the Philippine Sea battle) into the water". The destroyer Grayson recovered both men.
+- Canberra was torpedoed on 13 October 1944.
+RULING: full first name and middle initial now on an official Navy history: "John D. Gordon". Rating stays Probable (snippets, not the page), but the link to our John is strengthened by name, ship, aviator role and family memory.
+CONFLICT: the Aviation Archaeology loss list (S8) dates a Canberra OS2U-3 loss with Lt. J.D. Gordon to 1 October 1944; DANFS describes the capsizing on 26 October 1944. Possibly two incidents or a date error in one source. Not resolved.
+Air Medal: still no citation (Family).
+Outputs: the other pilot is named only in this log, not in outputs.
