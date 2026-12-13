@@ -3052,7 +3052,7 @@
    "gen": 5,
    "living": false,
    "rating": "Probable",
-   "dates": "",
+   "dates": "c.1866-1939",
    "relation": "2x great-grandmother (Elsie Wilson's mother)",
    "facts": [
     {
@@ -3064,9 +3064,65 @@
      "text": "Named as Elsie Hall's mother on her death in 1978.",
      "rating": "Probable",
      "src": "S11"
+    },
+    {
+     "text": "Mary Anne Wilson died at Pakenham in 1939 aged 73; father indexed as John Howlett, mother Mary Hogben (17367/1939). INFERENCE linking her to Robert James Wilson's wife: a Mary born Howlett who became Mrs. Wilson, of the right age to marry in 1888 (born about 1866), whose mother lived and died at Morwell, where two of the Wilson girls were born.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "Probable brothers and sisters, all with a mother Mary Hogben and a father William Howlett: Sarah Ellis, died at Morwell 1895 aged 49 (14548/1895); John Howlett, died at Fitzroy North 1946 aged 83 (5661/1946); Susannah Williams, died at Morwell 1950, age given as 98 (17233/1950). None of their births, or Mary's, is in the Victorian index. INFERENCE: the family was born outside Victoria and arrived after about 1866, probably from England (Hogben is mainly a Kent surname).",
+     "rating": "Probable",
+     "src": "S11"
     }
    ],
-   "open": "Her birth, parents and death. A Mary Howlett married John Fairbrother in 1884 (1821/1884), and a Mary Wilson died at Traralgon in 1947 aged 78 (19257/1947); neither is linked to her yet."
+   "open": "Where she was born. Her 1939 death names her father John, but her three siblings' deaths all name William; INFERENCE: \"John\" is a slip, like the \"John Hall\" in Frank Hall's obituary."
+  },
+  {
+   "id": "P113",
+   "name": "William Howlett",
+   "side": "congdon",
+   "gen": 6,
+   "living": false,
+   "rating": "Probable",
+   "dates": "",
+   "relation": "3x great-grandfather (Mary Howlett's father)",
+   "facts": [
+    {
+     "text": "Named as father on the Victorian deaths of Sarah Ellis (1895), John Howlett (1946) and Susannah Williams (1950), whose mother was Mary Hogben. Mary Anne Wilson's death (1939) names the father John.",
+     "rating": "Probable",
+     "src": "S11"
+    }
+   ],
+   "open": "His birth, arrival and death. A William Howlett who died at Prahran in 1906 aged 78, parents not recorded (10668/1906), is a possible but unlinked match."
+  },
+  {
+   "id": "P114",
+   "name": "Mary Hogben",
+   "side": "congdon",
+   "gen": 6,
+   "living": false,
+   "rating": "Probable",
+   "dates": "c.1821-1919",
+   "relation": "3x great-grandmother (Mary Howlett's mother)",
+   "facts": [
+    {
+     "text": "Mary Howlett died at Morwell in 1919, age given as 98; parents William Hogben and Sarah Elizabeth Divers (14162/1919).",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "Named as mother, maiden name Hogben, on the deaths of Sarah Ellis (Morwell, 1895), Mary Anne Wilson (Pakenham, 1939), John Howlett (Fitzroy North, 1946) and Susannah Williams (Morwell, 1950).",
+     "rating": "Confirmed",
+     "src": "S11"
+    },
+    {
+     "text": "INFERENCE: an age of 98 in 1919 would put her birth about 1821 and make her about 45 when Mary was born; the age may be overstated.",
+     "rating": "Uncertain",
+     "src": "S11"
+    }
+   ],
+   "open": "Her birthplace (probably England, perhaps Kent; INFERENCE) and her marriage to William Howlett."
   }
  ],
  "unlinked": [

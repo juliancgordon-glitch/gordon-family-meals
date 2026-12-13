@@ -40,3 +40,10 @@ Notes: the 1957 index gives the father as "Geoffrey Randolph"; every other recor
 - Death 1978 (5036), registered Bairnsdale: Elsie Hall, 82, parents Robert James Wilson and Mary Howlett.
 - Death 1935 (14054), Cunninghame: Robert James Wilson, 67, parents Henry Wilson and Arabella Winters (candidate only).
 - Death 1947 (19257), Traralgon: Mary Wilson, 78 (not linked).
+
+## Howlett and Hogben (searched 13 Dec 2026)
+- Deaths with mother Mary Hogben: Sarah Ellis 1895 Morwell (14548), 49, father Wm Howlett; Mary Anne Wilson 1939 Pakenham (17367), 73, father John Howlett; John Howlett 1946 Fitzroy North (5661), 83, father William Howlett; Susannah Williams 1950 Morwell (17233), 98, father William Howlett.
+- Death 1919 Morwell (14162): Mary Howlett, 98, parents Wm Hogben and Sarah Elizth Divers.
+- No Victorian births 1850-1875 of Howlett children with mother Hogben.
+- Other East Gippsland Howlett families (not linked): Joseph Howlett and Mary McKinnon (Sale, Lucknow, Bairnsdale, 1871-75); Henry Howlett and Ellen Scott (Sale, Bairnsdale, 1870-75).
+- Possible father's death, unlinked: Wm Howlett 1906 Prahran (10668), 78, parents not recorded.

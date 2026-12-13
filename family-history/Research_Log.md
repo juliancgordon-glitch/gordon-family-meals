@@ -545,3 +545,10 @@ Next: AIF service record of Frank Rogerson Hall (NAA B2455); Frank's birth certi
 - Vic BDM index (search script extended with mother's maiden name field): Elsie b. Genoa 1895 to Robert James Wilson and Mary Howlett; parents m. 1888; sisters Hazel May (Cunninghame 1889), Alice Ruby (Morwell 1890), Vera (Morwell 1907). 1978 death of Elsie Hall names the same parents, so it moves to Probable.
 - Candidate father's death: Robert James Wilson, Cunninghame 1935, 67 (Uncertain). Mary Howlett's birth and death not found.
 - Added P111 Robert James Wilson, P112 Mary Howlett. 111 people.
+
+## Round 47 (13 Dec 2026): Mary Howlett's family
+- Searched Vic BDM index using parents' name fields. Mary Anne Wilson d. Pakenham 1939, 73, parents John Howlett and Mary Hogben: linked to P112 (Probable).
+- Siblings via mother Mary Hogben: Sarah Ellis (d. 1895), John Howlett (d. 1946), Susannah Williams (d. 1950); father William Howlett in three of four entries.
+- Mary Hogben d. Morwell 1919, given age 98, parents William Hogben and Sarah Elizabeth Divers.
+- No Victorian births for the family; probably born outside Victoria. PROV search found no immigration entry. Archive.org full text found nothing.
+- Added P113 William Howlett, P114 Mary Hogben (gen 6). 113 people.
