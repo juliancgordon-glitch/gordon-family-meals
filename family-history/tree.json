@@ -67,6 +67,11 @@
    "title": "1950 US Census, National Archives (1950census.archives.gov), San Diego County, Fallbrook enumeration districts 37-83, 37-84, 37-85, 37-87, 37-247",
    "url": "https://1950census.archives.gov/search/?county=San%20Diego&state=CA",
    "note": "page images read by Claude, 13 Dec 2026; no John and Martha Gordon household found"
+  },
+  "S13": {
+   "title": "California Avocado Society Yearbooks (avocadosource.com): 1957 pp.20-21; 1964 p.17; 1968 pp.11-14; 1976 pp.14-17; 1979 p.76",
+   "url": "https://www.avocadosource.com/CAS_Yearbooks/CAS_63_1979/CAS_1979_PG_076.pdf",
+   "note": "pages read in full by Claude, 13 Dec 2026"
   }
  },
  "people": [
@@ -157,7 +162,7 @@
   },
   {
    "id": "P2",
-   "name": "John D. Gordon",
+   "name": "John Douglas Gordon",
    "side": "gordon",
    "gen": 3,
    "living": false,
@@ -178,6 +183,36 @@
      "text": "Took the family to Australia in 1967; they planted citrus and avocado orchards on the Murray River for about 15 years.",
      "rating": "Probable",
      "src": "S1"
+    },
+    {
+     "text": "On the California Avocado Society's avocado research committee in 1957.",
+     "rating": "Probable",
+     "src": "S13"
+    },
+    {
+     "text": "Co-chairman of the Society's Foreign Exploration Committee in 1964, which collected avocado seed in Latin America to find resistance to root rot.",
+     "rating": "Probable",
+     "src": "S13"
+    },
+    {
+     "text": "President of the California Avocado Society, 1966-67, while a grower at Fallbrook.",
+     "rating": "Probable",
+     "src": "S13"
+    },
+    {
+     "text": "In 1968 the Society named him a Director at Large, 'a former California avocado grower and past President of this Society who is now pioneering in the agricultural development of Australia'.",
+     "rating": "Probable",
+     "src": "S13"
+    },
+    {
+     "text": "A 1976 Society tour met him at Renmark: 'John and his family have pioneered a fine large citrus orchard and some avocado acreage overlooking the Murray River.'",
+     "rating": "Probable",
+     "src": "S13"
+    },
+    {
+     "text": "In September 1979 he wrote to the Society from Renmark as Chairman of the South Australian Avocado Improvement Committee, which had imported over 30 varieties of certified seed and budwood.",
+     "rating": "Probable",
+     "src": "S13"
     },
     {
      "text": "Divorced from Martha in 1980.",
@@ -206,6 +241,7 @@
     }
    ],
    "memory": [
+    "Middle name Douglas.",
     "Naval aviator on USS Canberra in the Second World War; awarded the Air Medal for heroism on one mission (Uncle Bruce's research).",
     "Moved the family to South Australia in about the 1970s (Martha's obituary gives 1967).",
     "Remarried in South Australia, to Dalia.",
@@ -213,7 +249,7 @@
     "Among the first to irrigate and plant in the Renmark area, particularly near Overland Corner; grew citrus and avocados.",
     "Died in South Australia in about 2004-05."
    ],
-   "open": "Birth, parents and full middle name not found. Not yet found in the 1950 census (searched Fallbrook only). Air Medal citation not yet found.",
+   "open": "Birth and parents not found. Not yet found in the 1950 census (searched Fallbrook and Oceanside). Air Medal citation not yet found.",
    "dates": "d. c.2005"
   },
   {

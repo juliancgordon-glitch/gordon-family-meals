@@ -235,3 +235,15 @@ User asked about Oceanside (or similar) near San Diego. Oceanside city and Carls
 - 37-222C sheet 19: Gordon A. Johnston and son. Not ours.
 No John and Martha Gordon found. Limit: the index is machine-read and missed names in Fallbrook; Oceanside pages (about 700) not read by eye.
 Git push now works (GitHub reconnected by the user); 22 earlier commits pushed.
+
+## Round 23 (13 Dec 2026): middle name Douglas; Avocado Society yearbooks
+New FAMILY MEMORY: John's middle name was Douglas.
+Search "John Douglas Gordon" + Renmark/Fallbrook found the California Avocado Society Yearbook 1979 p.76. Host avocadosource.com added to the environment (user-approved prompt). All yearbook PDFs 1950-1983 downloaded and searched for "Gordon" (711 files).
+Found (all read in full, S13):
+- 1957 pp.20-21: John Gordon listed on the Avocado Research Committee.
+- 1964 p.17: John Gordon and George A. Zentmyer, co-chairmen, Foreign Exploration Committee.
+- 1968 pp.11-14 (President's report): John Gordon appointed Director at Large, "a former California avocado grower and past President of this Society who is now pioneering in the agricultural development of Australia".
+- 1976 pp.14-17 (Variety Committee, Oliver H. Atkins): met "former Fallbrook resident and Avocado Society director, John Gordon" at Renmark; "pioneered a fine large citrus orchard and some avocado acreage overlooking the Murray River".
+- 1979 p.76: letter from John D. Gordon, Chairman, South Australian Avocado Improvement Committee, 19 Sep 1979; editor's note: "once was an avocado grower in Fallbrook, California, and served as president of this Society in 1966-67".
+RULING: these are our John (Fallbrook + Renmark + avocados + dates all match family memory and Martha's obituary). Probable.
+Note: the 1950 census "Douglas J. Gordon" at Fallbrook (37-247 sheet 25; 41, b. New York; wife Opal E.) is a different man.
