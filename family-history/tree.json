@@ -312,6 +312,16 @@
    "title": "Benalla Standard (Vic.), Tuesday 28 November 1939, p. 5: \"Obituary: Mr. Frank Hall\"",
    "url": "https://trove.nla.gov.au/newspaper/",
    "note": "article text found on Trove and supplied by the user, 13 Dec 2026"
+  },
+  "S62": {
+   "title": "Australian War Memorial, First World War Embarkation Roll: Frank Rogerson Hall (R1963081); roll page AWM8 10/9/1, 4th Light Horse Regiment (October 1914), \"B\" Squadron, p. 7",
+   "url": "https://www.awm.gov.au/collection/R1963081",
+   "note": "page scan read by Claude, 13 Dec 2026; copy in Documents/AWM_EmbarkationRoll_4LHR_1914_p7_FR_Hall.jpg"
+  },
+  "S63": {
+   "title": "Australian War Memorial, First World War Nominal Roll: Frank Rogerson Hall (R2350240); roll page AWM133 21",
+   "url": "https://www.awm.gov.au/collection/R2350240",
+   "note": "page scan read by Claude, 13 Dec 2026; copy in Documents/AWM_NominalRoll_Hall_FR.jpg"
   }
  },
  "people": [
@@ -2873,10 +2883,35 @@
      "text": "INFERENCE linking the obituary to Margaret's father: both describe a Frank Hall farming in the Kellerberrin district who was dead by 1950 and left one son and one daughter; the wedding report names the son Jack and the daughter Margaret.",
      "rating": "Probable",
      "src": "S60"
+    },
+    {
+     "text": "AIF embarkation roll, 4th Light Horse Regiment, \"B\" Squadron: Hall, Frank Rogerson, 2nd Lieutenant, aged 25, farmer, single, of Goorambat, Victoria; Church of England; joined 20 August 1914 (ditto mark under the squadron captain's date); previous unit the 16th Light Horse (militia). Next of kin: \"Mrs. N. J. Hall, mother, Goorambat, Victoria\". Embarked at Melbourne on HMAT Wiltshire (A18) with the regiment's October 1914 contingent.",
+     "rating": "Confirmed",
+     "src": "S62"
+    },
+    {
+     "text": "AIF nominal roll: Lieut. Frank Rogerson Hall, 4th Light Horse Regiment, returned to Australia 17 March 1916.",
+     "rating": "Confirmed",
+     "src": "S63"
+    },
+    {
+     "text": "INFERENCE on Gallipoli: the rolls confirm he left with the 4th Light Horse in October 1914 and came home in March 1916, so he could have served on Gallipoli, but they do not show where he served or when he landed. The obituary's \"at the landing\" is not confirmed; the service file (National Archives, series B2455) would show it.",
+     "rating": "Uncertain",
+     "src": "S62"
+    },
+    {
+     "text": "A son, David Wilson Hall, died at Benalla in 1927 aged 9 days; parents indexed as Frank Rogerson Hall and Elsie Wilson (13161/1927). So the family was still in the Benalla district in 1927.",
+     "rating": "Confirmed",
+     "src": "S11"
+    },
+    {
+     "text": "His brother Robert William Hall died at Benalla in 1938 aged 56; parents James Stimpson Hall and Nicholas Johnstone Sharp (15583/1938). This fits the obituary's \"Robert (dead)\".",
+     "rating": "Probable",
+     "src": "S11"
     }
    ],
    "dates": "1889-1939",
-   "open": "His parents. The obituary calls him a son of the late Mr. and Mrs. John Hall of Goorambat. The Victorian birth index, as transcribed, gives his father as \"Jas Stimpson\" and his mother as \"Nicholas Johnson\", born Sharp; the same couple appear for a John Hall born at Benalla in 1880 (\"Nicholas Rogerson\", born Sharp), and a Margaret Hall born at Benalla in 1878 has James Hall and Matilda Sharp. John and Margaret match two of the siblings in the obituary. INFERENCE: his parents were James (Stimpson?) Hall and Matilda Sharp, and the \"John\" in the obituary is a slip; the birth certificate would settle it. His war service: the AIF service record (National Archives) has not been seen."
+   "open": "His father. The birth indexes for Frank (1889), John (1880) and Robert's death (1938) all name the father James Stimpson Hall, so the obituary's \"John Hall\" is a slip. A James \"Simpson\" Hall died at Devenish, next to Goorambat, in 1892 aged 52 (parents James Hall and Susannah Haley, 6020/1892); he may be Frank's father, but only the name and place match so far. Not yet explained: a Margaret Hall born at Benalla in 1878 is indexed with James Hall and Matilda Sharp. His full AIF service file (National Archives B2455) has not been seen."
   },
   {
    "id": "P108",
@@ -2906,9 +2941,70 @@
      "text": "Candidate death: Elsie Hall died at Mallacoota in 1978 aged 82, daughter of Robert James Wilson and Mary (5036/1978). Her Wilson maiden name and the East Gippsland setting, near Lakes Entrance, both fit; not yet proved.",
      "rating": "Uncertain",
      "src": "S11"
+    },
+    {
+     "text": "Mother of David Wilson Hall, who died at Benalla in 1927 aged 9 days (13161/1927).",
+     "rating": "Confirmed",
+     "src": "S11"
     }
    ],
    "open": "Her birth and parents. The family thought one of Margaret's parents might be called Anne; the records name her mother Elsie."
+  },
+  {
+   "id": "P109",
+   "name": "James Stimpson Hall",
+   "side": "congdon",
+   "gen": 5,
+   "living": false,
+   "rating": "Probable",
+   "dates": "c.1840?-1892?",
+   "relation": "2x great-grandfather (Frank Hall's father)",
+   "facts": [
+    {
+     "text": "Named as father in the Victorian indexes for the births of John Hall (Benalla, 1880, 582/1880) and Frank Rogerson Hall (Benalla, 1889, 18711/1889), and for the death of Robert William Hall (Benalla, 1938, 15583/1938); the mother each time is Nicholas Johnstone (or Johnson, Rogerson) Sharp.",
+     "rating": "Confirmed",
+     "src": "S11"
+    },
+    {
+     "text": "Dead by November 1939: the obituary calls Frank a son of \"the late Mr. and Mrs.\" Hall of Goorambat (where the father's name is given as John).",
+     "rating": "Probable",
+     "src": "S61"
+    },
+    {
+     "text": "Candidate death: James Simpson Hall, died at Devenish in 1892 aged 52, parents James Hall and Susannah Haley (6020/1892). Devenish adjoins Goorambat. A Joseph Hall who died at Benalla in 1912 aged 63 also had a father James Stimpson Hall and a mother Susannah Haley (8587/1912), so the Stimpson name ran in that Haley family. INFERENCE: the man of 1892 is probably Frank's father, and a son of an older James Stimpson Hall and Susannah Haley. Not yet proven.",
+     "rating": "Uncertain",
+     "src": "S11"
+    }
+   ],
+   "open": "Which James Stimpson Hall he was, and when he died. His death certificate, or Frank's birth certificate, would settle it (paid; ask first)."
+  },
+  {
+   "id": "P110",
+   "name": "Nicholas Johnstone Sharp",
+   "side": "congdon",
+   "gen": 5,
+   "living": false,
+   "rating": "Probable",
+   "dates": "c.1849-1921",
+   "relation": "2x great-grandmother (Frank Hall's mother)",
+   "facts": [
+    {
+     "text": "Frank's AIF embarkation roll (1914) gives his next of kin as \"Mrs. N. J. Hall, mother, Goorambat\".",
+     "rating": "Confirmed",
+     "src": "S62"
+    },
+    {
+     "text": "Named as mother, maiden name Sharp, in the indexes for the births of John (1880) and Frank Rogerson Hall (1889) and the death of Robert William Hall (1938), all at Benalla.",
+     "rating": "Confirmed",
+     "src": "S11"
+    },
+    {
+     "text": "Nicholas Johnstone Hall died at Benalla in 1921 aged 72; parents John Sharp and Marion Rogerson (4336/1921). The same rare given names, the maiden name Sharp and the Benalla district all match. INFERENCE: Frank's middle name Rogerson came from this grandmother, Marion Rogerson.",
+     "rating": "Probable",
+     "src": "S11"
+    }
+   ],
+   "open": "Her birth (about 1849, perhaps in Scotland given the Johnstone and Rogerson names; INFERENCE) and her marriage to James Stimpson Hall."
   }
  ],
  "unlinked": [

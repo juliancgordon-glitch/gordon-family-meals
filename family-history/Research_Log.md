@@ -531,3 +531,11 @@ Victorian index (S11):
 - Family memory "Anne" not supported: the records name Margaret's mother Elsie.
 
 Next: AIF service record of Frank Rogerson Hall (NAA B2455); Frank's birth certificate (paid; ask); Elsie Wilson's birth about 1896 near Lakes Entrance (index); Kellerberrin and Merredin papers on Trove for his WA years.
+
+## Round 45 (13 Dec 2026): Frank Hall's war service
+- NAA RecordSearch: blocked by Cloudflare; not retried. VWMA: Cloudflare challenge; stopped.
+- AWM people search: two entries for Frank Rogerson Hall. Embarkation roll (R1963081, AWM8 10/9/1 p. 7): 2nd Lieut., "B" Sqn, 4th LHR, age 25, farmer, single, Goorambat, C. of E., joined 20.8.14, previous unit 16th L.H.; next of kin "Mrs. N. J. Hall, mother, Goorambat"; HMAT Wiltshire A18, Melbourne, October 1914. Nominal roll (R2350240): Lieut., 4th LHR, R.T.A. 17/3/16. Added S62, S63.
+- Gallipoli landing claim in the obituary: not confirmed by the rolls (rated Uncertain).
+- Vic BDM index: mother identified as Nicholas Johnstone Sharp (d. Benalla 1921, 72, parents John Sharp and Marion Rogerson). Father James Stimpson Hall, named in three indexes; obituary "John" is a slip. Candidate death: Jas Simpson Hall, Devenish 1892, 52 (Uncertain). Infant son David Wilson Hall d. 1927, 9 days. Brother Robert William d. 1938.
+- Added P109 James Stimpson Hall and P110 Nicholas Johnstone Sharp (gen 5). 109 people.
+- Next: full B2455 file (user can view on NAA), James Stimpson Hall's death, Elsie Wilson's family.

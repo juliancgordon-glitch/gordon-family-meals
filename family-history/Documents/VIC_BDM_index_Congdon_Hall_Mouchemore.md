@@ -28,3 +28,8 @@ Free birth index ends at 1924 (searches to 1930 returned nothing later than 1924
 | CONGDON, Ralph Herbert | Sophia Grace JURY | CONGDON Edward | Yarraville | Shepparton | 54 | 30460/1942 |
 
 Notes: the 1957 index gives the father as "Geoffrey Randolph"; every other record gives Edward Randolph. Olive's 1946 index gives her father as David; her baptism and parents' marriage give Daniel (the parents' marriage index notes "bride's entry has groom's name as David").
+
+## Hall of Goorambat (searched 13 Dec 2026)
+- Births, Benalla: John Hall 1880 (582), mother Nicholas Rogerson Sharp, father Jas Stimpson; Frank Rogerson Hall 1889 (18711), mother Nicholas Johnson Sharp, father Jas Stimpson; Margaret Hall 1878 (6883), mother Matilda Sharp, father James Hall.
+- Deaths, Benalla: Nicholas Johnstone Hall 1921 (4336), age 72, parents John Sharp and Marion Rogerson; Robert William Hall 1938 (15583), age 56, parents James Stimpson Hall and Nicholas Johnstone Sharp; David Wilson Hall 1927 (13161), age 9 days, parents Frank Rogerson Hall and Elsie Wilson; Joseph Hall 1912 (8587), age 63, parents Jas Stimpson Hall and Susannah Elizth Haley.
+- Death, Devenish: Jas Simpson Hall 1892 (6020), age 52, parents Jas Hall and Susannah Haley.
