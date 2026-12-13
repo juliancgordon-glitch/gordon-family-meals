@@ -1,6 +1,6 @@
 {
   "project": "Gordon and Congdon family history",
-  "updated": "13 Dec 2026, round 18",
+  "updated": "13 Dec 2026, round 19",
   "rating_scale": {
     "Confirmed": "an image, or two independent records that agree",
     "Probable": "an index, transcript or notice matching on two or more details",
@@ -51,12 +51,17 @@
     "S9": {
       "title": "Mitchelmore one-name study: Australian vital events and newspaper announcements (Victorian index extracts)",
       "url": "https://mitchelmore.one-name.net/rawdata/australia/vitals/civil.htm",
-      "note": "seen as search snippets only"
+      "note": "pages read in full; extracts in Documents/"
     },
     "S10": {
       "title": "MyHeritage and AncientFaces aggregated trees: Edward Randolph Congdon; Sophia Grace Jury Drew",
       "url": "https://www.myheritage.com/names/edward_congdon",
       "note": "aggregated trees, seen as snippets; leads only"
+    },
+    "S11": {
+      "title": "Births, Deaths and Marriages Victoria, historical index (searched by Claude, 13 Dec 2026)",
+      "url": "https://my.rio.bdm.vic.gov.au/efamily-history/",
+      "note": "index entries read directly; extracts in Documents/"
     }
   },
   "people": [
@@ -324,10 +329,15 @@
       "side": "congdon",
       "gen": 4,
       "living": false,
-      "rating": "Uncertain",
+      "rating": "Probable",
       "dates": "1879-1953",
-      "relation": "possible great-grandfather (John Congdon's father?)",
+      "relation": "great-grandfather",
       "facts": [
+        {
+          "text": "Born at Fitzroy, son of Edward Congdon and Sophia Jury; died at Williamstown in 1953 aged 74 (reg. 11732/1953).",
+          "rating": "Probable",
+          "src": "S11"
+        },
         {
           "text": "Married Olive Grace Mouchemore in Victoria in 1914.",
           "rating": "Probable",
@@ -336,15 +346,9 @@
         {
           "text": "Children born at Williamstown include Mona Grace (1914), Helen Mary (1916), Geoffrey Mouchemore (1917), Keenie Sophia (1919) and Joan Olive (1924).",
           "rating": "Probable",
-          "src": "S9"
-        },
-        {
-          "text": "Born 1879, died 1953; seven children.",
-          "rating": "Uncertain",
-          "src": "S10"
+          "src": "S11"
         }
-      ],
-      "open": "Not yet shown to be John Congdon's father."
+      ]
     },
     {
       "id": "P23",
@@ -352,9 +356,9 @@
       "side": "congdon",
       "gen": 4,
       "living": false,
-      "rating": "Uncertain",
+      "rating": "Probable",
       "dates": "1887-1946",
-      "relation": "possible great-grandmother",
+      "relation": "great-grandmother",
       "facts": [
         {
           "text": "Born 1887 at Queenscliff, daughter of Daniel and Mary (n\u00e9e Carver) Mouchemore; baptised at Drysdale, 8 January 1888.",
@@ -362,9 +366,9 @@
           "src": "S9"
         },
         {
-          "text": "Died 15 April 1946 aged 58, late of Williamstown (one index gives her first name as Alice).",
+          "text": "Died at Williamstown in 1946 aged 58 (reg. 3070/1946); notice in The Age, 16 April 1946.",
           "rating": "Probable",
-          "src": "S9"
+          "src": "S11"
         }
       ],
       "memory": [
@@ -377,29 +381,29 @@
       "side": "congdon",
       "gen": 5,
       "living": false,
-      "rating": "Uncertain",
-      "relation": "possible great-great-grandfather",
+      "rating": "Probable",
+      "relation": "great-great-grandfather",
       "facts": [
         {
-          "text": "Father of Edward Randolph Congdon; of Collingwood.",
-          "rating": "Uncertain",
-          "src": "S10"
+          "text": "Named as a parent of Edward Randolph Congdon (and of Ralph Herbert Congdon) in the Victorian death index.",
+          "rating": "Probable",
+          "src": "S11"
         }
       ]
     },
     {
       "id": "P25",
-      "name": "Sophia Grace Jury Drew",
+      "name": "Sophia Grace Jury",
       "side": "congdon",
       "gen": 5,
       "living": false,
-      "rating": "Uncertain",
-      "relation": "possible great-great-grandmother",
+      "rating": "Probable",
+      "relation": "great-great-grandmother",
       "facts": [
         {
-          "text": "Mother of Edward Randolph Congdon; of Collingwood.",
-          "rating": "Uncertain",
-          "src": "S10"
+          "text": "Named as a parent of Edward Randolph Congdon (and of Ralph Herbert Congdon) in the Victorian death index.",
+          "rating": "Probable",
+          "src": "S11"
         }
       ]
     },
@@ -409,12 +413,17 @@
       "side": "congdon",
       "gen": 5,
       "living": false,
-      "rating": "Uncertain",
-      "relation": "possible great-great-grandfather",
+      "rating": "Probable",
+      "relation": "great-great-grandfather",
       "facts": [
         {
-          "text": "Father of Olive Grace, born at Queenscliff in 1887.",
+          "text": "Born at Mordialloc; married Mary Carver in 1880. Children born at Queenscliff 1881-1896. Also indexed as David.",
           "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Son of Daniel White Mouchemore (born Dartmouth, England) and Elizabeth Caroline Mouritz (born Dublin 1822, died Queenscliff 1904). INFERENCE from the Mitchelmore study.",
+          "rating": "Uncertain",
           "src": "S9"
         }
       ]
@@ -425,11 +434,11 @@
       "side": "congdon",
       "gen": 5,
       "living": false,
-      "rating": "Uncertain",
-      "relation": "possible great-great-grandmother",
+      "rating": "Probable",
+      "relation": "great-great-grandmother",
       "facts": [
         {
-          "text": "Mother of Olive Grace, born at Queenscliff in 1887.",
+          "text": "Born at Drysdale, daughter of Richard Carver and Catherine Barry; died at Queenscliff in 1928 aged 68.",
           "rating": "Probable",
           "src": "S9"
         }
@@ -437,22 +446,44 @@
     },
     {
       "id": "P5",
-      "name": "John Congdon",
+      "name": "Geoffrey Mouchemore Congdon",
       "side": "congdon",
       "gen": 3,
       "living": false,
-      "rating": "Family",
+      "rating": "Probable",
       "relation": "maternal grandfather",
-      "open": "No birth record found yet. Probably a son of Edward Randolph Congdon and Olive Grace Mouchemore (INFERENCE: their children were born at Williamstown 1914-24; the family remembers the Mouchemore name; Anne's brothers Edward and Geoffrey share their names). Test: Victorian birth index, Congdon, mother Mouchemore, 1924-26; or the WWII nominal roll.",
+      "open": "The family remembers Anne's father as John. The records point to Geoffrey. A John Edward Daniel Congdon married in 1958 and may be Geoffrey's younger brother (INFERENCE). Ask the family.",
       "memory": [
-        "Born about 1925 in Williamstown.",
+        "Remembered as \"John Congdon\", born about 1925 in Williamstown.",
         "The Congdons were connected to the Mouchemores."
       ],
-      "dates": "b. c.1925"
+      "dates": "1917-1957",
+      "facts": [
+        {
+          "text": "Born 13 September 1917 at Williamstown, son of Edward Randolph Congdon and Olive Grace Mouchemore.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Served in the RAAF, service no. 11987; next of kin Edward Congdon.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Married Margaret Jean Hall in Victoria in 1950 (reg. 4426/1950).",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "Died at Williamstown on 10 January 1957, aged 39 (reg. 4293/1957); buried 12 January 1957.",
+          "rating": "Probable",
+          "src": "S11"
+        }
+      ]
     },
     {
       "id": "P6",
-      "name": "Margaret Hall",
+      "name": "Margaret Jean Hall",
       "married": "Congdon, Leon, Woolridge",
       "side": "congdon",
       "gen": 3,
@@ -461,6 +492,16 @@
       "dates": "c.1929-2016",
       "relation": "maternal grandmother",
       "facts": [
+        {
+          "text": "Married Geoffrey Mouchemore Congdon in 1950 (reg. 4426/1950).",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "As Margaret Jean Congdon, married John Peter Leon in 1960 (reg. 5559/1960).",
+          "rating": "Probable",
+          "src": "S11"
+        },
         {
           "text": "Died 17 September 2016 at Ballarat Base Hospital, aged 87; late of Clunes.",
           "rating": "Probable",
@@ -476,7 +517,7 @@
         "Maiden name Hall.",
         "Lived in Clunes, near Ballarat."
       ],
-      "open": "Born about 1929 (INFERENCE from age at death)."
+      "open": "Born about 1929 (INFERENCE from age at death). Parents not yet found: her 1950 marriage certificate would name them."
     },
     {
       "id": "P4",

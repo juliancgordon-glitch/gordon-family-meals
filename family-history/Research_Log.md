@@ -193,3 +193,15 @@ Searches:
 2. John Congdon born 1925 Williamstown, service or death: not found.
 3. WWII nominal roll: not searched directly (DVA site not reachable here). A John born 1925 could have served in 1943-45; the roll gives birth date, birthplace and next of kin.
 Rating of John as son of Edward Randolph and Olive Grace: still Uncertain, but now supported by place (Williamstown), date (children 1914-24, John about 1925), the family name Mouchemore and the names Edward and Geoffrey among Anne's brothers.
+
+## Round 19 (13 Dec 2026): direct access, Victorian BDM index
+New environment "Family history research" created and approved, allowing record sites; Claude now searches directly.
+Victorian BDM index searched by Claude (extracts in Documents/VIC_BDM_index_Congdon_Hall_Mouchemore.md). Mitchelmore study pages read in full (Documents/Mitchelmore_study_Mouchemore_extracts.md).
+
+KEY FINDING: Margaret Jean HALL married Geoffrey Mouchemore CONGDON in 1950 (4426/1950). Margaret Jean CONGDON married John Peter LEON in 1960 (5559/1960). These match the order of names on her 2016 notice (Congdon, Leon, Hall).
+Geoffrey Mouchemore Congdon: born 13 Sep 1917 (RAAF record; index gives Williamstown), son of Edward Randolph Congdon and Olive Grace Mouchemore; died at Williamstown 10 Jan 1957 aged 39 (4293/1957; The Age 12 Jan 1957).
+RULING: Anne's father is most likely Geoffrey Mouchemore Congdon, not "John". Rating Probable (two index entries plus the death notice of Margaret agree; certificate not seen). The family memory "John Congdon, born about 1925 in Williamstown" may refer to John Edward Dani(el) Congdon (m. 1958), INFERENCE: possibly Geoffrey's younger brother (his names Edward and Daniel are Congdon and Mouchemore family names); or to Margaret's second husband, John Peter Leon. To ask the family.
+Edward Randolph Congdon: born Fitzroy, died Williamstown 1953 aged 74 (11732/1953), parents Edward Congdon and Sophia Jury. Probable.
+Olive Grace Mouchemore: born Queenscliff, died Williamstown 1946 aged 58 (3070/1946), parents Mary Carver and Daniel (David) Mouchemore. Probable.
+Mouchemore line now Probable back to Daniel and Mary (Carver), and Uncertain beyond to Daniel White Mouchemore (b. Dartmouth, England) and Elizabeth Caroline Mouritz (b. Dublin 1822, d. Queenscliff 1904).
+Margaret Hall's parents: NOT FOUND. Free birth index ends 1924; she was born about 1929. Her 1950 marriage certificate would name her parents (paid; ask first). A wedding report in the Williamstown Chronicle (on Trove to 1954) may name them; Trove search needs an API key.
