@@ -141,3 +141,11 @@ Re-reading round 11: a directory listing showed a Dalia Gordon working as a regi
 INFERENCE (Uncertain): the family memory that "Martha was a nurse and died in 2018" may belong to Dalia, who was possibly a nurse and died a few years ago. To ask the family.
 
 Next: Advertiser tributes (Adelaide) for Dalia; Renmark Paringa and Berri Barmera council cemetery searches; SA death certificate for John (eligibility rules apply; check); Find a Grave search Gordon, South Australia, 2004-2005.
+
+## Round 14 (13 Dec 2026): USS Canberra
+New FAMILY MEMORY: John served as a naval aviator on USS Canberra in WWII; Uncle Bruce has researched a history of the ship naming him in missions; one mission earned him an Air Medal for heroism. (User's attachment did not arrive in this session; asked to resend.)
+
+Search: USS Canberra CA-70 Kingfisher pilot Gordon:
+- Naval History and Heritage Command, DANFS "Canberra I (CA-70)", https://www.history.navy.mil/research/histories/ship-histories/danfs/c/canberra.html (snippet): a Lt. Gordon flew one of Canberra's Kingfishers (OS2U floatplanes) on rescue flights after the Battle of the Philippine Sea, June 1944.
+- Aviation Archaeology, US Navy Overseas Loss List, October 1944, https://www.aviationarchaeology.com/listpages/navy/asp/USN_Loss_1944Oct.asp (snippet): OS2U-3 of CA-70 (Canberra) lost 1 Oct 1944, pilot LT J.D. GORDON, fate code "S" (meaning of code not checked).
+Rating: Probable that "Lt. Gordon" of Canberra is our John (surname, ship, aviator role, family memory). Middle initial D: Probable (one source). Air Medal: Family, no citation found yet.

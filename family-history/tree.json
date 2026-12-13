@@ -1,6 +1,6 @@
 {
   "project": "Gordon and Congdon family history",
-  "updated": "13 Dec 2026, round 13",
+  "updated": "13 Dec 2026, round 14",
   "rating_scale": {
     "Confirmed": "an image, or two independent records that agree",
     "Probable": "an index, transcript or notice matching on two or more details",
@@ -37,6 +37,16 @@
       "title": "Margaret Woolridge death notice, Ballarat Courier guestbook, Sep 2016",
       "url": "https://www.legacy.com/guestbooks/thecourier-au/margaret-woolridge-congdon-leon-hall-condolences/181457450?cid=full",
       "note": "seen as search snippets only"
+    },
+    "S7": {
+      "title": "Canberra I (CA-70), Dictionary of American Naval Fighting Ships, Naval History and Heritage Command",
+      "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/c/canberra.html",
+      "note": "seen as search snippet only"
+    },
+    "S8": {
+      "title": "US Navy Overseas Loss List, October 1944, Aviation Archaeology",
+      "url": "https://www.aviationarchaeology.com/listpages/navy/asp/USN_Loss_1944Oct.asp",
+      "note": "seen as search snippet only"
     }
   },
   "people": [
@@ -127,7 +137,7 @@
     },
     {
       "id": "P2",
-      "name": "John Gordon",
+      "name": "John D. Gordon",
       "side": "gordon",
       "gen": 3,
       "living": false,
@@ -148,16 +158,27 @@
           "text": "Divorced from Martha in 1980.",
           "rating": "Probable",
           "src": "S2"
+        },
+        {
+          "text": "A Lt. Gordon flew one of USS Canberra's Kingfisher floatplanes on rescue flights after the Battle of the Philippine Sea, June 1944.",
+          "rating": "Probable",
+          "src": "S7"
+        },
+        {
+          "text": "An OS2U-3 Kingfisher of USS Canberra was lost on 1 October 1944 with Lt. J.D. Gordon as pilot.",
+          "rating": "Probable",
+          "src": "S8"
         }
       ],
       "memory": [
+        "Naval aviator on USS Canberra in the Second World War; awarded the Air Medal for heroism on one mission (Uncle Bruce's research).",
         "Moved the family to South Australia in about the 1970s.",
         "Remarried in South Australia, to Dalia.",
         "The California farm was near Fallbrook.",
         "Among the first to irrigate and plant in the Renmark area, particularly near Overland Corner; grew citrus and avocados.",
         "Died in South Australia in about 2004-05."
       ],
-      "open": "Birth, death and middle name not yet found. No Navy service record found yet. Try the 1950 census near Fallbrook.",
+      "open": "Birth and full middle name not found. Air Medal citation not yet found. Uncle Bruce's Canberra history to be read.",
       "dates": "?-c.2005"
     },
     {
