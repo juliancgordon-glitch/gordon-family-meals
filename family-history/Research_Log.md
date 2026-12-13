@@ -444,3 +444,17 @@ Found:
 - Not found: parents of Capt. Theophilus Stimson; parents of Caroline Newton; parents of Isaac Whittemore. Find a Grave blocked by a bot check; not pursued.
 
 Changed: added P87-P98 (12 people, all Probable on S50); facts added to P55, P59, P60, P63, P64; new chart rows for gens 9-12; narrative paragraph on the Marshalls; "Maldon, Essex, 1634" in Back to Europe. Now 97 people.
+
+## Round 36: well-known Mason and Nicholson relatives (13 Dec 2026)
+
+Asked: "search for well-known Mason and Nicholson descendants".
+
+Searched: S50 scanned for public office and notable careers; Wikipedia search and pages (Norman Cota, Sudbury Fight, Alfred O. P. Nicholson; the John Alden Mason page did not load, rate limit); archive.org full text for children and grandchildren of A. O. P. Nicholson.
+
+Found:
+- S50 p. 667: Jessie Harriett Mason (Hugh, Joseph, Joseph Jr., Benjamin, Thaddeus, Thaddeus Jr., Dexter) m. George William Cota 1886; son Norman Daniel b. Chelsea 30 May 1893. S53 confirms Gen. Norman Cota was born at Chelsea, son of George William Cota and Jessie H. Mason. Two details match. Seventh cousin of Marion Stimson.
+- S50 pp. 722-723: John Alden Mason (Hugh, Joseph, Joseph Jr., Josiah, Samuel, William Albert, William Albert Jr.), b. Germantown 14 Jan 1885, curator, American Section, Univ. of Pennsylvania Museum. Sixth cousin of Ella Caroline Marshall.
+- S50 p. 160-161: Dr. Moses Mason (1789-1866), son of Moses Mason Jr., Congress 1833-37; first cousin of Moses Marshall.
+- S54: Capt. Hugh Mason led Watertown militia at the Sudbury Fight, 1676.
+- Nicholson: no well-known descendants found in the sources reached. Found children Hunter Nicholson (1834-1901), Mary (m. 1862 Lt. George S. Martin, CSA; later a correspondent of Andrew Johnson), Alfred O. P. Jr., and a daughter Mrs. Mary (Nicholson) Estes who ran Beechcroft school at Columbia (Family Chronicle 1928). These are snippets only; the full texts would not download. Not added to the tree. As public printer he printed the Pacific Railroad Surveys and the Perry expedition report (S55).
+- Living people: none searched.

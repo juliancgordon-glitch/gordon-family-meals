@@ -267,6 +267,21 @@
    "title": "William B. Lapham and Silas P. Maxim, History of Paris, Maine (Paris, 1884), pp. 65-68 (\"Mrs. Marshall's Story\")",
    "url": "https://archive.org/details/historyofparisma00laphrich",
    "note": "full text read on archive.org, 13 Dec 2026"
+  },
+  "S53": {
+   "title": "Wikipedia, \"Norman Cota\"",
+   "url": "https://en.wikipedia.org/wiki/Norman_Cota",
+   "note": "read 13 Dec 2026; for his career only; his Mason descent is taken from S50, p. 667"
+  },
+  "S54": {
+   "title": "Wikipedia, \"Sudbury Fight\"",
+   "url": "https://en.wikipedia.org/wiki/Sudbury_Fight",
+   "note": "read 13 Dec 2026"
+  },
+  "S55": {
+   "title": "Wikipedia, \"Alfred O. P. Nicholson\"",
+   "url": "https://en.wikipedia.org/wiki/Alfred_O._P._Nicholson",
+   "note": "read 13 Dec 2026"
   }
  },
  "people": [
@@ -1461,6 +1476,11 @@
      "text": "Born 31 August 1808 near Franklin, Tennessee; lawyer and newspaper editor at Columbia, Tennessee; US Senator from Tennessee 1840-42 and 1859-61; Chief Justice of the Tennessee Supreme Court from 1870; died at Columbia on 23 March 1876.",
      "rating": "Probable",
      "src": "S35"
+    },
+    {
+     "text": "Edited the Washington Union 1853-56 and then served as public printer; government reports of the 1850s, including the Pacific Railroad Surveys and the report of Commodore Perry's expedition to Japan, carry his imprint \"A. O. P. Nicholson, Printer\".",
+     "rating": "Probable",
+     "src": "S55"
     }
    ],
    "open": "INFERENCE: the A. O. P. Nicholson of the 1934 genealogy is taken to be the senator, as both lived at Columbia, Tennessee, and the name is unusual. Not yet shown by a record naming Anna as his daughter."
@@ -2371,6 +2391,11 @@
      "text": "Born at Newton, Massachusetts, 10 February 1729, a son of Daniel Mason and Experience Newcomb; died at Dublin, New Hampshire, 1 October 1775. Married at Boston 20 June 1749 Lydia Knapp. Lived at Newton, then Sherborn from about 1757, and from 1767 on Lot 10, Range 1, at Dublin. Ten children, 1751-72, including Lucy (1753).",
      "rating": "Probable",
      "src": "S50"
+    },
+    {
+     "text": "His grandson Dr. Moses Mason (1789-1866) of Bethel, Maine, son of Moses Mason Jr., was Bethel's first postmaster and a member of Congress from Maine 1833-37. He was a first cousin of Moses Marshall of Hebron.",
+     "rating": "Probable",
+     "src": "S50"
     }
    ],
    "dates": "1729-1775"
@@ -2472,6 +2497,11 @@
      "text": "Born at Maldon, Essex, about 1605. A tanner, aged 28, he sailed from Ipswich, Suffolk, in April 1634 in the Francis with his wife Hester, aged 22, and settled at Watertown. Freeman 1635, selectman for twenty-nine years, deputy to the General Court ten times, captain from 1652. Died at Watertown 10 October 1678. His own parents have not been found.",
      "rating": "Probable",
      "src": "S50"
+    },
+    {
+     "text": "In April 1676, during King Philip's War, Watertown militia under Captain Hugh Mason relieved Sudbury and drove off the raiding party.",
+     "rating": "Probable",
+     "src": "S54"
     }
    ],
    "dates": "c.1605-1678",
@@ -2571,6 +2601,24 @@
   {
    "name": "Martha Gordon (d. Jan 2018, Bellevue)",
    "note": "Ruled out in round 8; see Working/rulings_round8.md."
+  },
+  {
+   "name": "Maj. Gen. Norman D. Cota (1893-1971)",
+   "note": "Son of Jessie Harriett Mason, a descendant of Capt. Hugh Mason through his son Joseph (S50, p. 667). Led troops off Omaha Beach on D-Day; \"Rangers, lead the way\" (S53). Probable 7th cousin of Marion Stimson.",
+   "rating": "Probable",
+   "src": "S50"
+  },
+  {
+   "name": "Dr. J. Alden Mason (1885-1967)",
+   "note": "Anthropologist and archaeologist, curator of the American Section of the University of Pennsylvania Museum from 1926; descends from Capt. Hugh Mason through his son Joseph (S50, pp. 722-723). Probable 6th cousin of Ella Caroline Marshall.",
+   "rating": "Probable",
+   "src": "S50"
+  },
+  {
+   "name": "Rep. Moses Mason (1789-1866)",
+   "note": "Member of Congress from Maine 1833-37; first cousin of Moses Marshall of Hebron (S50).",
+   "rating": "Probable",
+   "src": "S50"
   }
  ]
 }
