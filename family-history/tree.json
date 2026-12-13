@@ -2923,6 +2923,11 @@
    "relation": "great-grandmother (Margaret's mother)",
    "facts": [
     {
+     "text": "Elsie Wilson, birth registered at Genoa, far East Gippsland, in 1895 (29673/1895); father Robert James (\"Robt Jas\") Wilson, mother Mary Howlett. INFERENCE linking this birth to Frank Hall's wife: the same two parents are named on the 1978 death of Elsie Hall, aged 82.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
      "text": "Miss Elsie Wilson of Lakes Entrance married Frank Hall about 1925.",
      "rating": "Confirmed",
      "src": "S61"
@@ -2938,17 +2943,23 @@
      "src": "S60"
     },
     {
-     "text": "Candidate death: Elsie Hall died at Mallacoota in 1978 aged 82, daughter of Robert James Wilson and Mary (5036/1978). Her Wilson maiden name and the East Gippsland setting, near Lakes Entrance, both fit; not yet proved.",
-     "rating": "Uncertain",
+     "text": "Elsie Hall died in East Gippsland in 1978 aged 82 (registered at Bairnsdale; earlier read as Mallacoota), daughter of Robert James Wilson and Mary Howlett (5036/1978). Her married name Hall, her maiden name Wilson, her age (born about 1895-96) and both parents' names agree with the 1895 birth below.",
+     "rating": "Probable",
      "src": "S11"
     },
     {
      "text": "Mother of David Wilson Hall, who died at Benalla in 1927 aged 9 days (13161/1927).",
      "rating": "Confirmed",
      "src": "S11"
+    },
+    {
+     "text": "Probable sisters (Wilson children with a mother born Mary Howlett): Hazel May, born 1889 at Cunninghame, the old name of Lakes Entrance (11571/1889, father \"James\"); Alice Ruby, born 1890 at Morwell (34812/1890, father \"Robt Jas\"); Vera, born 1907 at Morwell (20836/1907, father \"Jas\"). INFERENCE: the father's name is written three ways, but the mother is the same each time.",
+     "rating": "Probable",
+     "src": "S11"
     }
    ],
-   "open": "Her birth and parents. The family thought one of Margaret's parents might be called Anne; the records name her mother Elsie."
+   "open": "When she left Lakes Entrance and how she met Frank Hall of Goorambat. The family thought one of Margaret's parents might be called Anne; the records name her mother Elsie.",
+   "dates": "1895-1978"
   },
   {
    "id": "P109",
@@ -3005,6 +3016,57 @@
     }
    ],
    "open": "Her birth (about 1849, perhaps in Scotland given the Johnstone and Rogerson names; INFERENCE) and her marriage to James Stimpson Hall."
+  },
+  {
+   "id": "P111",
+   "name": "Robert James Wilson",
+   "side": "congdon",
+   "gen": 5,
+   "living": false,
+   "rating": "Probable",
+   "dates": "c.1868?-1935?",
+   "relation": "2x great-grandfather (Elsie Wilson's father)",
+   "facts": [
+    {
+     "text": "Married Mary Howlett in Victoria in 1888 (5511/1888).",
+     "rating": "Confirmed",
+     "src": "S11"
+    },
+    {
+     "text": "Named as father of Elsie Wilson (Genoa, 1895) and of Alice Ruby Wilson (Morwell, 1890), and on Elsie Hall's death in 1978.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "Candidate death: Robert James Wilson died at Cunninghame (Lakes Entrance) in 1935 aged 67, son of Henry Wilson and Arabella Winters (14054/1935). Name and place fit; his age would make him about 20 at the 1888 marriage. Not yet proved.",
+     "rating": "Uncertain",
+     "src": "S11"
+    }
+   ],
+   "open": "His death and parents. If the 1935 Lakes Entrance death is his, his parents were Henry Wilson and Arabella Winters."
+  },
+  {
+   "id": "P112",
+   "name": "Mary Howlett",
+   "side": "congdon",
+   "gen": 5,
+   "living": false,
+   "rating": "Probable",
+   "dates": "",
+   "relation": "2x great-grandmother (Elsie Wilson's mother)",
+   "facts": [
+    {
+     "text": "Married Robert James Wilson in 1888 (5511/1888); mother of Hazel May (1889, Cunninghame), Alice Ruby (1890, Morwell), Elsie (1895, Genoa) and Vera (1907, Morwell) Wilson.",
+     "rating": "Confirmed",
+     "src": "S11"
+    },
+    {
+     "text": "Named as Elsie Hall's mother on her death in 1978.",
+     "rating": "Probable",
+     "src": "S11"
+    }
+   ],
+   "open": "Her birth, parents and death. A Mary Howlett married John Fairbrother in 1884 (1821/1884), and a Mary Wilson died at Traralgon in 1947 aged 78 (19257/1947); neither is linked to her yet."
   }
  ],
  "unlinked": [

@@ -539,3 +539,9 @@ Next: AIF service record of Frank Rogerson Hall (NAA B2455); Frank's birth certi
 - Vic BDM index: mother identified as Nicholas Johnstone Sharp (d. Benalla 1921, 72, parents John Sharp and Marion Rogerson). Father James Stimpson Hall, named in three indexes; obituary "John" is a slip. Candidate death: Jas Simpson Hall, Devenish 1892, 52 (Uncertain). Infant son David Wilson Hall d. 1927, 9 days. Brother Robert William d. 1938.
 - Added P109 James Stimpson Hall and P110 Nicholas Johnstone Sharp (gen 5). 109 people.
 - Next: full B2455 file (user can view on NAA), James Stimpson Hall's death, Elsie Wilson's family.
+
+## Round 46 (13 Dec 2026): Elsie Wilson's family
+- User confirmed living relatives may appear in outputs.
+- Vic BDM index (search script extended with mother's maiden name field): Elsie b. Genoa 1895 to Robert James Wilson and Mary Howlett; parents m. 1888; sisters Hazel May (Cunninghame 1889), Alice Ruby (Morwell 1890), Vera (Morwell 1907). 1978 death of Elsie Hall names the same parents, so it moves to Probable.
+- Candidate father's death: Robert James Wilson, Cunninghame 1935, 67 (Uncertain). Mary Howlett's birth and death not found.
+- Added P111 Robert James Wilson, P112 Mary Howlett. 111 people.

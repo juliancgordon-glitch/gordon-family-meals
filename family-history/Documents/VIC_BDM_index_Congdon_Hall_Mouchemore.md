@@ -33,3 +33,10 @@ Notes: the 1957 index gives the father as "Geoffrey Randolph"; every other recor
 - Births, Benalla: John Hall 1880 (582), mother Nicholas Rogerson Sharp, father Jas Stimpson; Frank Rogerson Hall 1889 (18711), mother Nicholas Johnson Sharp, father Jas Stimpson; Margaret Hall 1878 (6883), mother Matilda Sharp, father James Hall.
 - Deaths, Benalla: Nicholas Johnstone Hall 1921 (4336), age 72, parents John Sharp and Marion Rogerson; Robert William Hall 1938 (15583), age 56, parents James Stimpson Hall and Nicholas Johnstone Sharp; David Wilson Hall 1927 (13161), age 9 days, parents Frank Rogerson Hall and Elsie Wilson; Joseph Hall 1912 (8587), age 63, parents Jas Stimpson Hall and Susannah Elizth Haley.
 - Death, Devenish: Jas Simpson Hall 1892 (6020), age 52, parents Jas Hall and Susannah Haley.
+
+## Wilson and Howlett (searched 13 Dec 2026)
+- Marriage 1888 (5511): Robert James Wilson and Mary Howlett. Also 1884 (1821): Mary Howlett and John Fairbrother (not linked).
+- Births, mother's maiden name Howlett: Hazel May Wilson 1889 Cunninghame (11571), father James; Alice Ruby Wilson 1890 Morwell (34812), father Robt Jas; Elsie Wilson 1895 Genoa (29673), father Robt Jas; Vera Wilson 1907 Morwell (20836), father Jas.
+- Death 1978 (5036), registered Bairnsdale: Elsie Hall, 82, parents Robert James Wilson and Mary Howlett.
+- Death 1935 (14054), Cunninghame: Robert James Wilson, 67, parents Henry Wilson and Arabella Winters (candidate only).
+- Death 1947 (19257), Traralgon: Mary Wilson, 78 (not linked).
