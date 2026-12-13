@@ -226,3 +226,12 @@ Blocked: Prabook (Cloudflare check, stopped). Find a Grave (403). FamilySearch (
 - Not read: Fallbrook town districts 37-247 and 37-248 in full; anywhere outside Fallbrook.
 INFERENCE: the family was not at Fallbrook on 1 April 1950. They may have bought the farm later in 1950, or still been elsewhere (Navy posting, Chicago, Michigan). Forest was born about 1950 in California; his birth record would place them.
 Next: 1950 census for Martha Gordon in Illinois (Cook County, Glencoe) and in Navy towns; California birth index for Forest (living, so not searched by Claude: ask the family where he was born).
+
+## Round 22 (13 Dec 2026): Oceanside, 1950 census
+User asked about Oceanside (or similar) near San Diego. Oceanside city and Carlsbad districts (37-208A to 37-232, and 37-221/222) searched by name index for Gordon, Martha and Siefkin; every Gordon-surname household opened and read:
+- 37-217 sheet 13: Gordon J. White, lodger, 41, b. California. Not ours.
+- 37-219 sheet 18: Gordon R. (son of a family on the line above). Not ours.
+- 37-220A sheet 10: William Gordon, 44, b. Missouri, wife Catherine L. Not ours.
+- 37-222C sheet 19: Gordon A. Johnston and son. Not ours.
+No John and Martha Gordon found. Limit: the index is machine-read and missed names in Fallbrook; Oceanside pages (about 700) not read by eye.
+Git push now works (GitHub reconnected by the user); 22 earlier commits pushed.
