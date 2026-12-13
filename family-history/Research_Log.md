@@ -560,3 +560,14 @@ Next: AIF service record of Frank Rogerson Hall (NAA B2455); Frank's birth certi
 - Delta Chi directory 1916 (S68): Forest and George at 407 E. Eighth St, Newton, Kansas. D. R. Siefkin, First National Bank, Newton, 1912-14 (S70, snippets; Uncertain).
 - Dedrick's parents: not found. Candidate family: C. V. and Hero S. Siefkin(s), Harmon Township from about 1857 (S69). Not linked.
 - Added P115 Mathias Lievan, P116 Magdalena Miller (gen 6), P117 John M. Lievan, P118 Margaret Lievan (gen 7). 117 people.
+
+## Round 49 (13 Dec 2026): Capps line
+- archive.org full text only.
+- Power, Early Settlers of Sangamon County (1876) (S71): Almarin Tomlin, b. Cape May Co., NJ, 28 Jul 1800, d. Apr 1859; m. Rhoda Smith (b. 15 Jun 1802) 11 Jan 1821; to Sangamon Co. Oct 1837; twelve children, the youngest twins Rachel and Rhoda (Jan 1842); "Rhoda married Stephen Capps ... live at Jacksonville". Linked to P33 (husband's name and town match). Added P119, P120.
+- JDJ 18 Aug 1917 (S72): Martha Capps Oliver, daughter of Joseph and Sarah Reid Capps; A. T. Capps a nephew.
+- JISHS vol. 18 (1925), Memoirs of John Henry (S75): Mr. Reed from Lexington, Ky., to Jacksonville 1826, died soon after; editor's note "Stephen Reid, father of Sarah Anne Higgins Ried (Mrs. Joseph Capps)". Added P123 Stephen Reid. Hutchison vol. 38 (S76, snippets) gives the mother as Sarah Ann Higgins Reid, b. Ky.
+- Gilmers in America (1897) (S73): Caleb Capps, b. 1778, son of Caleb and Lydia; m. Martha Williams 1803; Clark Co., Ky., from about 1810; she d. 1861, he 1864. Names son John (b. c.1809), not Joseph.
+- JDJ 29 May 1960 school essay (S74, garbled OCR): Joseph b. near Winchester, Clark Co., Ky., 23 Jan 1811; father's will 1862, death 1864. Two details match Caleb, so P121 Caleb Capps and P122 Martha Williams added as Probable (INFERENCE).
+- Not found: the Huntleys' and Morrisons' parents (W. F. Huntley searches matched other men).
+- 122 people.
+- Next: Clark County, Ky., probate for Caleb Capps (1862 will); Tomlins in Cape May County; Reid's widow.

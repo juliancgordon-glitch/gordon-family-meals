@@ -357,6 +357,36 @@
    "title": "Santa Ana Register, 22 October 1914 (quotation signed \"D. R. Siefkin, First National Bank, Newton, Kansas\"); and Comptroller of the Currency annual reports 1912-13 listing D. R. Siefkin",
    "url": "https://archive.org/details/santa-ana-register-1914-10-22",
    "note": "search snippets only"
+  },
+  "S71": {
+   "title": "John Carroll Power, History of the Early Settlers of Sangamon County, Illinois (1876), entry \"Tomlin, Almarin\"",
+   "url": "https://archive.org/details/historyofearlyse00powe",
+   "note": "OCR text read"
+  },
+  "S72": {
+   "title": "Jacksonville Daily Journal, 18 August 1917 (obituary of Mrs. Martha Capps Oliver)",
+   "url": "https://archive.org/details/jacksonville-daily-journal-1917-08-18",
+   "note": "OCR text read"
+  },
+  "S73": {
+   "title": "W. M. Gilmer (comp.), The Gilmers in America (1897), section on Sally Taliaferro Gilmer and John Capps",
+   "url": "https://archive.org/details/gilmersinameric00minogoog",
+   "note": "OCR text read"
+  },
+  "S74": {
+   "title": "\"Joseph Capps\" by Edward Bigge(?), prize essay, Morgan County Historical Society contest, Jacksonville Daily Journal, 29 May 1960",
+   "url": "https://archive.org/details/jacksonville-daily-journal-1960-05-29",
+   "note": "OCR text read; badly garbled in places; a school essay, so secondary"
+  },
+  "S75": {
+   "title": "\"The Memoirs of John Henry\", Journal of the Illinois State Historical Society vol. 18 no. 1 (1925), pp. 44-45, with editor's footnote",
+   "url": "https://archive.org/details/journalofillinoi0018jess_pt.1",
+   "note": "OCR text read"
+  },
+  "S76": {
+   "title": "Hutchison collection vol. 38 (Morgan County, Illinois death certificate abstracts)",
+   "url": "https://archive.org/details/hutchisoncoll38",
+   "note": "search snippets only"
   }
  },
  "people": [
@@ -1391,9 +1421,14 @@
      "text": "Graduated from the Illinois Female College, Jacksonville, in 1862, and later served as an alumnae trustee. A Mr. Tomlin of Pleasant Plains sent six daughters to the college; whether he was her father is not stated.",
      "rating": "Probable",
      "src": "S28"
+    },
+    {
+     "text": "Daughter of Almarin Tomlin and Rhoda Smith, the youngest of twelve; her twin was Rachel. Power gives the twins' birth as January 1842 (the cemetery list says 31 December 1841). Her older siblings were Emeline, Louisa, Edwin, Jeremiah T., Harriet, James S., Lydia H., and twins Mary and Martha.",
+     "rating": "Probable",
+     "src": "S71"
     }
    ],
-   "open": "Her parents. The Tomlin family history (Rachel Tomlin Rankin, 1932) should name them.",
+   "open": "Rachel Tomlin Rankin's 1932 family history may carry the Tomlins back in New Jersey.",
    "memory": [
     "The family confirms that Alfred Tomlin Capps was a son of Stephen R. Capps and Rhoda Tomlin, and a brother of Edward Capps and Stephen R. Capps Jr."
    ]
@@ -1417,13 +1452,23 @@
      "text": "Buried in Diamond Grove Cemetery, 1811-1872.",
      "rating": "Probable",
      "src": "S25"
+    },
+    {
+     "text": "Born near Winchester, Clark County, Kentucky, on 23 January 1811, according to a 1960 essay on him.",
+     "rating": "Uncertain",
+     "src": "S74"
+    },
+    {
+     "text": "Probably the son of Caleb Capps and Martha Williams of Clark County (see Caleb).",
+     "rating": "Probable",
+     "src": "S73"
     }
    ],
-   "open": "His parents. Search snippets name them as Caleb and Martha (Williams) Capps of Kentucky; not yet read in a source."
+   "open": "A record naming him together with Caleb, to confirm the link."
   },
   {
    "id": "P35",
-   "name": "Sarah Reid",
+   "name": "Sarah Anne Higgins Reid",
    "side": "gordon",
    "gen": 7,
    "living": false,
@@ -1440,6 +1485,21 @@
      "text": "Listed in 1878 as Sarah Capps, widow of Joseph, living on Church Street.",
      "rating": "Probable",
      "src": "S26"
+    },
+    {
+     "text": "Daughter of Stephen Reid, who brought the family from Lexington, Kentucky, to Jacksonville in 1826.",
+     "rating": "Probable",
+     "src": "S75"
+    },
+    {
+     "text": "Her daughter Martha Capps Oliver (born Jacksonville 27 August 1845, Illinois Female College 1862, wife of William Archibald Oliver) is named in 1917 as 'daughter of Joseph and Sarah Reid Capps'; A. T. Capps was a bearer, as her nephew.",
+     "rating": "Confirmed",
+     "src": "S72"
+    },
+    {
+     "text": "A child's death abstract names the mother as Sarah Ann Higgins Reid, born Kentucky.",
+     "rating": "Probable",
+     "src": "S76"
     }
    ]
   },
@@ -3280,6 +3340,115 @@
      "src": "S64"
     }
    ]
+  },
+  {
+   "id": "P119",
+   "name": "Almarin Tomlin",
+   "side": "gordon",
+   "gen": 7,
+   "living": false,
+   "rating": "Probable",
+   "dates": "1800-1859",
+   "relation": "4x great-grandfather (Rhoda's father)",
+   "facts": [
+    {
+     "text": "Born 28 July 1800 in Cape May County, New Jersey. Married Rhoda Smith there on 11 January 1821; seven children were born in New Jersey. The family moved to Sangamon County, Illinois, arriving in October 1837 in what became Cartwright township, where five more children were born. Died April 1859.",
+     "rating": "Confirmed",
+     "src": "S71"
+    },
+    {
+     "text": "INFERENCE: this is Rhoda Tomlin Capps's father. Power lists twins Rachel and Rhoda born January 1842, and says Rhoda 'married Stephen Capps. They have four children, and live at Jacksonville'. Two details match our Rhoda: her husband's name and her town. Her birthplace, Pleasant Plains, lies in this part of Sangamon County.",
+     "rating": "Probable",
+     "src": "S71"
+    }
+   ],
+   "open": "His parents in Cape May County, New Jersey."
+  },
+  {
+   "id": "P120",
+   "name": "Rhoda Smith",
+   "side": "gordon",
+   "gen": 7,
+   "living": false,
+   "rating": "Probable",
+   "dates": "1802-?",
+   "relation": "4x great-grandmother (Rhoda's mother)",
+   "facts": [
+    {
+     "text": "Born 15 June 1802 in Cape May County, New Jersey. Married Almarin Tomlin on 11 January 1821. A widow living at Jacksonville in 1876.",
+     "rating": "Confirmed",
+     "src": "S71"
+    }
+   ],
+   "open": "Her parents and her death."
+  },
+  {
+   "id": "P121",
+   "name": "Caleb Capps",
+   "side": "gordon",
+   "gen": 8,
+   "living": false,
+   "rating": "Probable",
+   "dates": "1778-1864",
+   "relation": "5x great-grandfather (Joseph's father)",
+   "facts": [
+    {
+     "text": "Son of Caleb and Lydia Capps. Born in North Carolina or Virginia on 9 September 1778; married Martha Williams on 14 August 1803; moved to Clark County, Kentucky, about 1810, where both spent the rest of their lives. He died in 1864. Their son John Capps was born in north-east North Carolina about 1809 and went to Illinois about 1830.",
+     "rating": "Probable",
+     "src": "S73"
+    },
+    {
+     "text": "A 1960 essay on Joseph Capps says Joseph was born near Winchester, Clark County, Kentucky, on 23 January 1811, that his father owned slaves and by his will of 1862 gave some to his family and provided for the rest to be sold, and that the father died in 1864.",
+     "rating": "Uncertain",
+     "src": "S74"
+    },
+    {
+     "text": "INFERENCE: Caleb is Joseph's father. Two independent details agree: Clark County, Kentucky, and the father's death in 1864. Neither source names both Joseph and Caleb together.",
+     "rating": "Probable",
+     "src": "S73"
+    }
+   ],
+   "open": "A Clark County will or deed naming Joseph as Caleb's son would confirm this."
+  },
+  {
+   "id": "P122",
+   "name": "Martha Williams",
+   "side": "gordon",
+   "gen": 8,
+   "living": false,
+   "rating": "Probable",
+   "dates": "?-1861",
+   "relation": "5x great-grandmother (Joseph's mother)",
+   "facts": [
+    {
+     "text": "Married Caleb Capps on 14 August 1803; died in Clark County, Kentucky, in 1861.",
+     "rating": "Probable",
+     "src": "S73"
+    }
+   ]
+  },
+  {
+   "id": "P123",
+   "name": "Stephen Reid",
+   "side": "gordon",
+   "gen": 8,
+   "living": false,
+   "rating": "Probable",
+   "dates": "?-c.1826",
+   "relation": "5x great-grandfather (Sarah's father)",
+   "facts": [
+    {
+     "text": "John Henry recalled a Mr. Reed who moved from Lexington, Kentucky, to Jacksonville in 1826: a house joiner and farmer who entered the eighty acres later called West Jacksonville, fell sick from exposure on the journey and died soon after arriving. His widow stayed and raised the family near Jacksonville; a daughter was the first wife of the Methodist preacher Peter Akers.",
+     "rating": "Probable",
+     "src": "S75"
+    },
+    {
+     "text": "The journal's editor footnotes him as 'Stephen Reid, father of Sarah Anne Higgins Ried (Mrs. Joseph Capps)'.",
+     "rating": "Probable",
+     "src": "S75"
+    }
+   ],
+   "open": "His wife's name. Sarah's middle name, Higgins, may be her mother's surname (INFERENCE, untested)."
   }
  ],
  "unlinked": [
@@ -3534,6 +3703,18 @@
   "P91": [
    "P93",
    "P94"
+  ],
+  "P33": [
+   "P119",
+   "P120"
+  ],
+  "P34": [
+   "P121",
+   "P122"
+  ],
+  "P35": [
+   "P123",
+   null
   ]
  }
 }
