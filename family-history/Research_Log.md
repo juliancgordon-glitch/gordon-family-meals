@@ -355,3 +355,34 @@ Still wanted: Stephen R. Capps's obituary, Aug 1914, which would name all his ch
   - Daniel Mouchemore jr's death outside Victoria;
   - assisted-passenger lists for Port Phillip (PROV) for Daniel White Mouchemore;
   - an 1890s Iowa or Kansas county history for D. R. Siefkin.
+
+## Round 32: South Australian indexes (Genealogy SA)
+
+genealogysa.org.au was allowed this round. I used the free index fields only; member-only fields were not seen, and nothing was bought. Source S47.
+
+Found:
+- Marriage: Edward CONGDON and Sophia, Adelaide, 1867, book 72 page 290. The bride's surname is members only; the Congdon site index (S44) gives JURY, St John's Church.
+- Births, Adelaide, father Edward CONGDON:
+  - Adelaide Elizabeth Ann, 1870, 88/415
+  - Daniel James Farmar, 1873, 126/385
+  - James George, 1876, 160/245
+  - James Mark, 1877, 177/456
+  - Edward Randolph, 1879, 215/190
+  - Fanny, 1881, 255/74
+  - Lavinia Rosina, 1883, 301/60
+  - Reuben Cheveley, 1885, 358/52
+- RULING: Edward Randolph was born at Adelaide, not Fitzroy (the Victorian death index is wrong on this).
+- Newspaper death notices: Daniel Edward Fairbairn Congdon (1882) and Edward Charles Keen Congdon (1886). INFERENCE: children who died young.
+- Edward Congdon:
+  - City of Adelaide citizens' rolls 1881, 1882, 1884, 1885, 1886; electoral roll adjustment 1887; unclaimed letters 1874 and 1879.
+  - An entry in the Biographical Index of South Australians (all details members only).
+- Ship arrivals 1839: William, Sophia, James, Timothy and Elizabeth Congdon. Ship, date and source are members only.
+
+Not found:
+- Edward Congdon's birth (SA registration began 1842).
+- Sophia Jury's birth: not in the SA index 1844-56 under Sophia. Jury families: Edward Jury had children from 1845, Richard Jury from 1849, and others. Edward Jury arrived in 1840 and James Jury in 1839.
+
+Paid options (not bought; ask the user):
+- Genealogy SA membership, $132 a year: shows all member-only fields (ship names, arrival dates, ages, the Biographical Index entry).
+- Single lookup: $29.70 for non-members.
+- SA marriage certificate for 1867: would give ages, fathers' names, and possibly birthplaces.

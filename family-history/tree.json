@@ -226,7 +226,7 @@
     "S44": {
       "title": "Congdon / Truscott Genealogy (G. Congdon), \"Other Congdons: Edward Congdon, SA and Vic\", a descendant tree compiled from state indexes",
       "url": "https://genealogy.congdon.family/others/congdon-odt05.php",
-      "note": "read; the compiler says certificates should be obtained to confirm it"
+      "note": "read; the compiler says certificates should be obtained to confirm it; its South Australia page gives the 1867 marriage at St John's Church, Adelaide"
     },
     "S45": {
       "title": "Vital Records of Groton, Massachusetts, to the end of the year 1849, vol. 1 (births)",
@@ -237,6 +237,11 @@
       "title": "Dixon Evening Telegraph (Dixon, Illinois), 6 March 1888: marriage licences",
       "url": "https://archive.org/details/dixon-evening-telegraph-1888-03-06",
       "note": "read (OCR text)"
+    },
+    "S47": {
+      "title": "Genealogy SA, Online Database Search: South Australian birth and marriage registrations, newspaper death notices, ship passenger arrivals, Biographical Index of South Australians, and other records (free index fields only)",
+      "url": "https://www.genealogysa.org.au/resources/online-database-search",
+      "note": "searched by Claude, 13 Dec 2026; member-only fields not seen"
     }
   },
   "people": [
@@ -784,9 +789,14 @@
       "relation": "great-grandfather",
       "facts": [
         {
-          "text": "Born at Fitzroy, son of Edward Congdon and Sophia Jury; died at Williamstown in 1953 aged 74 (reg. 11732/1953).",
+          "text": "Died at Williamstown in 1953 aged 74 (reg. 11732/1953); the death index names his parents as Edward Congdon and Sophia Jury and gives his birthplace as Fitzroy.",
           "rating": "Probable",
           "src": "S11"
+        },
+        {
+          "text": "Birth registered at Adelaide, South Australia, in 1879 (book 215, page 190), father Edward Congdon. The unusual name and the father's name both match, so the Fitzroy birthplace in his Victorian death entry is probably wrong (INFERENCE: the informant at his death may not have known).",
+          "rating": "Probable",
+          "src": "S47"
         },
         {
           "text": "Married Olive Grace Mouchemore in Victoria in 1914.",
@@ -799,7 +809,7 @@
           "src": "S11"
         },
         {
-          "text": "A compiled tree gives his birth as Adelaide, 1879, where his older brothers and sisters were born; his Victorian death entry says Fitzroy. One of the two is wrong. The same tree gives a first marriage in 1908 to Hilda Jane Hannaford, who died in 1911, with a daughter born in 1909.",
+          "text": "A compiled tree gives a first marriage in 1908 to Hilda Jane Hannaford, who died in 1911, with a daughter born in 1909.",
           "rating": "Uncertain",
           "src": "S44"
         }
@@ -845,18 +855,38 @@
           "src": "S11"
         },
         {
-          "text": "Born about 1840; married Sophia Grace Molkin Jury at Adelaide, South Australia, in 1867. Their children were born in Adelaide from 1870 to 1885 and at Footscray, Victoria, from 1888.",
-          "rating": "Uncertain",
-          "src": "S44"
-        },
-        {
           "text": "An Edw. Congdon died at Footscray in 1915 aged 76 (reg. 1433/1915); parents not stated. INFERENCE: probably this Edward, as the age fits a birth about 1839-40 and the family lived at Footscray.",
           "rating": "Uncertain",
           "src": "S11"
+        },
+        {
+          "text": "Married Sophia at Adelaide in 1867 (marriage registration book 72, page 290; the bride's surname is shown to members only). The Congdon family site's index gives her surname as Jury and the church as St John's, Adelaide.",
+          "rating": "Probable",
+          "src": "S47"
+        },
+        {
+          "text": "Eight children's births are registered at Adelaide with father Edward Congdon: Adelaide Elizabeth Ann (1870), Daniel James Farmar (1873), James George (1876), James Mark (1877), Edward Randolph (1879), Fanny (1881), Lavinia Rosina (1883) and Reuben Cheveley (1885).",
+          "rating": "Probable",
+          "src": "S47"
+        },
+        {
+          "text": "Newspaper death notices for a Daniel Edward Fairbairn Congdon (1882) and an Edward Charles Keen Congdon (1886) are indexed; INFERENCE: probably children of Edward and Sophia who died young, as the names Edward, Daniel and Keen recur in this family.",
+          "rating": "Uncertain",
+          "src": "S47"
+        },
+        {
+          "text": "An Edward Congdon is on the City of Adelaide citizens' rolls in 1881-86 and in an electoral roll adjustment of 1887, just before the family appears at Footscray, Victoria.",
+          "rating": "Probable",
+          "src": "S47"
+        },
+        {
+          "text": "Born about 1840. His children were born at Footscray, Victoria, from 1888.",
+          "rating": "Uncertain",
+          "src": "S44"
         }
       ],
       "dates": "c.1840-?",
-      "open": "His birthplace and when he came to Australia. The surname is common in Cornwall and Devon, but no record yet says where he was born."
+      "open": "Where he was born. No Edward Congdon birth is in the South Australian index, but registration there began only in 1842. A William, Sophia, James, Timothy and Elizabeth Congdon arrived in South Australia in 1839 (ship and birthplaces members only); INFERENCE, untested: if this William was Edward's father, Edward may have been born at sea or in Adelaide about 1840. Genealogy SA's Biographical Index of South Australians has an entry for him, with members-only life details."
     },
     {
       "id": "P25",
@@ -878,7 +908,8 @@
           "src": "S44"
         }
       ],
-      "dates": "c.1850-1905"
+      "dates": "c.1850-1905",
+      "open": "Her birth. No Sophia Jury birth is in the South Australian index for 1844-56. Several Jury families were in Adelaide from about 1840; Richard Jury's daughters Lavinia (1851) and Rosa Ellen (1855) share names with Sophia's daughter Lavinia Rosina, a possible lead (INFERENCE, not a link)."
     },
     {
       "id": "P26",
@@ -1994,7 +2025,8 @@
           "rating": "Uncertain",
           "src": "S44"
         }
-      ]
+      ],
+      "open": "Whether he is the William Congdon who arrived in South Australia in 1839 with a Sophia, James, Timothy and Elizabeth Congdon."
     }
   ],
   "unlinked": [
