@@ -242,6 +242,11 @@
       "title": "Genealogy SA, Online Database Search: South Australian birth and marriage registrations, newspaper death notices, ship passenger arrivals, Biographical Index of South Australians, and other records (free index fields only)",
       "url": "https://www.genealogysa.org.au/resources/online-database-search",
       "note": "searched by Claude, 13 Dec 2026; member-only fields not seen"
+    },
+    "S48": {
+      "title": "M*CH*MORE One-Name Study, Tree 13: Descendants of Thomas (Blackawton 170x), compiled from Devon parish registers, censuses, crew lists and Victorian records",
+      "url": "https://mitchelmore.one-name.net/families/trees/tree13.htm",
+      "note": "read in full, 13 Dec 2026; text saved in Documents/Mitchelmore_study_Tree13_text.txt; original registers not seen"
     }
   },
   "people": [
@@ -926,11 +931,23 @@
           "src": "S9"
         },
         {
-          "text": "Son of Daniel White Mouchemore (born Dartmouth, England) and Elizabeth Caroline Mouritz (born Dublin 1822, died Queenscliff 1904). INFERENCE from the Mitchelmore study.",
-          "rating": "Uncertain",
-          "src": "S9"
+          "text": "Died at Geelong in 1911 aged 53 (reg. 13145/1911, indexed as Danl MOUCHIMORE); parents Danl Mouchimore and Carol (Caroline) Mouritz.",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "Son of Daniel Laverance Mouchemore, born 1858 at Mordialloc, where his brothers Henry Brooks (1856) and William Brooks (1862) and sister Eliza White (1860) were also born. A Queenscliff fisherman; married Mary Carver at Drysdale on 3 April 1880; died 4 November 1911 and buried in the Methodist Cemetery, Queenscliff, on a memorial that also names his wife Mary.",
+          "rating": "Probable",
+          "src": "S48"
+        },
+        {
+          "text": "Helped save a seaman swept overboard in March 1886; one of the Queenscliff lifeboat crew that rescued the crew of the Gange in July 1887, and of the crew that went to the Alert when she sank off Sorrento in December 1893. Lived in Fish Street (1903) and Bay Street (1909), Queenscliff.",
+          "rating": "Probable",
+          "src": "S48"
         }
-      ]
+      ],
+      "dates": "1858-1911",
+      "open": "His mother. His death entry names Caroline Mouritz, but she was married to Thomas Longridge Wayth until 1856 and married Daniel's father only in 1870; the surname study asks whether the older children had a different mother, possibly a Brooks."
     },
     {
       "id": "P27",
@@ -1931,31 +1948,37 @@
     },
     {
       "id": "P71",
-      "name": "Daniel White Mouchemore",
+      "name": "Daniel Laverance Mouchemore",
       "side": "congdon",
       "gen": 6,
       "living": false,
-      "rating": "Uncertain",
-      "dates": "c.1828-1890",
-      "relation": "3x great-grandfather (INFERENCE: father of Daniel)",
+      "rating": "Probable",
+      "dates": "1827-1890",
+      "relation": "3x great-grandfather (Daniel's father; the emigrant)",
       "facts": [
         {
-          "text": "Born at Dartmouth, Devon, England.",
-          "rating": "Uncertain",
-          "src": "S9"
+          "text": "Born at Dartmouth, Devon, on 22 May 1827; baptised at St Petrox, Dartmouth, 2 September 1827. A mariner at 14, living with his parents in Bears Cove Lane, Dartmouth (1841 census); sailed on the Lewis and Camilla in 1843-44; in Liverpool in 1851; issued a seaman's register ticket in 1854.",
+          "rating": "Probable",
+          "src": "S48"
         },
         {
-          "text": "Died at Queenscliff in 1890 aged 62; parents Wm Cole Mouchemore and Grace Laurence White (reg. 17262/1890).",
+          "text": "In Victoria by the later 1850s (a ship letter was waiting for him at the Melbourne GPO in 1858); his children were born at Mordialloc from 1856 and at Queenscliff from 1865. A fisherman at Queenscliff, where he married Elizabeth Caroline Mouritz, widow of Thomas Longridge Wayth, on 29 June 1870.",
+          "rating": "Probable",
+          "src": "S48"
+        },
+        {
+          "text": "Died at Queenscliff on 22 December 1890 aged 62 (reg. 17262/1890); the death index names his parents as Wm Cole Mouchemore and Grace Laurence White. Buried in the Methodist Cemetery, Queenscliff.",
           "rating": "Probable",
           "src": "S11"
         },
         {
-          "text": "Father, with Elizabeth Mouritz, of William (born Mordialloc 1862, died Queenscliff 1895), and of Peter and John Whyet, whose death entries name their mother as Caroline Moritz or Mouritz.",
+          "text": "Father, with Elizabeth Mouritz, of William (born Mordialloc 1862), and of Peter and John White, whose death entries name their mother as Caroline Moritz or Mouritz.",
           "rating": "Probable",
           "src": "S11"
         }
       ],
-      "open": "A record naming him as father of Daniel who married Mary Carver; and when he sailed for Victoria."
+      "open": "When and on which ship he reached Victoria.",
+      "also": "Daniel White Mouchemore; Daniel Lawrence Mouchemore"
     },
     {
       "id": "P72",
@@ -1964,18 +1987,23 @@
       "gen": 6,
       "living": false,
       "rating": "Uncertain",
-      "dates": "1822-1904",
-      "relation": "3x great-grandmother (INFERENCE)",
+      "dates": "c.1822-1904",
+      "relation": "3x great-grandmother? (named as Daniel's mother in his death entry; see note)",
       "facts": [
         {
-          "text": "Born in Dublin in 1822; died at Queenscliff in 1904.",
-          "rating": "Uncertain",
-          "src": "S9"
+          "text": "Born in Ireland about 1822, daughter of David Mouritz (the study's earlier Victorian extracts give Dublin). Married first Thomas Longridge Wayth at St James, Melbourne, on 1 March 1843; he died in 1856. Married Daniel Mouchemore at Queenscliff on 29 June 1870. Known as Caroline. Died in Bridge Street, Queenscliff, on 15 October 1904 aged 82.",
+          "rating": "Probable",
+          "src": "S48"
         },
         {
-          "text": "The Mitchelmore study also quotes a source giving Daniel White Mouchemore's wife as Elizabeth Caroline Wayth; whether that was an earlier married name is not known.",
+          "text": "Named as mother of Daniel (d. 1911), William (d. 1895) and Peter (d. 1946) in their Victorian death entries.",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "INFERENCE (the surname study's): as the children were born before her 1870 marriage to Daniel, and while her first husband was alive in the case of the eldest, she may not have been the mother of all of them. Not resolved.",
           "rating": "Uncertain",
-          "src": "S9"
+          "src": "S48"
         }
       ]
     },
@@ -1985,31 +2013,44 @@
       "side": "congdon",
       "gen": 7,
       "living": false,
-      "rating": "Uncertain",
-      "relation": "4x great-grandfather (INFERENCE)",
+      "rating": "Probable",
+      "relation": "4x great-grandfather",
       "facts": [
         {
           "text": "Named as father of Daniel Mouchemore in Daniel's 1890 death entry.",
-          "rating": "Uncertain",
+          "rating": "Probable",
           "src": "S11"
+        },
+        {
+          "text": "Baptised at St Saviour, Dartmouth, 3 October 1787. At 15 a ship's boy on the schooner Times of Dartmouth (1802). Married Grace Laverance at St Saviour, Dartmouth, on 8 March 1809, her brother Daniel Laverance a witness. A gunner's mate on HMS Teazer in 1812; in 1814 a seaman on HMS Security, taken prisoner in the Napoleonic Wars and held at Brest. Mate on the Bellona in 1829; a mariner in Bears Cove Lane, Dartmouth, in 1841. A widowed pauper in the Totnes Union Workhouse in 1851; died there in 1853 aged 66 and buried at St Saviour, Dartmouth.",
+          "rating": "Probable",
+          "src": "S48"
         }
-      ]
+      ],
+      "dates": "1787-1853"
     },
     {
       "id": "P74",
-      "name": "Grace Lawrence White",
+      "name": "Grace Laverance",
       "side": "congdon",
       "gen": 7,
       "living": false,
-      "rating": "Uncertain",
-      "relation": "4x great-grandmother (INFERENCE)",
+      "rating": "Probable",
+      "relation": "4x great-grandmother",
       "facts": [
         {
-          "text": "Named as mother of Daniel Mouchemore in Daniel's 1890 death entry (spelled Grace Laurence White).",
-          "rating": "Uncertain",
+          "text": "Named as mother of Daniel Mouchemore in his 1890 death entry, as Grace Laurence White.",
+          "rating": "Probable",
           "src": "S11"
+        },
+        {
+          "text": "Baptised at Stokenham, Devon, 6 December 1785, daughter of William and Joanna Laverance; her parents had married at Stokenham on 20 July 1785, her mother being Joanna White. The study takes the 'White' in her son's death entry to come from her mother; several grandchildren carry White as a middle name. A servant in Bears Cove Lane, Dartmouth, in 1841; buried at St Saviour, Dartmouth, aged 58 (registered 1843-44).",
+          "rating": "Probable",
+          "src": "S48"
         }
-      ]
+      ],
+      "also": "Grace Lawrence White (her son's 1890 death entry)",
+      "dates": "1785-c.1843"
     },
     {
       "id": "P75",
@@ -2027,6 +2068,140 @@
         }
       ],
       "open": "Whether he is the William Congdon who arrived in South Australia in 1839 with a Sophia, James, Timothy and Elizabeth Congdon."
+    },
+    {
+      "id": "P76",
+      "name": "Peter Muchamore",
+      "also": "Mouchemore",
+      "side": "congdon",
+      "gen": 8,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1762-before 1801",
+      "relation": "5x great-grandfather",
+      "facts": [
+        {
+          "text": "Baptised at St Petrox, Dartmouth, 1 November 1762 as 'Peter Muchmore Cole, son of Elizabeth Cole', before his parents married; afterwards known by his father's surname. At 15, in 1776, a seaman on the Sally from Dartmouth to Fermeuse, Newfoundland. Married Margaret Farleigh at St Petrox on 6 April 1786. From 1790 to 1796 master of the brig Little Harry, trading between Dartmouth, Newfoundland, Spain, Portugal and Ireland. Died before 1801.",
+          "rating": "Probable",
+          "src": "S48"
+        }
+      ]
+    },
+    {
+      "id": "P77",
+      "name": "Margaret Farleigh",
+      "side": "congdon",
+      "gen": 8,
+      "living": false,
+      "rating": "Probable",
+      "relation": "5x great-grandmother",
+      "facts": [
+        {
+          "text": "Married Peter Mouchemore at St Petrox, Dartmouth, in 1786; as his widow married Nicholas Waymouth of Harberton at St Saviour, Dartmouth, on 31 March 1801.",
+          "rating": "Probable",
+          "src": "S48"
+        }
+      ]
+    },
+    {
+      "id": "P78",
+      "name": "Peter Michelmore",
+      "side": "congdon",
+      "gen": 9,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1738-1765",
+      "relation": "6x great-grandfather",
+      "facts": [
+        {
+          "text": "Baptised at Blackawton, Devon, 2 May 1738, son of Thomas Michaelmore. A mariner; banns with Elizabeth Cole read at Blackawton in 1759; married her there on 3 April 1763. Buried at Blackawton 30 December 1765.",
+          "rating": "Probable",
+          "src": "S48"
+        }
+      ]
+    },
+    {
+      "id": "P79",
+      "name": "Elizabeth Cole",
+      "side": "congdon",
+      "gen": 9,
+      "living": false,
+      "rating": "Probable",
+      "relation": "6x great-grandmother",
+      "facts": [
+        {
+          "text": "Mother of Peter, baptised at Dartmouth in 1762 under her surname; married Peter Michelmore at Blackawton in 1763.",
+          "rating": "Probable",
+          "src": "S48"
+        }
+      ]
+    },
+    {
+      "id": "P80",
+      "name": "Thomas Michaelmore",
+      "side": "congdon",
+      "gen": 10,
+      "living": false,
+      "rating": "Probable",
+      "dates": "170x-1772",
+      "relation": "7x great-grandfather",
+      "facts": [
+        {
+          "text": "Born in the 1700s; married Richord Tolchard at Blackawton on 28 December 1731; living at Stokenham in 1732; buried at Blackawton 3 June 1772. The earliest known ancestor in this line; the study notes DNA results suggest this family has a different origin from the other Michelmore lines of the South Hams.",
+          "rating": "Probable",
+          "src": "S48"
+        }
+      ]
+    },
+    {
+      "id": "P81",
+      "name": "Richord Tolchard",
+      "also": "Toulsheard",
+      "side": "congdon",
+      "gen": 10,
+      "living": false,
+      "rating": "Probable",
+      "dates": "1707-1778",
+      "relation": "7x great-grandmother",
+      "facts": [
+        {
+          "text": "Baptised at Blackawton 1 June 1707, 'dafter of Richard' Tolchard; married Thomas Michaelmore there in 1731; buried there 15 October 1778.",
+          "rating": "Probable",
+          "src": "S48"
+        }
+      ]
+    },
+    {
+      "id": "P82",
+      "name": "William Laverance",
+      "side": "congdon",
+      "gen": 8,
+      "living": false,
+      "rating": "Probable",
+      "relation": "5x great-grandfather",
+      "facts": [
+        {
+          "text": "Married Joanna White at Stokenham, Devon, on 20 July 1785; father of Grace (baptised there in December 1785) and of Daniel.",
+          "rating": "Probable",
+          "src": "S48"
+        }
+      ]
+    },
+    {
+      "id": "P83",
+      "name": "Joanna White",
+      "side": "congdon",
+      "gen": 8,
+      "living": false,
+      "rating": "Probable",
+      "relation": "5x great-grandmother",
+      "facts": [
+        {
+          "text": "Married William Laverance at Stokenham on 20 July 1785.",
+          "rating": "Probable",
+          "src": "S48"
+        }
+      ]
     }
   ],
   "unlinked": [

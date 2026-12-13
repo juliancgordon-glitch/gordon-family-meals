@@ -386,3 +386,25 @@ Paid options (not bought; ask the user):
 - Genealogy SA membership, $132 a year: shows all member-only fields (ship names, arrival dates, ages, the Biographical Index entry).
 - Single lookup: $29.70 for non-members.
 - SA marriage certificate for 1867: would give ages, fathers' names, and possibly birthplaces.
+
+## Round 33: the Mouchemore line to Devon
+
+Sources: Victorian BDM index searched again (S11), and the M*CH*MORE one-name study, Tree 13 (S48). Tree 13 was read in full and its text saved to Documents/Mitchelmore_study_Tree13_text.txt.
+
+- KEY: the Victorian index has the death of Danl MOUCHIMORE at Geelong in 1911, aged 53 (13145/1911), with parents Danl and Carol MOURITZ. Tree 13 makes this Daniel (b. 1858 Mordialloc, fisherman) the husband of Mary Carver. It says he married her at Drysdale on 3 Apr 1880, died 4 Nov 1911, and is buried at the Queenscliff Methodist Cemetery on a memorial naming his wife Mary.
+  - RULING: Daniel jr is the son of Daniel Laverance Mouchemore. Rated Probable: the death index's parents and the memorial with wife Mary are two independent details.
+  - His mother is open. Caroline Mouritz was Mrs Wayth until 1856 and married Daniel sr only in 1870, and the study questions whether she was the mother of the older children.
+- Correction: Daniel sr's mother was Grace LAVERANCE (bapt. Stokenham 6 Dec 1785, daughter of William and Joanna). "Grace Lawrence White" in the 1890 death index combines her surname with her mother's maiden name (Joanna White). P74 is renamed.
+- Line per Tree 13 (Probable; registers not seen here):
+  - Thomas Michaelmore (m. 1731 Blackawton, Richord Tolchard)
+  - Peter Michelmore (bapt. 1738, mariner; m. 1763 Elizabeth Cole)
+  - Peter Muchamore (bapt. 1762 Dartmouth; master of the brig Little Harry 1790-96; m. 1786 Margaret Farleigh)
+  - William Cole Mouchemore (bapt. 1787; RN, prisoner at Brest 1814; d. 1853 Totnes workhouse; m. 1809 Grace Laverance)
+  - Daniel Laverance Mouchemore (b. 22 May 1827 Dartmouth; d. 22 Dec 1890 Queenscliff)
+  - Daniel (1858-1911)
+  - Olive Grace (1887-1946)
+- Added P76-P83. Updated P26, P71-P74.
+- Open:
+  - Daniel Laverance's ship to Victoria;
+  - the mother of his older children;
+  - Elizabeth Caroline Mouritz's Irish origin (father David Mouritz).
