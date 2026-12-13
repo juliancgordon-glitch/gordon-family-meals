@@ -1,6 +1,6 @@
 {
   "project": "Gordon and Congdon family history",
-  "updated": "13 Dec 2026, round 17",
+  "updated": "13 Dec 2026, round 18",
   "rating_scale": {
     "Confirmed": "an image, or two independent records that agree",
     "Probable": "an index, transcript or notice matching on two or more details",
@@ -362,7 +362,7 @@
           "src": "S9"
         },
         {
-          "text": "Died 1946, aged 58.",
+          "text": "Died 15 April 1946 aged 58, late of Williamstown (one index gives her first name as Alice).",
           "rating": "Probable",
           "src": "S9"
         }
@@ -443,10 +443,12 @@
       "living": false,
       "rating": "Family",
       "relation": "maternal grandfather",
-      "open": "Not yet found in a record. Possibly a son of Edward Randolph Congdon and Olive Grace Mouchemore (INFERENCE: family memory of Mouchemore; Anne's brothers Edward and Geoffrey share their names). Test: Victorian birth index, Congdon with mother Mouchemore, about 1920-28.",
+      "open": "No birth record found yet. Probably a son of Edward Randolph Congdon and Olive Grace Mouchemore (INFERENCE: their children were born at Williamstown 1914-24; the family remembers the Mouchemore name; Anne's brothers Edward and Geoffrey share their names). Test: Victorian birth index, Congdon, mother Mouchemore, 1924-26; or the WWII nominal roll.",
       "memory": [
+        "Born about 1925 in Williamstown.",
         "The Congdons were connected to the Mouchemores."
-      ]
+      ],
+      "dates": "b. c.1925"
     },
     {
       "id": "P6",

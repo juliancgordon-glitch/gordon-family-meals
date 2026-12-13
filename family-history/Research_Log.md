@@ -183,3 +183,13 @@ Found (all from search snippets; Mitchelmore one-name study pages and genealogy.
 
 INFERENCE (Uncertain): Anne's father John Congdon may be a son of Edward Randolph Congdon and Olive Grace Mouchemore. For: the family memory of Mouchemore; Anne's brothers are named Edward and Geoffrey, the names of this couple and their son. Against/unknown: no John Congdon birth to this couple found yet.
 Test: Victorian BDM birth index, surname Congdon, mother's name Mouchemore, about 1920-1928 (check the index's current end year).
+
+## Round 18 (13 Dec 2026)
+New FAMILY MEMORY: John Congdon was born about 1925 in Williamstown.
+This fits Edward Randolph and Olive Grace Congdon, whose known children were born at Williamstown 1914-1924.
+
+Searches:
+1. Congdon + Mouchemore + Williamstown birth 1925-27: no John found. Found a death announcement (Mitchelmore study, newspapers page, snippet): "Alice Grace CONGDON née MOUCHEMORE", died 15 Apr 1946, Victoria, aged 58, late of Williamstown. INFERENCE: the same woman as Olive Grace (same age and year as the earlier snippet; "Alice" probably a transcription or snippet error). Unresolved; check the image.
+2. John Congdon born 1925 Williamstown, service or death: not found.
+3. WWII nominal roll: not searched directly (DVA site not reachable here). A John born 1925 could have served in 1943-45; the roll gives birth date, birthplace and next of kin.
+Rating of John as son of Edward Randolph and Olive Grace: still Uncertain, but now supported by place (Williamstown), date (children 1914-24, John about 1925), the family name Mouchemore and the names Edward and Geoffrey among Anne's brothers.
