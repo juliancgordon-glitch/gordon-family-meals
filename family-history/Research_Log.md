@@ -480,3 +480,13 @@ Told: Geoffrey drowned in Port Phillip Bay; there were newspaper articles about 
 Found: PROV Inquest Deposition Files, VPRS 24/P0000, 1957/497, "Geoffrey Mouchemore Congdon: Inquest", hearing 11 April 1957, Coroners Court Melbourne, cause of death "Drowned" (S58). The file is paper, open, held at North Melbourne; not seen. Copies are a paid service; not ordered.
 
 Not searched: Trove. Its API needs a key and the website has a bot check. The Age and the Williamstown Chronicle are on Trove only to 1954; The Argus runs to 19 January 1957, so it may carry the drowning report.
+
+## Round 39: The Argus, 12 January 1957 (13 Dec 2026)
+
+Supplied by the user from Trove: The Argus, Sat 12 Jan 1957, p. 7, "Widow's lone struggle" (S59).
+
+Facts: Mrs. Geoff Congdon, 27, of Twyford St, Williamstown; husband drowned Thursday night [10 Jan 1957, agrees with the death index and S58] after falling out of a rowing boat off Williamstown; five children named Teddy, Anne, Allison, Jamie and Robert (youngest six weeks); sister-in-law Mrs. J. Ewart helping; six-roomed home being bought under the War Service Homes scheme. Ages of the living children are not copied into the tree.
+
+Checked: Victorian marriage index, Congdon 1930-1960, for Geoffrey's sisters: Mona Grace m. Thomas Lawn Deller 1938 (13660); Helen Mary m. Jas Alex Robertson 1942 (11716); Keenie Sophia m. Dedrick Geo Dyson 1940 (16800); Joan Olive m. Augustus Wm Hewet 1947 (10348). No Congdon-Ewart marriage. INFERENCE: "Mrs. J. Ewart" may be Mrs. Joan Hewet.
+
+To ask the family: the article's baby Robert; the family list of Anne's siblings has Geoffrey and Jeannie but no Robert.

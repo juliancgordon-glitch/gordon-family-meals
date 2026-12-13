@@ -297,6 +297,11 @@
    "title": "Public Record Office Victoria, Inquest Deposition Files (VPRS 24/P0000), item 1957/497: Geoffrey Mouchemore Congdon",
    "url": "https://prov.vic.gov.au/search-the-collection",
    "note": "catalogue entry read via the PROV public API, 13 Dec 2026; the paper file is open to the public but has not been seen"
+  },
+  "S59": {
+   "title": "The Argus (Melbourne), Saturday 12 January 1957, p. 7: \"Widow's lone struggle\"",
+   "url": "https://trove.nla.gov.au/newspaper/",
+   "note": "article text found on Trove and supplied by the user, 13 Dec 2026"
   }
  },
  "people": [
@@ -1065,6 +1070,11 @@
      "text": "The family remembers that he drowned in Port Phillip Bay, leaving Margaret a widow.",
      "rating": "Family",
      "src": "S58"
+    },
+    {
+     "text": "Drowned on the night of Thursday 10 January 1957 when he fell out of a rowing boat off Williamstown. He and Margaret were buying a six-roomed house in Twyford Street, Williamstown, under the War Service Homes scheme.",
+     "rating": "Confirmed",
+     "src": "S59"
     }
    ]
   },
@@ -1098,13 +1108,18 @@
      "text": "Notice headed (Congdon, Leon, Hall) Woolridge; wife of the late Ken.",
      "rating": "Probable",
      "src": "S6"
+    },
+    {
+     "text": "Reported in January 1957 as Mrs. Geoff Congdon, aged 27, of Twyford Street, Williamstown, left with five young children: Teddy, Anne, Allison, Jamie and Robert, the youngest six weeks old. A welfare centre sister had called, and her sister-in-law, Mrs. J. Ewart, was helping her. Quoted: \"I haven't even thought about tomorrow, yet\" and \"I don't know what to do.\"",
+     "rating": "Confirmed",
+     "src": "S59"
     }
    ],
    "memory": [
     "Maiden name Hall.",
     "Lived in Clunes, near Ballarat."
    ],
-   "open": "Born about 1929 (INFERENCE from age at death). Parents not yet found: her 1950 marriage certificate would name them. Newspaper articles about her after Geoffrey drowned in 1957 are remembered but not yet found: The Age for 1957 is not on Trove, and Trove searches need an API key."
+   "open": "Born about 1929 (aged 27 in January 1957). Parents not yet found: her 1950 marriage certificate would name them, and a 1950 wedding report may too. The 1957 article names a baby Robert; the family list of Anne's siblings has Geoffrey and Jeannie but no Robert (to ask the family). Mrs. J. Ewart, \"sister-in-law\": none of Geoffrey's four sisters married an Ewart by 1957 in the Victorian index, but Joan Olive Congdon married Augustus William Hewet in 1947 (INFERENCE: \"Mrs. J. Ewart\" may be Mrs. Joan Hewet, misheard)."
   },
   {
    "id": "P4",
