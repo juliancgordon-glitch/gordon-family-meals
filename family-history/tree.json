@@ -182,6 +182,46 @@
       "title": "Wikipedia, Alfred O. P. Nicholson",
       "url": "https://en.wikipedia.org/wiki/Alfred_O._P._Nicholson",
       "note": "read"
+    },
+    "S36": {
+      "title": "Maine Farmer, 2 August 1900: dedication of the Stimson Memorial Library, Gray, Maine",
+      "url": "https://archive.org/details/sim_maine-farmer_1900-08-02_68_40",
+      "note": "read (OCR text)"
+    },
+    "S37": {
+      "title": "Newton Graphic (Newton, Mass.), 21 and 28 June 1907: death and funeral of Martin W. Stimson",
+      "url": "https://archive.org/details/NewtonGraphicJun_1907_1",
+      "note": "read (OCR text of the June 1907 issues)"
+    },
+    "S38": {
+      "title": "Society, Sons of the Revolution in California, The Spirit of Patriotism (1915), p. 247: lineage of Marshall Stimson from David Marshall",
+      "url": "https://archive.org/details/spiritofpatrioti00sonsiala",
+      "note": "read"
+    },
+    "S39": {
+      "title": "Historical Society of Southern California Quarterly: \"In Memory: Marshall Stimson\"",
+      "url": "https://archive.org/details/historicalsociet34hist",
+      "note": "read"
+    },
+    "S40": {
+      "title": "DAR Lineage Book, vol. 25, no. 24290: Mrs. Mary Stimson Stutson (granddaughter of Theophilus Stimson and Mary Lawrence)",
+      "url": "https://archive.org/details/lineagebook25daug",
+      "note": "read"
+    },
+    "S41": {
+      "title": "Gray, Maine (history of the town, 1905)",
+      "url": "https://archive.org/details/graynewglouceste00mitch",
+      "note": "read"
+    },
+    "S42": {
+      "title": "Berea College, The Chimes (senior yearbook), 1936 and 1958 (dedication to Julian Huntley Capps, Berea 1925-1958); Kentucky Academy of Science Transactions",
+      "url": "https://archive.org/details/chimes195800bere",
+      "note": "read; other years seen as search hits"
+    },
+    "S43": {
+      "title": "Harvard College class reports: Marshall Stimson, born Cambridge, Mass., 21 May 1876, son of Martin Webster Stimson and Ella Caroline Marshall",
+      "url": "https://archive.org/details/harvardcollegec06goog",
+      "note": "search hit text"
     }
   },
   "people": [
@@ -1149,6 +1189,11 @@
           "text": "Listed in 1934 as wife of Hugh Taylor Gordon II, mother of Marion, John Douglas, Caroline and Hugh.",
           "rating": "Probable",
           "src": "S30"
+        },
+        {
+          "text": "Her brother Marshall Stimson (born 1876) was a Harvard-trained Los Angeles lawyer, a Republican who backed Theodore Roosevelt in 1912, and later president of the Historical Society of Southern California. He married Hugh Jr.'s sister Mary (Marie) Gordon in 1904.",
+          "rating": "Probable",
+          "src": "S39"
         }
       ],
       "memory": [
@@ -1211,11 +1256,32 @@
       "facts": [
         {
           "text": "Marion Louise Stimson was described in 1916 as the daughter of Mrs. Martin Webster Stimson.",
-          "rating": "Probable",
+          "rating": "Confirmed",
           "src": "S33"
+        },
+        {
+          "text": "Father of Marshall Stimson, born at Cambridge, Massachusetts, on 21 May 1876; his wife was Ella Caroline Marshall.",
+          "rating": "Probable",
+          "src": "S43"
+        },
+        {
+          "text": "A partner in Stimson and Woodbury, livery and sale stables in Cambridge in the 1870s. Brought the family to Los Angeles in 1887 and became a pioneer banker there.",
+          "rating": "Probable",
+          "src": "S39"
+        },
+        {
+          "text": "A son of Capt. Theophilus Stimson and Mary Lawrence of Gray, Maine. In 1900 he and his brother Charles M. Stimson of Los Angeles and his sister Mrs. Melville Ingalls gave the town the Stimson Memorial Library in their parents' memory. He was then described as formerly a Los Angeles banker, now owning sale stables for blooded horses in Boston.",
+          "rating": "Probable",
+          "src": "S36"
+        },
+        {
+          "text": "Died at his home in Billings Park, Newton, Massachusetts, on the morning of Friday 21 June 1907, of heart trouble, aged about 68. A native of Gray, Maine; lately eastern representative of the Big Four railroads. Survived by his widow, two daughters and one son. Buried at Forest Hills Cemetery.",
+          "rating": "Confirmed",
+          "src": "S37"
         }
       ],
-      "open": "His dates, and his wife's name. Probably of Newton, Massachusetts (INFERENCE from a Mrs. M. W. Stimson and Miss Marion Stimson there; not yet shown)."
+      "open": "His exact birth date.",
+      "dates": "c.1839-1907"
     },
     {
       "id": "P42",
@@ -1433,6 +1499,322 @@
       "memory": [
         "The family confirms that Alfred Tomlin Capps was a son of Stephen R. Capps and Rhoda Tomlin, and a brother of Edward Capps and Stephen R. Capps Jr."
       ]
+    },
+    {
+      "id": "P52",
+      "name": "Ella Caroline Marshall",
+      "side": "gordon",
+      "gen": 5,
+      "living": false,
+      "rating": "Probable",
+      "relation": "2x great-grandmother (Marion's mother)",
+      "facts": [
+        {
+          "text": "Wife of Martin Webster Stimson; daughter of Moses Mason Marshall and Caroline Draper Newton.",
+          "rating": "Probable",
+          "src": "S38"
+        },
+        {
+          "text": "Came to Los Angeles with her husband and son in 1887. Died in 1942, aged 93; one of the oldest members of the Friday Morning Club and the First Unitarian Church of Los Angeles.",
+          "rating": "Probable",
+          "src": "S39"
+        }
+      ],
+      "dates": "c.1849-1942"
+    },
+    {
+      "id": "P53",
+      "name": "Theophilus Stimson",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "relation": "3x great-grandfather (Martin's father)",
+      "facts": [
+        {
+          "text": "Capt. Theophilus Stimson of Gray, Maine, husband of Mary Lawrence; both natives of Gray. Their children Charles M. Stimson, Martin W. Stimson and Mrs. Melville Ingalls built the Stimson Memorial Library there in their memory, dedicated 28 July 1900.",
+          "rating": "Probable",
+          "src": "S36"
+        },
+        {
+          "text": "Theophilus and Woodbury Stimson made ploughs and axes at Gray for many years.",
+          "rating": "Probable",
+          "src": "S41"
+        }
+      ]
+    },
+    {
+      "id": "P54",
+      "name": "Mary Lawrence",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "relation": "3x great-grandmother (Martin's mother)",
+      "facts": [
+        {
+          "text": "Wife of Theophilus Stimson; daughter of Ephraim Lawrence and Sarah Sartell; granddaughter of Capt. Asa Lawrence.",
+          "rating": "Probable",
+          "src": "S40"
+        }
+      ]
+    },
+    {
+      "id": "P55",
+      "name": "Moses Mason Marshall",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "relation": "3x great-grandfather (Ella's father)",
+      "facts": [
+        {
+          "text": "Son of Moses Marshall and Ruth Whittemore; married Caroline Draper Newton; father of Ella Caroline Marshall.",
+          "rating": "Probable",
+          "src": "S38"
+        }
+      ]
+    },
+    {
+      "id": "P56",
+      "name": "Caroline Draper Newton",
+      "side": "gordon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "relation": "3x great-grandmother (Ella's mother)",
+      "facts": [
+        {
+          "text": "Wife of Moses Mason Marshall; mother of Ella Caroline Marshall.",
+          "rating": "Probable",
+          "src": "S38"
+        }
+      ]
+    },
+    {
+      "id": "P57",
+      "name": "Ephraim Lawrence",
+      "side": "gordon",
+      "gen": 7,
+      "living": false,
+      "rating": "Probable",
+      "relation": "4x great-grandfather (Mary Lawrence's father)",
+      "facts": [
+        {
+          "text": "Son of Asa Lawrence and Abigail King; married Sarah Sartell.",
+          "rating": "Probable",
+          "src": "S40"
+        }
+      ]
+    },
+    {
+      "id": "P58",
+      "name": "Sarah Sartell",
+      "side": "gordon",
+      "gen": 7,
+      "living": false,
+      "rating": "Probable",
+      "relation": "4x great-grandmother (Mary Lawrence's mother)",
+      "facts": [
+        {
+          "text": "Wife of Ephraim Lawrence.",
+          "rating": "Probable",
+          "src": "S40"
+        }
+      ]
+    },
+    {
+      "id": "P59",
+      "name": "Moses Marshall",
+      "side": "gordon",
+      "gen": 7,
+      "living": false,
+      "rating": "Probable",
+      "relation": "4x great-grandfather (Moses Mason Marshall's father)",
+      "facts": [
+        {
+          "text": "Son of David Marshall and Lucy Mason; married Ruth Whittemore.",
+          "rating": "Probable",
+          "src": "S38"
+        }
+      ]
+    },
+    {
+      "id": "P60",
+      "name": "Ruth Whittemore",
+      "side": "gordon",
+      "gen": 7,
+      "living": false,
+      "rating": "Probable",
+      "relation": "4x great-grandmother",
+      "facts": [
+        {
+          "text": "Wife of Moses Marshall.",
+          "rating": "Probable",
+          "src": "S38"
+        }
+      ]
+    },
+    {
+      "id": "P61",
+      "name": "Asa Lawrence",
+      "side": "gordon",
+      "gen": 8,
+      "living": false,
+      "rating": "Probable",
+      "relation": "5x great-grandfather (Revolutionary officer)",
+      "facts": [
+        {
+          "text": "Born at Groton, Massachusetts, 1737; died at Gray, Maine, 1804. Commanded a company of Massachusetts militia at the Lexington Alarm and fought at Bunker Hill under Col. William Prescott; served 1778-79 in Col. Thomas Poor's regiment. Married Abigail King.",
+          "rating": "Probable",
+          "src": "S40"
+        }
+      ],
+      "dates": "1737-1804"
+    },
+    {
+      "id": "P62",
+      "name": "Abigail King",
+      "side": "gordon",
+      "gen": 8,
+      "living": false,
+      "rating": "Probable",
+      "relation": "5x great-grandmother",
+      "facts": [
+        {
+          "text": "Wife of Capt. Asa Lawrence.",
+          "rating": "Probable",
+          "src": "S40"
+        }
+      ]
+    },
+    {
+      "id": "P63",
+      "name": "David Marshall",
+      "side": "gordon",
+      "gen": 8,
+      "living": false,
+      "rating": "Probable",
+      "relation": "5x great-grandfather (Revolutionary soldier)",
+      "facts": [
+        {
+          "text": "Born at Holliston, Massachusetts, 1750; died at Hebron, Maine. A private from Temple, New Hampshire, in Capt. Ezra Towne's company, Col. James Reed's regiment, April to August 1775, and in Col. David Gilman's New Hampshire Continental troops, December 1776 to June 1777. Married Lucy Mason.",
+          "rating": "Probable",
+          "src": "S38"
+        }
+      ],
+      "dates": "b. 1750"
+    },
+    {
+      "id": "P64",
+      "name": "Lucy Mason",
+      "side": "gordon",
+      "gen": 8,
+      "living": false,
+      "rating": "Probable",
+      "relation": "5x great-grandmother",
+      "facts": [
+        {
+          "text": "Wife of David Marshall.",
+          "rating": "Probable",
+          "src": "S38"
+        }
+      ]
+    },
+    {
+      "id": "P65",
+      "name": "Julian Huntley Capps",
+      "side": "gordon",
+      "gen": 4,
+      "living": false,
+      "rating": "Confirmed",
+      "relation": "Martha's uncle (Eleanor's brother)",
+      "facts": [
+        {
+          "text": "Named first among the children in his mother's 1923 obituary; then of Indianapolis.",
+          "rating": "Confirmed",
+          "src": "S22"
+        },
+        {
+          "text": "Professor of chemistry at Berea College, Kentucky, from 1925 to 1958; the senior class dedicated its 1958 yearbook to him: 'We who were acquainted with him will remember him with a certain excitement. We who studied with him will recall the rigors of scholarship.' In spring 1936 he took a semester at Harvard as a student. Also treasurer of the Kentucky Academy of Science.",
+          "rating": "Probable",
+          "src": "S42"
+        }
+      ],
+      "nickname": "Tink",
+      "memory": [
+        "Known as Tink. A professor at Berea College, Kentucky."
+      ]
+    },
+    {
+      "id": "P66",
+      "name": "Robert Miner Capps",
+      "side": "gordon",
+      "gen": 4,
+      "living": false,
+      "rating": "Confirmed",
+      "relation": "Martha's uncle (Eleanor's brother)",
+      "facts": [
+        {
+          "text": "A lieutenant in the army ordnance department in 1918, stationed at Raritan Arsenal, New Jersey, and visiting his parents Mr. and Mrs. Alfred T. Capps.",
+          "rating": "Confirmed",
+          "src": "S24"
+        },
+        {
+          "text": "Born 16 November 1894 at Jacksonville, to Alfred and Anna Capps.",
+          "rating": "Probable",
+          "src": "S18"
+        },
+        {
+          "text": "President of J. Capps and Sons from 1946 until his death in 1968.",
+          "rating": "Probable",
+          "src": "S18"
+        }
+      ],
+      "dates": "1894-1968"
+    },
+    {
+      "id": "P67",
+      "name": "Charles W. Capps",
+      "side": "gordon",
+      "gen": 4,
+      "living": false,
+      "rating": "Confirmed",
+      "relation": "Martha's uncle (Eleanor's brother)",
+      "facts": [
+        {
+          "text": "Returned to Jacksonville in June 1921 after some months of art study in Philadelphia.",
+          "rating": "Confirmed",
+          "src": "S24"
+        },
+        {
+          "text": "Of Wichita, Kansas, in 1923, when his mother died.",
+          "rating": "Confirmed",
+          "src": "S22"
+        }
+      ]
+    },
+    {
+      "id": "P68",
+      "name": "Alfred Tomlin Capps Jr.",
+      "side": "gordon",
+      "gen": 4,
+      "living": false,
+      "rating": "Confirmed",
+      "relation": "Martha's uncle (Eleanor's brother)",
+      "facts": [
+        {
+          "text": "Youngest child named in his mother's 1923 obituary, then living in Jacksonville.",
+          "rating": "Confirmed",
+          "src": "S22"
+        },
+        {
+          "text": "Buried in Diamond Grove Cemetery, Jacksonville; 1905-1985.",
+          "rating": "Probable",
+          "src": "S25"
+        }
+      ],
+      "dates": "1905-1985"
     }
   ],
   "unlinked": [

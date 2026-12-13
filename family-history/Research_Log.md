@@ -319,3 +319,22 @@ FAMILY MEMORY (user, 13 Dec 2026): Alfred Tomlin Capps was a son of Stephen R. C
 RULING: the link Alfred -> Stephen and Rhoda now rests on family knowledge plus three record details (S24, S25). Rating of Stephen and Rhoda stays Probable under the method (Confirmed needs an original record that states it); the inference memo is replaced by family memory.
 Added P50 Edward Capps (1866-1950; S29, S27) and P51 Stephen Reid Capps Jr. (1881-1949; S27) as Alfred's brothers. Stephen Jr.'s children are not named (possibly living descendants' parents; not needed).
 Still wanted: Stephen R. Capps's obituary, Aug 1914, which would name all his children.
+
+## Round 30: the Stimson line and Martha's Capps uncles
+
+- Martin Webster Stimson: native of Gray, Maine, son of Capt. Theophilus Stimson and Mary Lawrence (S36). He was a Cambridge livery partner in the 1870s (S39) and a Los Angeles banker from 1887 (S39). He died at Newton, Mass., on 21 June 1907 (S37).
+- His wife was Ella Caroline Marshall (died 1942, aged 93), daughter of Moses Mason Marshall and Caroline Draper Newton (S38, S39). Marshall Stimson's birth and parents are from the Harvard class report (S43, search hit text only).
+- Revolutionary ancestors:
+  - Asa Lawrence of Groton fought at Bunker Hill (S40).
+  - David Marshall of Holliston served in Reed's NH regiment in 1775 (S38).
+  - Both lineages come from hereditary-society books, so their earlier generations are rated Probable.
+- Martha's uncles:
+  - Julian Huntley "Tink" Capps (user's memory) taught chemistry at Berea College 1925-1958 (S42).
+  - Robert M. Capps was an ordnance lieutenant in 1918 (S24) and ran the mill 1946-68 (S18).
+  - Charles W. Capps studied art in Philadelphia in 1921 (S24) and was of Wichita in 1923 (S22).
+  - Alfred T. Capps Jr. lived 1905-1985 (S25).
+- Left out: an anecdote about Marshall and Marie Gordon that I could not trace to a source text I had read.
+- Open:
+  - Martin's exact birth date;
+  - the names of Martin's second daughter and of Marion's sister;
+  - Julian's dates and family.
