@@ -128,3 +128,16 @@ Searches (all not found):
 3. "John Gordon" Fallbrook avocado grower 1950s-60s: namesakes only (Oliver Atkins, Rudolph Hass, Charley Wolk, Gordon and Peggy Foster). Not linked.
 4. Riverland avocado industry pioneers / Californians: not found.
 Leads not yet tried: Fallbrook Historical Society; California Avocado Society yearbooks (avocadosource.com) for a Gordon of Fallbrook; Fallbrook Enterprise newspaper; Murray Pioneer 1970s (not on Trove; State Library of SA holds it); SA land titles; the 1950 US census (free) for the household near Fallbrook.
+
+## Round 13 (13 Dec 2026)
+New FAMILY MEMORY: John died about 2004-05 (in South Australia). Dalia died a few years ago in Adelaide (so no longer treated as living).
+
+Searches (all not found):
+1. "Dalia Gordon" obituary / death notice / funeral, Adelaide. One unrelated fundraising page (UK charity, living person). Not linked.
+2. "John Gordon" death 2004-05, Renmark/Barmera/Riverland/Overland Corner. Namesakes only (an unnamed Barmera crash victim aged 27, 2005; a Victorian politician d. 1937). Not linked.
+3. Gordon graves, Barmera/Renmark/Berri cemeteries 2004-05. One Gordon only: James William Gordon, d. 11 Jun 1998 aged 81, Barmera (BillionGraves). Different first name; not linked.
+
+Re-reading round 11: a directory listing showed a Dalia Gordon working as a registered nurse in Renmark.
+INFERENCE (Uncertain): the family memory that "Martha was a nurse and died in 2018" may belong to Dalia, who was possibly a nurse and died a few years ago. To ask the family.
+
+Next: Advertiser tributes (Adelaide) for Dalia; Renmark Paringa and Berri Barmera council cemetery searches; SA death certificate for John (eligibility rules apply; check); Find a Grave search Gordon, South Australia, 2004-2005.

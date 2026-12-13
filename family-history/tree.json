@@ -1,6 +1,6 @@
 {
   "project": "Gordon and Congdon family history",
-  "updated": "12 Dec 2026, round 12",
+  "updated": "13 Dec 2026, round 13",
   "rating_scale": {
     "Confirmed": "an image, or two independent records that agree",
     "Probable": "an index, transcript or notice matching on two or more details",
@@ -152,12 +152,13 @@
       ],
       "memory": [
         "Moved the family to South Australia in about the 1970s.",
-        "Died in South Australia.",
         "Remarried in South Australia, to Dalia.",
         "The California farm was near Fallbrook.",
-        "Among the first to irrigate and plant in the Renmark area, particularly near Overland Corner; grew citrus and avocados."
+        "Among the first to irrigate and plant in the Renmark area, particularly near Overland Corner; grew citrus and avocados.",
+        "Died in South Australia in about 2004-05."
       ],
-      "open": "Birth, death and middle name not yet found. No Navy service record found yet. Try the 1950 census near Fallbrook."
+      "open": "Birth, death and middle name not yet found. No Navy service record found yet. Try the 1950 census near Fallbrook.",
+      "dates": "?-c.2005"
     },
     {
       "id": "P3",
@@ -216,12 +217,14 @@
       "name": "Dalia",
       "side": "gordon",
       "gen": 3,
-      "living": true,
+      "living": false,
       "rating": "Family",
       "relation": "John's second wife",
       "memory": [
-        "Married John in South Australia."
-      ]
+        "Married John in South Australia.",
+        "Died a few years ago in Adelaide."
+      ],
+      "open": "Possibly a nurse (INFERENCE from a directory listing; Uncertain). The family memory of Martha as a nurse who died in 2018 may belong to Dalia."
     },
     {
       "id": "P1",
