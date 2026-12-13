@@ -408,3 +408,25 @@ Sources: Victorian BDM index searched again (S11), and the M*CH*MORE one-name st
   - Daniel Laverance's ship to Victoria;
   - the mother of his older children;
   - Elizabeth Caroline Mouritz's Irish origin (father David Mouritz).
+
+## Round 34: the Carver and Barry line
+
+New hosts allowed this round: prov.vic.gov.au, www, api and images. Victorian BDM index searched again.
+
+- Marriage: CARVER Richard and BARRY Catherine, 1857, reg. 1766/1857.
+- Births at Indented Head, parents Richard CARVER and Catherine BARREY/BARRY:
+  - Justan and William, 1858 (6851-6852)
+  - Mary and Catherine, 1860 (2566, 2565)
+  - Richard, 1863 (6376)
+  - Henry, 1865 (826)
+  Mary's 1860 entry matches her 7 Mar 1860 Indented Head birth in the surname study. Probable.
+- Catherine: died Bellarine district 1892, aged 56, father Jno BARRY (5072/1892). Probable.
+- Richard: probably the Richd CARVER who died at Drysdale in 1900 aged 91, parents unknown (7928/1900). INFERENCE, Uncertain. An alternative is Richard CARVER, died 1879 aged 60, born "D.S'HURST". A third Richard (died 1864 aged 42, son of John Smith Carver and Elizabeth) is a different family.
+- Victorian directories 1866, 1869 and 1888 (archive.org): no Richard Carver near the Bellarine.
+- PROV (S49), via the API: no Richard Carver arrival in VPRS 14 or VPRS 947. VPRS 948 is outward passengers, so it does not apply.
+- Catherine Barry, assisted register images read:
+  - Poictiers, Jan 1854 (Bk 9 p. 313, no. 173): single, age 19, Clare, RC, domestic servant; hired in Melbourne.
+  - Admiral Boxer, Mar 1857 (Bk 12 p. 307, no. 268): single, age 19, Cork, RC, general servant; engaged by Mr Thomas Beddison(?) of South Geelong at £26 for 3 months. Row crops saved in Documents/.
+  - Cairngorm, Sep 1855 (Bk 12 p. 129): wife of Michael Barry, so excluded.
+  - The registers give no parents, so no link is made. INFERENCE: the Admiral Boxer woman is the likelier (Geelong, 1857).
+- To settle it: the 1857 Victorian marriage certificate (a paid certificate; not bought) gives birthplaces and parents' names.

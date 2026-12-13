@@ -247,6 +247,11 @@
       "title": "M*CH*MORE One-Name Study, Tree 13: Descendants of Thomas (Blackawton 170x), compiled from Devon parish registers, censuses, crew lists and Victorian records",
       "url": "https://mitchelmore.one-name.net/families/trees/tree13.htm",
       "note": "read in full, 13 Dec 2026; text saved in Documents/Mitchelmore_study_Tree13_text.txt; original registers not seen"
+    },
+    "S49": {
+      "title": "Public Record Office Victoria: Assisted British Immigrants register (VPRS 14) and inward passenger index (VPRS 947), searched by name; register pages read for the Poictiers (Book 9, p. 313, Jan 1854), Cairngorm (Book 12, p. 129, Sep 1855) and Admiral Boxer (Book 12, p. 307, Mar 1857)",
+      "url": "https://prov.vic.gov.au/search-the-collection",
+      "note": "index read via the PROV public API; page images read by Claude; row crops for the Admiral Boxer saved in Documents/"
     }
   },
   "people": [
@@ -962,8 +967,14 @@
           "text": "Born at Drysdale, daughter of Richard Carver and Catherine Barry; died at Queenscliff in 1928 aged 68.",
           "rating": "Probable",
           "src": "S9"
+        },
+        {
+          "text": "Birth registered at Indented Head in 1860 (2566/1860), a twin of Catherine (2565/1860); parents Richard Carver and Catherine Barrey. The surname study gives her birth date as 7 March 1860, at Indented Head.",
+          "rating": "Probable",
+          "src": "S11"
         }
-      ]
+      ],
+      "dates": "1860-1928"
     },
     {
       "id": "P5",
@@ -2200,6 +2211,83 @@
           "text": "Married William Laverance at Stokenham on 20 July 1785.",
           "rating": "Probable",
           "src": "S48"
+        }
+      ]
+    },
+    {
+      "id": "P84",
+      "name": "Richard Carver",
+      "side": "congdon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "relation": "3x great-grandfather (Mary's father)",
+      "facts": [
+        {
+          "text": "Named as Mary Carver's father in her 1928 death entry.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Married Catherine Barry in Victoria in 1857 (reg. 1766/1857). Father of children registered at Indented Head on the Bellarine Peninsula: Justan and William (twins, 1858), Mary and Catherine (twins, 1860), Richard (1863) and Henry (1865).",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "INFERENCE (Uncertain): probably the Richd Carver who died at Drysdale in 1900 aged 91 (reg. 7928/1900; parents not recorded), as Drysdale is the district where his children lived and were baptised. That would put his birth about 1809, nearly thirty years before his wife's. Another Richard Carver, born at 'D.S'hurst' and aged 60, died in 1879 (place not indexed) and cannot yet be ruled out.",
+          "rating": "Uncertain",
+          "src": "S11"
+        }
+      ],
+      "open": "His birthplace and arrival. No Richard Carver is in the PROV assisted-immigrant or inward-passenger indexes; he may have come before 1852, unassisted, or from Van Diemen's Land. Not in the 1866, 1869 or 1888 Victorian directories."
+    },
+    {
+      "id": "P85",
+      "name": "Catherine Barry",
+      "also": "Barrey",
+      "side": "congdon",
+      "gen": 6,
+      "living": false,
+      "rating": "Probable",
+      "dates": "c.1836-1892",
+      "relation": "3x great-grandmother (Mary's mother)",
+      "facts": [
+        {
+          "text": "Named as Mary Carver's mother in her 1928 death entry.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Married Richard Carver in 1857; mother of six children registered at Indented Head, 1858-65 (her surname spelled Barrey in most entries).",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "Died in the Bellarine district in 1892 aged 56 (reg. 5072/1892); father named as John Barry.",
+          "rating": "Probable",
+          "src": "S11"
+        },
+        {
+          "text": "INFERENCE (Uncertain): probably Irish-born. Two single women named Catherine Barry of the right age came as assisted immigrants: one aged 19, from County Clare, on the Poictiers (January 1854), who went into service in Melbourne; and one aged 19, from County Cork, a general servant on the Admiral Boxer (March 1857), engaged by a Mr Thomas Beddison (reading uncertain) of South Geelong. Both were Roman Catholic. The Geelong placement and the year of her marriage make the Admiral Boxer woman the likelier, but neither register names her parents, so this is not a link.",
+          "rating": "Uncertain",
+          "src": "S49"
+        }
+      ],
+      "open": "Which Catherine Barry she was. Her 1857 marriage certificate would give her birthplace and parents' names and settle it."
+    },
+    {
+      "id": "P86",
+      "name": "John Barry",
+      "side": "congdon",
+      "gen": 7,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "4x great-grandfather (Catherine's father)",
+      "facts": [
+        {
+          "text": "Named as Catherine Carver's father in her 1892 death entry (as Jno Barry).",
+          "rating": "Probable",
+          "src": "S11"
         }
       ]
     }
