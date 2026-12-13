@@ -552,3 +552,11 @@ Next: AIF service record of Frank Rogerson Hall (NAA B2455); Frank's birth certi
 - Mary Hogben d. Morwell 1919, given age 98, parents William Hogben and Sarah Elizabeth Divers.
 - No Victorian births for the family; probably born outside Victoria. PROV search found no immigration entry. Archive.org full text found nothing.
 - Added P113 William Howlett, P114 Mary Hogben (gen 6). 113 people.
+
+## Round 48 (13 Dec 2026): Siefkin line
+- archive.org full text (Dixon Evening Telegraph run, county histories). NAA/Find a Grave not used.
+- Portrait and Biographical Record of Lee County (1892), pp. 835-836 (S64): Mathias Lievan, b. Prussia (Rhine) 13 Oct 1813, son of John M. Lievan (grape-grower) and Margaret Lievan; m. (1) Anna M. Mechel, (2) Magdalena Miller; to US 1846 via Havre; Somerset Co., Pa., 11 years; South Dixon sec. 17 from 1 Apr 1857. Children include "Sarah, wife of Deitrick Seifkin, a farmer in O'Brien County, Iowa".
+- Dixon Evening Telegraph: 16 May 1893 (S67) Mathias died 15 May, about 79, 14 children living; 13 Feb 1920 (S65) Rachel Lievan visited sisters Mrs. Berton Ross, Mrs. [D.] R. Siefkin and brother Frank in Kansas; 7 Feb 1939 (S66) Henry Grant Lievan, youngest of 16, survivors Frank (Wichita), Emma Floto, Dell Ross. Three sources agree on the family group.
+- Delta Chi directory 1916 (S68): Forest and George at 407 E. Eighth St, Newton, Kansas. D. R. Siefkin, First National Bank, Newton, 1912-14 (S70, snippets; Uncertain).
+- Dedrick's parents: not found. Candidate family: C. V. and Hero S. Siefkin(s), Harmon Township from about 1857 (S69). Not linked.
+- Added P115 Mathias Lievan, P116 Magdalena Miller (gen 6), P117 John M. Lievan, P118 Margaret Lievan (gen 7). 117 people.

@@ -322,6 +322,41 @@
    "title": "Australian War Memorial, First World War Nominal Roll: Frank Rogerson Hall (R2350240); roll page AWM133 21",
    "url": "https://www.awm.gov.au/collection/R2350240",
    "note": "page scan read by Claude, 13 Dec 2026; copy in Documents/AWM_NominalRoll_Hall_FR.jpg"
+  },
+  "S64": {
+   "title": "Portrait and Biographical Record of Lee County, Illinois (Chicago: Biographical Publishing Co., 1892), pp. 835-836, \"Mathias Lievan\"; also the sketches of John W. Lievan (p. 719) and Jacob Levan (p. 475)",
+   "url": "https://archive.org/details/cu31924028805542",
+   "note": "OCR text read by Claude, 13 Dec 2026"
+  },
+  "S65": {
+   "title": "Dixon Evening Telegraph (Dixon, Ill.), 13 February 1920: \"Friends visit\" (Miss Rachel Lievan returns from two years visiting relatives)",
+   "url": "https://archive.org/details/dixon-evening-telegraph-1920-02-13",
+   "note": "OCR text read; the OCR gives \"Mrs. E. R. Siefkin\""
+  },
+  "S66": {
+   "title": "Dixon Evening Telegraph, 7 February 1939: obituary of Henry Grant Lievan",
+   "url": "https://archive.org/details/dixon-evening-telegraph-1939-02-07",
+   "note": "OCR text read"
+  },
+  "S67": {
+   "title": "Dixon Evening Telegraph, 16 May 1893: death of Mathias Lievan",
+   "url": "https://archive.org/details/dixon-evening-telegraph-1893-05-16",
+   "note": "OCR text read"
+  },
+  "S68": {
+   "title": "Delta Chi Fraternity, Fifth Pocket Directory (1916), Kansas, Newton: Forest DeWitt and George L. Siefkin, 407 E. Eighth St.",
+   "url": "https://archive.org/details/fifthpocketdirec00delt",
+   "note": "OCR text read"
+  },
+  "S69": {
+   "title": "\"History of Harmon Township, Lee County, Illinois\", Journal of the Illinois State Historical Society (1918)",
+   "url": "https://archive.org/details/jstor-40190687",
+   "note": "OCR text read"
+  },
+  "S70": {
+   "title": "Santa Ana Register, 22 October 1914 (quotation signed \"D. R. Siefkin, First National Bank, Newton, Kansas\"); and Comptroller of the Currency annual reports 1912-13 listing D. R. Siefkin",
+   "url": "https://archive.org/details/santa-ana-register-1914-10-22",
+   "note": "search snippets only"
   }
  },
  "people": [
@@ -345,8 +380,24 @@
      "text": "A marriage licence for D. R. Siefkin and Sarah E. Leivan was listed at Dixon, Illinois, in March 1888.",
      "rating": "Probable",
      "src": "S46"
+    },
+    {
+     "text": "In 1892 \"Deitrick Seifkin\" was a farmer in O'Brien County, Iowa, husband of Sarah Lievan.",
+     "rating": "Probable",
+     "src": "S64"
+    },
+    {
+     "text": "A D. R. Siefkin was at the First National Bank of Newton, Kansas, in 1912-14.",
+     "rating": "Uncertain",
+     "src": "S70"
+    },
+    {
+     "text": "In 1916 Forest DeWitt and George L. Siefkin gave their home address as 407 East Eighth Street, Newton, Kansas, so the family had moved from Iowa to Newton by then.",
+     "rating": "Probable",
+     "src": "S68"
     }
-   ]
+   ],
+   "open": "His parents and birthplace. A Siefkin family settled in Harmon Township, Lee County, Illinois, about 1857 (C. V. Siefkin and Hero S. Siefkins, a Civil War soldier), close to the Lievans of South Dixon; Dedrick may belong to it, but no record links him yet (S69). A \"D. R. Siefkin\" of Blue Earth City, Minnesota, shared an 1887 patent; not linked."
   },
   {
    "id": "P15",
@@ -362,8 +413,29 @@
      "text": "Born 1863, died 1930.",
      "rating": "Probable",
      "src": "S3"
+    },
+    {
+     "text": "A daughter of Mathias Lievan and his second wife Magdalena Miller of South Dixon Township, Lee County, Illinois; listed in 1892 among their twelve children as \"Sarah, wife of Deitrick Seifkin, a farmer in O'Brien County, Iowa\".",
+     "rating": "Probable",
+     "src": "S64"
+    },
+    {
+     "text": "Brothers and sisters named in 1892: Mathias (Missouri), John W., Elizabeth (St. Louis), Margaret (Mrs. Henry E. Miller), Kate (Mrs. William Mossholder), Jacob, Rachel, William, Idell (Mrs. Burton Ross), Frank, Emma (Mrs. Henry Floto), Henry G.; Charles died young. Half-sisters Anna and Mary (Mrs. John Parker), of Manning, Iowa.",
+     "rating": "Probable",
+     "src": "S64"
+    },
+    {
+     "text": "Her unmarried sister Rachel Lievan spent several months of 1918-19 in Kansas visiting her sisters and brother, \"Mrs. Berton Ross, Mrs. [D.] R. Siefkin, and Frank Lievan\", in Winfield, Wichita and Delphos. (The OCR reads \"E. R.\"; INFERENCE that it is D. R.)",
+     "rating": "Probable",
+     "src": "S65"
+    },
+    {
+     "text": "INFERENCE on the link: the 1888 Dixon licence (D. R. Siefkin and Sarah E. Leivan), the 1892 county biography (Sarah, wife of Deitrick Seifkin) and the 1920 visit (Mrs. Siefkin in Kansas, with brother Frank Lievan of Wichita, named again in 1939) agree.",
+     "rating": "Probable",
+     "src": "S66"
     }
-   ]
+   ],
+   "open": "Her birth: born about 1863, probably in South Dixon Township, where her parents had settled in 1857 (INFERENCE)."
   },
   {
    "id": "P30",
@@ -507,6 +579,11 @@
      "text": "Brother of George Siefkin of Wichita, founder of the Stearman Airplane Co.",
      "rating": "Probable",
      "src": "S3"
+    },
+    {
+     "text": "INFERENCE: born in O'Brien County, Iowa, where his father was farming in 1892; the 1950 census gives his birthplace as Iowa.",
+     "rating": "Uncertain",
+     "src": "S64"
     }
    ],
    "memory": [
@@ -3123,6 +3200,86 @@
     }
    ],
    "open": "Her birthplace (probably England, perhaps Kent; INFERENCE) and her marriage to William Howlett."
+  },
+  {
+   "id": "P115",
+   "name": "Mathias Lievan",
+   "side": "gordon",
+   "gen": 6,
+   "living": false,
+   "rating": "Probable",
+   "dates": "1813-1893",
+   "relation": "3x great-grandfather (Sarah LieVan's father)",
+   "facts": [
+    {
+     "text": "Born on the Rhine in Prussia on 13 October 1813, son of John M. Lievan, a grape-grower, and Margaret Lievan. First married Anna M. Mechel, who died after the birth of two daughters (Anna and Mary); then married Magdalena Miller of the same neighbourhood. Sailed from Havre with his wife and aged father, landing in 1846 after three months at sea; lived eleven years in Somerset County, Pennsylvania, around Johnstown, where he worked on the dam and in the iron mines. Settled on section 17, South Dixon Township, Lee County, Illinois, on 1 April 1857. Owned nine farms in Illinois and Iowa, over 1,000 acres. Evangelical Church; Republican.",
+     "rating": "Confirmed",
+     "src": "S64"
+    },
+    {
+     "text": "Died at home in South Dixon on 15 May 1893, aged about 79, of heart and kidney trouble, leaving \"an aged companion and a family of fourteen sons and daughters\".",
+     "rating": "Confirmed",
+     "src": "S67"
+    },
+    {
+     "text": "His brother Jacob Lievan (born 14 September 1822) also emigrated and farmed in South Dixon (the 1892 book refers Jacob's parentage to Mathias's sketch). Jacob died in 1911.",
+     "rating": "Probable",
+     "src": "S64"
+    }
+   ],
+   "open": "Their village on the Rhine."
+  },
+  {
+   "id": "P116",
+   "name": "Magdalena Miller",
+   "side": "gordon",
+   "gen": 6,
+   "living": false,
+   "rating": "Probable",
+   "dates": "",
+   "relation": "3x great-grandmother (Sarah LieVan's mother)",
+   "facts": [
+    {
+     "text": "Second wife of Mathias Lievan, married in Prussia; born in the same neighbourhood, daughter of a grape-grower. Mother of twelve children, among them Sarah (Mrs. Siefkin) and Henry Grant Lievan, born in South Dixon 22 June 1869, \"the youngest of sixteen children\" (counting all of Mathias's).",
+     "rating": "Probable",
+     "src": "S64"
+    }
+   ],
+   "open": "Her dates. She was alive in May 1893."
+  },
+  {
+   "id": "P117",
+   "name": "John M. Lievan",
+   "side": "gordon",
+   "gen": 7,
+   "living": false,
+   "rating": "Probable",
+   "dates": "d. Pennsylvania, after 1846",
+   "relation": "4x great-grandfather (Mathias Lievan's father)",
+   "facts": [
+    {
+     "text": "A Prussian grape-grower with a vineyard on the Rhine. Emigrated with his son Mathias in 1846, aged, and died in Somerset County, Pennsylvania.",
+     "rating": "Probable",
+     "src": "S64"
+    }
+   ]
+  },
+  {
+   "id": "P118",
+   "name": "Margaret Lievan",
+   "side": "gordon",
+   "gen": 7,
+   "living": false,
+   "rating": "Probable",
+   "dates": "d. Prussia, before 1846",
+   "relation": "4x great-grandmother (Mathias Lievan's mother)",
+   "facts": [
+    {
+     "text": "A native of the same Rhine province, from a family of grape-growers and wine-makers; died before the family emigrated.",
+     "rating": "Probable",
+     "src": "S64"
+    }
+   ]
   }
  ],
  "unlinked": [
