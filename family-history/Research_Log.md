@@ -169,3 +169,17 @@ Rank: Lt. (j.g.) in June 1944, Lt. by 26 October 1944.
 The 1 Oct 1944 date in the Aviation Archaeology loss list (S8) is not supported by DANFS; INFERENCE: the 26 Oct scuttling is probably the same loss, misdated in one source. Unresolved.
 Air Medal: not in DANFS. Still Family.
 Rating: Probable (one official secondary source, now read in full; based on the ship's war diary).
+
+## Round 17 (13 Dec 2026): Congdon and Mouchemore
+New FAMILY MEMORY: the Congdons were connected to the Mouchemores (user unsure of spelling).
+Spelling: MOUCHEMORE is the usual form in Victorian records; also indexed as MOUCHMORE and MUCHMORE.
+
+Found (all from search snippets; Mitchelmore one-name study pages and genealogy.congdon.family are blocked here; MyHeritage and Ancestry pages are aggregated trees):
+- Marriage, Victoria, 1914: Olive Grace MOUCHEMORE and Edward Randolph CONGDON (VIC Civil Register Index, via Mitchelmore one-name study, https://mitchelmore.one-name.net/rawdata/australia/vitals/civil.htm). Probable.
+- Olive Grace Mouchemore: born 1887 Queenscliff, parents Danl (Daniel) and Mary née CARVER; baptised 8 Jan 1888 Drysdale (same source). Died 1946 aged 58 (Mitchelmore newspapers page). Probable.
+- Edward Randolph Congdon: 1879-1953, seven children (MyHeritage, https://www.myheritage.com/names/edward_congdon). Uncertain (aggregator). Parents Edward Congdon and Sophia Grace Jury Drew, of Collingwood (AncientFaces, https://www.ancientfaces.com/person/sophia-grace-jury-drew-australia/141372851). Uncertain (aggregator).
+- Children of Edward Randolph and Olive Grace, births at Williamstown (index via Mitchelmore study): Mona Grace 1914, Helen Mary 1916, Geoffrey Mouchemore 1917 (RAAF, service no. 11987, d. 1957 aged 39, late of Williamstown), Keenie Sophia 1919, Joan Olive 1924. No John found in the snippets; MyHeritage says 7 children, so 2 are not yet named.
+- A separate Mouchemore family (Henry Brooks Mouchemore and Mary Anne Maxsted) were Queenscliff fishermen who moved to Albany, WA, in 1895. Relationship to Daniel not established.
+
+INFERENCE (Uncertain): Anne's father John Congdon may be a son of Edward Randolph Congdon and Olive Grace Mouchemore. For: the family memory of Mouchemore; Anne's brothers are named Edward and Geoffrey, the names of this couple and their son. Against/unknown: no John Congdon birth to this couple found yet.
+Test: Victorian BDM birth index, surname Congdon, mother's name Mouchemore, about 1920-1928 (check the index's current end year).

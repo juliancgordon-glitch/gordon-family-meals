@@ -123,6 +123,9 @@ ol.src li{margin-bottom:6px;overflow-wrap:anywhere}
 <div class="memo"><p><strong>Family memory.</strong> The family's ties are to Ballarat and the Melbourne area. Margaret's husband was John Congdon.</p>
 <p class="rec"><strong>What the records say.</strong> Margaret's death notice lists Congdon among her names, and names a son, Edward.<sup>S6</sup> John Congdon has not yet been found in any record.</p></div>
 <p class="note">The order of Margaret's marriages is an inference from the order of the names on her notice.</p>
+<h3>The Mouchemores</h3>
+<p>The family remembers a connection to the Mouchemores. In Victoria in 1914, Edward Randolph Congdon married Olive Grace Mouchemore.<sup>S9</sup> Olive was born at Queenscliff in 1887, the daughter of Daniel and Mary (née Carver) Mouchemore, and was baptised at Drysdale in January 1888. She died in 1946.<sup>S9</sup> Their children, born at Williamstown, included a Geoffrey Mouchemore Congdon, born in 1917.<sup>S9</sup></p>
+<p>Whether Grandpa John Congdon was their son is not yet proved. No birth record for a John has been found. The case rests on the family memory and on names: Anne's brothers are Edward and Geoffrey. On the tree, this couple and their parents are marked Uncertain until a birth record links them.</p>
 
 <h2 id="s-open">Open questions</h2>
 <ul class="open" id="open"></ul>
@@ -150,8 +153,8 @@ const L={gordon:[
   {k:3,html:couple(['P2','P3'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">John later married</span>'+box(P.P21)+'</div>'},
   {k:2,html:'<div class="lead">'+couple(['P1'])+'</div><div class="sibs">'+['P8','P9','P10','P11'].map(i=>box(P[i])).join('')+'</div>'}],
  congdon:[
-  {k:5,html:'<div class="empty">Not yet researched</div>'},
-  {k:4,html:'<div class="empty">Parents of John Congdon and Margaret Hall: not yet found</div>'},
+  {k:5,html:'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Edward\'s parents</span></div>'+couple(['P24','P25'])+'<div class="sibs"><span style="color:#bccbbf;font-size:14px;align-self:center">Olive\'s parents</span></div>'+couple(['P26','P27'])},
+  {k:4,html:couple(['P22','P23'])+'<div class="empty">Possible parents of John Congdon, not yet proved. Margaret Hall\'s parents: not yet found</div>'},
   {k:3,html:couple(['P5','P6'])},
   {k:2,html:'<div class="lead">'+couple(['P4'])+'</div><div class="sibs">'+['P16','P17','P18','P19','P20'].map(i=>box(P[i])).join('')+'</div>'}]};
 for(const s of ['gordon','congdon'])document.getElementById(s).insertAdjacentHTML('beforeend',L[s].map(g=>`<div class="gen">${g.html}</div>`).join(''));

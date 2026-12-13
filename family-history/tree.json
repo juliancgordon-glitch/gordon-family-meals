@@ -1,6 +1,6 @@
 {
   "project": "Gordon and Congdon family history",
-  "updated": "13 Dec 2026, round 16",
+  "updated": "13 Dec 2026, round 17",
   "rating_scale": {
     "Confirmed": "an image, or two independent records that agree",
     "Probable": "an index, transcript or notice matching on two or more details",
@@ -47,6 +47,16 @@
       "title": "US Navy Overseas Loss List, October 1944, Aviation Archaeology",
       "url": "https://www.aviationarchaeology.com/listpages/navy/asp/USN_Loss_1944Oct.asp",
       "note": "seen as search snippet only"
+    },
+    "S9": {
+      "title": "Mitchelmore one-name study: Australian vital events and newspaper announcements (Victorian index extracts)",
+      "url": "https://mitchelmore.one-name.net/rawdata/australia/vitals/civil.htm",
+      "note": "seen as search snippets only"
+    },
+    "S10": {
+      "title": "MyHeritage and AncientFaces aggregated trees: Edward Randolph Congdon; Sophia Grace Jury Drew",
+      "url": "https://www.myheritage.com/names/edward_congdon",
+      "note": "aggregated trees, seen as snippets; leads only"
     }
   },
   "people": [
@@ -184,7 +194,7 @@
         "Died in South Australia in about 2004-05."
       ],
       "open": "Birth and full middle name not found. Air Medal citation not yet found. Uncle Bruce's Canberra history to be read.",
-      "dates": "?-c.2005"
+      "dates": "d. c.2005"
     },
     {
       "id": "P3",
@@ -309,6 +319,123 @@
       ]
     },
     {
+      "id": "P22",
+      "name": "Edward Randolph Congdon",
+      "side": "congdon",
+      "gen": 4,
+      "living": false,
+      "rating": "Uncertain",
+      "dates": "1879-1953",
+      "relation": "possible great-grandfather (John Congdon's father?)",
+      "facts": [
+        {
+          "text": "Married Olive Grace Mouchemore in Victoria in 1914.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Children born at Williamstown include Mona Grace (1914), Helen Mary (1916), Geoffrey Mouchemore (1917), Keenie Sophia (1919) and Joan Olive (1924).",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Born 1879, died 1953; seven children.",
+          "rating": "Uncertain",
+          "src": "S10"
+        }
+      ],
+      "open": "Not yet shown to be John Congdon's father."
+    },
+    {
+      "id": "P23",
+      "name": "Olive Grace Mouchemore",
+      "side": "congdon",
+      "gen": 4,
+      "living": false,
+      "rating": "Uncertain",
+      "dates": "1887-1946",
+      "relation": "possible great-grandmother",
+      "facts": [
+        {
+          "text": "Born 1887 at Queenscliff, daughter of Daniel and Mary (n\u00e9e Carver) Mouchemore; baptised at Drysdale, 8 January 1888.",
+          "rating": "Probable",
+          "src": "S9"
+        },
+        {
+          "text": "Died 1946, aged 58.",
+          "rating": "Probable",
+          "src": "S9"
+        }
+      ],
+      "memory": [
+        "The family name Mouchemore."
+      ]
+    },
+    {
+      "id": "P24",
+      "name": "Edward Congdon",
+      "side": "congdon",
+      "gen": 5,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "possible great-great-grandfather",
+      "facts": [
+        {
+          "text": "Father of Edward Randolph Congdon; of Collingwood.",
+          "rating": "Uncertain",
+          "src": "S10"
+        }
+      ]
+    },
+    {
+      "id": "P25",
+      "name": "Sophia Grace Jury Drew",
+      "side": "congdon",
+      "gen": 5,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "possible great-great-grandmother",
+      "facts": [
+        {
+          "text": "Mother of Edward Randolph Congdon; of Collingwood.",
+          "rating": "Uncertain",
+          "src": "S10"
+        }
+      ]
+    },
+    {
+      "id": "P26",
+      "name": "Daniel Mouchemore",
+      "side": "congdon",
+      "gen": 5,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "possible great-great-grandfather",
+      "facts": [
+        {
+          "text": "Father of Olive Grace, born at Queenscliff in 1887.",
+          "rating": "Probable",
+          "src": "S9"
+        }
+      ]
+    },
+    {
+      "id": "P27",
+      "name": "Mary Carver",
+      "side": "congdon",
+      "gen": 5,
+      "living": false,
+      "rating": "Uncertain",
+      "relation": "possible great-great-grandmother",
+      "facts": [
+        {
+          "text": "Mother of Olive Grace, born at Queenscliff in 1887.",
+          "rating": "Probable",
+          "src": "S9"
+        }
+      ]
+    },
+    {
       "id": "P5",
       "name": "John Congdon",
       "side": "congdon",
@@ -316,7 +443,10 @@
       "living": false,
       "rating": "Family",
       "relation": "maternal grandfather",
-      "open": "Nothing found yet. Search the Victorian marriage index for John Congdon and Margaret Hall."
+      "open": "Not yet found in a record. Possibly a son of Edward Randolph Congdon and Olive Grace Mouchemore (INFERENCE: family memory of Mouchemore; Anne's brothers Edward and Geoffrey share their names). Test: Victorian birth index, Congdon with mother Mouchemore, about 1920-28.",
+      "memory": [
+        "The Congdons were connected to the Mouchemores."
+      ]
     },
     {
       "id": "P6",
