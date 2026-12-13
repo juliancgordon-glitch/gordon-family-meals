@@ -498,3 +498,7 @@ Family memory from the user: the baby Robert in the 1957 Argus article is the un
 ## Round 41: "John" withdrawn; Grandma Woolie (13 Dec 2026)
 
 The user says the family memory of Anne's father as "John" was a misremembering. Withdrawn; Geoffrey stands (S11, S59). The John Edward Daniel Congdon lead is no longer needed. Family memory: after marrying Ken Woolridge, Margaret was known to her grandchildren as Grandma Woolie.
+
+## Round 42: a name for Margaret's parent (13 Dec 2026)
+
+Family memory, held loosely by the user: one of Margaret Hall's parents may have been named Anne. Recorded on P6 as an open lead. Not searched: Hall births in Victoria run to hundreds a year and the free index closes in 1924, so a first name alone would give a long list of unproved candidates.
