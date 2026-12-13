@@ -205,3 +205,10 @@ Edward Randolph Congdon: born Fitzroy, died Williamstown 1953 aged 74 (11732/195
 Olive Grace Mouchemore: born Queenscliff, died Williamstown 1946 aged 58 (3070/1946), parents Mary Carver and Daniel (David) Mouchemore. Probable.
 Mouchemore line now Probable back to Daniel and Mary (Carver), and Uncertain beyond to Daniel White Mouchemore (b. Dartmouth, England) and Elizabeth Caroline Mouritz (b. Dublin 1822, d. Queenscliff 1904).
 Margaret Hall's parents: NOT FOUND. Free birth index ends 1924; she was born about 1929. Her 1950 marriage certificate would name her parents (paid; ask first). A wedding report in the Williamstown Chronicle (on Trove to 1954) may name them; Trove search needs an API key.
+
+## Round 20 (13 Dec 2026): Margaret Hall's parents
+- Trove: website search blocked by a captcha/bot check (stopped). Trove API needs a key; the credential form could not be offered from this session. Not searched.
+- legacy.com (Margaret's full notice): Cloudflare bot check. Stopped. Not read.
+- Victorian BDM index, Hall + place Clunes: births 1900-1924, marriages 1900-1950, deaths 1930-1988: NO RESULTS (filter verified with a known Williamstown record). INFERENCE: Margaret's Hall family was not registered at Clunes; she probably came to Clunes later.
+- Hall deaths 1950-1988, all Victoria: 2,505 results; too many to use without a parent's name or a place.
+Best next source: the 1950 marriage certificate (reg. 4426/1950), which names both brides' parents, birthplaces and ages. Paid; needs the user to order (Claude does not buy).
