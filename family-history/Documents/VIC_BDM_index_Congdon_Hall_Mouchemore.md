@@ -61,3 +61,9 @@ Notes: the 1957 index gives the father as "Geoffrey Randolph"; every other recor
 - Sophia CONGDON d. 1905/2750 West Melbourne, 55; parents Richard Jury and Elizabeth Farmer.
 - Births, father Edward Congdon, mother Sophia Jury: Ralph Herbert 1888/11542 Footscray; Henry Edgar 1890/23093 and Kean Charles 1890/23094 Footscray. Henry Edgar d. 1890/11847 Footscray.
 - Edw CONGDON d. 1915/1433 Footscray, 76; parents unknown.
+
+## Hall and Sharp parents (searched 14 Dec 2026, round 51)
+- James Stimpson HALL d. 1877/408, 66; parents William Hall and Mary Stimpson; spouse Susannah Haley; place not in index.
+- John SHARP d. 1876/8119, 57, born Dumf[ries]; parents Robert Sharp and Elizabeth Hair; spouse Marion Rogerson; place not in index.
+- John SHARP d. 1855/47, 4 months; parents John and Marion (not linked).
+- No Marion Sharp death 1852-1925 matching Marion Rogerson.

@@ -579,3 +579,9 @@ Next: AIF service record of Frank Rogerson Hall (NAA B2455); Frank's birth certi
 - Congdon: Edward's 1915 death gives no parents. Sophia Congdon d. 1905, parents Richard Jury and Elizabeth Farmer. Genealogy SA free index: Richard Jury, Adelaide births of five daughters 1849-59, died Adelaide 1858 aged about 34. BISA entry members only (lookup $29.70; not bought).
 - Added P124 James Stimpson Hall sr, P125 Susannah Haley, P126 John Sharp, P127 Marion Rogerson, P128 Richard Jury, P129 Elizabeth Farmer. 128 people.
 - Next: Genealogy SA lookup for Richard Jury (paid, ask); Scottish OPR for the Sharps in St Mungo (paid, ask); 1839-41 Port Phillip arrivals for James Hall and Susannah; Edward Congdon's origin still open.
+
+## Round 51 (14 Dec 2026): Hall arrival and the Sharps
+- PROV VPRS 14 (assisted immigrants): no James Hall with a Susannah. The James Hall, 30, on the Westminster (July 1841) had a wife Elizabeth and sons Edmund and Silvanus: not ours. Haley entries: none named Samuel or Susannah. Arrival not found; possibly unassisted or via NSW/VDL.
+- Vic BDM index (spouse fields): James Stimpson Hall d. 1877, 66, parents William Hall and Mary Stimpson, spouse Susannah Haley (P124, Probable). John Sharp d. 1876, 57, born Dumfries, parents Robert Sharp and Elizabeth Hair, spouse Marion Rogerson (P126, Probable). Infant John Sharp d. 1855 (not linked). Marion's death not found.
+- Added P130 William Hall, P131 Mary Stimpson, P132 Robert Sharp, P133 Elizabeth Hair (gen 7). 132 people.
+- Next: death certificates for 1876 and 1877 would give places, birthplaces and years in the colony (paid, ask). Hall arrival via NSW records not reachable here.

@@ -3492,7 +3492,7 @@
    "gen": 6,
    "living": false,
    "rating": "Probable",
-   "dates": "?",
+   "dates": "c.1811-1877",
    "relation": "4x great-grandfather (James Stimpson Hall's father)",
    "facts": [
     {
@@ -3504,9 +3504,24 @@
      "text": "INFERENCE: the 1841 Melbourne birth makes this one of the earliest families in the Port Phillip District, so he probably arrived about 1839-41. Shipping lists not yet searched.",
      "rating": "Uncertain",
      "src": "S11"
+    },
+    {
+     "text": "James Stimpson Hall died in Victoria in 1877 aged 66 (408/1877); parents William Hall and Mary Stimpson; spouse Susannah Haley. The index does not give the place.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "INFERENCE: this is him. His full name and his wife's maiden name both match, and an age of 66 puts his birth about 1811, which fits a son born in 1841 and his wife's birth about 1817. It also explains the name: Stimpson was his mother's maiden name, carried on by his son and grandson.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "Not found in Victoria's register of assisted immigrants (searched 14 Dec 2026). A James Hall, 30, on the Westminster in July 1841 travelled with an Elizabeth, 24, and children Edmund and Silvanus, so is a different man. The family may have come unassisted, or by way of Sydney or Van Diemen's Land, before 1841.",
+     "rating": "Probable",
+     "src": "S77"
     }
    ],
-   "open": "His birth, arrival and death. No Victorian death for him has been matched yet."
+   "open": "Where he died in 1877 and where he came from; his death certificate (paid; ask first) would give his birthplace and years in the colony."
   },
   {
    "id": "P125",
@@ -3538,7 +3553,7 @@
    "gen": 6,
    "living": false,
    "rating": "Probable",
-   "dates": "c.1820?-?",
+   "dates": "c.1819-1876",
    "relation": "4x great-grandfather (Nicholas's father)",
    "facts": [
     {
@@ -3555,9 +3570,24 @@
      "text": "INFERENCE: the ship's family is Nicholas's. Her age (4 in 1852, 72 in 1921) and the brother Robert (10 in 1852, 56 in 1898, parents John Sharp and a Rogerson) both fit. St Mungo is a parish in Dumfriesshire, matching 'Dumfries'. John's recorded age of 32 against Marion's 40 is odd and may be an error.",
      "rating": "Probable",
      "src": "S77"
+    },
+    {
+     "text": "John Sharp died in Victoria in 1876 aged 57 (8119/1876); born Dumfries(shire); parents Robert Sharp and Elizabeth Hair; spouse Marion Rogerson.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "INFERENCE: this is Nicholas's father. His wife's name, his Dumfries birthplace and his age (57 in 1876, against 32 on the 1852 ship) all fit.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "A John Sharp, son of John and Marion, died in 1855 aged 4 months (47/1855). INFERENCE: possibly a son born in Victoria after the family arrived; the names are common, so not linked.",
+     "rating": "Uncertain",
+     "src": "S11"
     }
    ],
-   "open": "His death in Victoria; the family's baptisms in St Mungo parish, Dumfriesshire (Scottish records, paid; ask first)."
+   "open": "Where he died; the family's records in Dumfriesshire (ScotlandsPeople, paid; ask first)."
   },
   {
    "id": "P127",
@@ -3580,7 +3610,7 @@
      "src": "S11"
     }
    ],
-   "open": "Her death in Victoria."
+   "open": "Her death in Victoria: no Marion Sharp death between 1852 and 1925 matches, so she may be indexed under another spelling or have died before 1876 under another name."
   },
   {
    "id": "P128",
@@ -3632,6 +3662,79 @@
     }
    ],
    "open": "Her marriage to Richard Jury, and whether she remarried after 1858."
+  },
+  {
+   "id": "P130",
+   "name": "William Hall",
+   "side": "congdon",
+   "gen": 7,
+   "living": false,
+   "rating": "Probable",
+   "dates": "?",
+   "relation": "5x great-grandfather (James Stimpson Hall senior's father)",
+   "facts": [
+    {
+     "text": "Named as father in the 1877 death entry of James Stimpson Hall.",
+     "rating": "Probable",
+     "src": "S11"
+    }
+   ]
+  },
+  {
+   "id": "P131",
+   "name": "Mary Stimpson",
+   "side": "congdon",
+   "gen": 7,
+   "living": false,
+   "rating": "Probable",
+   "dates": "?",
+   "relation": "5x great-grandmother (James Stimpson Hall senior's mother)",
+   "facts": [
+    {
+     "text": "Named as mother, maiden name Stimpson, in the 1877 death entry of James Stimpson Hall. Her surname became a middle name in the next two generations.",
+     "rating": "Probable",
+     "src": "S11"
+    }
+   ]
+  },
+  {
+   "id": "P132",
+   "name": "Robert Sharp",
+   "side": "congdon",
+   "gen": 7,
+   "living": false,
+   "rating": "Probable",
+   "dates": "?",
+   "relation": "5x great-grandfather (John Sharp's father)",
+   "facts": [
+    {
+     "text": "Named as father in the 1876 death entry of John Sharp.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "INFERENCE: John's eldest son was named Robert, after him, following the common Scottish naming pattern.",
+     "rating": "Uncertain",
+     "src": "S77"
+    }
+   ]
+  },
+  {
+   "id": "P133",
+   "name": "Elizabeth Hair",
+   "side": "congdon",
+   "gen": 7,
+   "living": false,
+   "rating": "Probable",
+   "dates": "?",
+   "relation": "5x great-grandmother (John Sharp's mother)",
+   "facts": [
+    {
+     "text": "Named as mother, maiden name Hair, in the 1876 death entry of John Sharp.",
+     "rating": "Probable",
+     "src": "S11"
+    }
+   ]
   }
  ],
  "unlinked": [
@@ -3910,6 +4013,14 @@
   "P25": [
    "P128",
    "P129"
+  ],
+  "P124": [
+   "P130",
+   "P131"
+  ],
+  "P126": [
+   "P132",
+   "P133"
   ]
  }
 }
