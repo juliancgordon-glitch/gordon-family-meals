@@ -407,6 +407,21 @@
    "title": "\"Alfred O. P. Nicholson\", glass-plate negative, Brady-Handy collection, Library of Congress (LC-BH82-232; via Wikimedia Commons, File:Alfred_Osborn_Pope_Nicholson.jpg)",
    "url": "https://en.wikipedia.org/wiki/File:Alfred_Osborn_Pope_Nicholson.jpg",
    "note": "public domain; file page read"
+  },
+  "S81": {
+   "title": "Genealogy SA, free index fields: South Australian birth registrations (father William Howlett), Ship Passenger Arrivals (Mary Hogben, 1839), All Other Records (William Howlett, pre-civil marriage, 1841)",
+   "url": "https://www.genealogysa.org.au/resources/online-database-search",
+   "note": "searched 18 Dec 2026; member-only fields (ship, bride, dates) not seen"
+  },
+  "S82": {
+   "title": "Dixon (Illinois) Evening Telegraph, 7 April 1896, reprinting the Sutherland (O'Brien County, Iowa) Courier on the death of George Siefkin",
+   "url": "https://archive.org/details/dixon-evening-telegraph-1896-04-07",
+   "note": "OCR text; columns run together and his age and D. R.'s town are not legible"
+  },
+  "S83": {
+   "title": "Dixon (Illinois) Evening Telegraph, 25 January 1902, obituary of John Siefkin of South Dixon Township",
+   "url": "https://archive.org/details/dixon-evening-telegraph-1902-01-25",
+   "note": "OCR text"
   }
  },
  "people": [
@@ -445,9 +460,14 @@
      "text": "In 1916 Forest DeWitt and George L. Siefkin gave their home address as 407 East Eighth Street, Newton, Kansas, so the family had moved from Iowa to Newton by then.",
      "rating": "Probable",
      "src": "S68"
+    },
+    {
+     "text": "Named as \"D. R.\", one of three sons of George Siefkin, in his father's death notice of 1896.",
+     "rating": "Probable",
+     "src": "S82"
     }
    ],
-   "open": "His parents and birthplace. A Siefkin family settled in Harmon Township, Lee County, Illinois, about 1857 (C. V. Siefkin and Hero S. Siefkins, a Civil War soldier), close to the Lievans of South Dixon; Dedrick may belong to it, but no record links him yet (S69). A \"D. R. Siefkin\" of Blue Earth City, Minnesota, shared an 1887 patent; not linked."
+   "open": "His mother's name and his birthplace. His father George Siefkin had lived near Dixon before moving to O'Brien County, Iowa (S82). Other Siefkins near Dixon: C. V. and H. S. Siefkin in Harmon Township from about 1857 (S69), and John Siefkin of South Dixon Township (born in Germany, came about 1872, died 1902, leaving a son Frank and a daughter), whose relationship to George is not known (S83). A \"D. R. Siefkin\" of Blue Earth City, Minnesota, shared an 1887 patent; not linked."
   },
   {
    "id": "P15",
@@ -1090,10 +1110,15 @@
      "text": "Born about 1840. His children were born at Footscray, Victoria, from 1888.",
      "rating": "Uncertain",
      "src": "S44"
+    },
+    {
+     "text": "Two of his children, Daniel James Farmer and Lavinia Rosina Congdon, were baptised in South Australia in 1884, father Edward.",
+     "rating": "Probable",
+     "src": "S47"
     }
    ],
    "dates": "c.1840-?",
-   "open": "Where he was born. No Edward Congdon birth is in the South Australian index, but registration there began only in 1842. A William, Sophia, James, Timothy and Elizabeth Congdon arrived in South Australia in 1839 (ship and birthplaces members only); INFERENCE, untested: if this William was Edward's father, Edward may have been born at sea or in Adelaide about 1840. Genealogy SA's Biographical Index of South Australians has an entry for him, with members-only life details."
+   "open": "Where he was born. No Edward Congdon birth is in the South Australian index, but registration there began only in 1842. A William, Sophia, James, Timothy and Elizabeth Congdon arrived in South Australia in 1839 (ship and birthplaces members only); INFERENCE, untested: if this William was Edward's father, Edward may have been born at sea or in Adelaide about 1840. Genealogy SA's Biographical Index of South Australians has an entry for him, with members-only life details. The Biographical Index of South Australians has an entry for him (parents not recorded; other fields members only). Free sources are exhausted; a Genealogy SA lookup or his 1867 marriage certificate (paid; ask first) are the next steps."
   },
   {
    "id": "P25",
@@ -3255,7 +3280,7 @@
    "gen": 5,
    "living": false,
    "rating": "Probable",
-   "dates": "c.1868?-1935?",
+   "dates": "1864-1935",
    "relation": "2x great-grandfather (Elsie Wilson's father)",
    "facts": [
     {
@@ -3269,12 +3294,22 @@
      "src": "S11"
     },
     {
-     "text": "Candidate death: Robert James Wilson died at Cunninghame (Lakes Entrance) in 1935 aged 67, son of Henry Wilson and Arabella Winters (14054/1935). Name and place fit; his age would make him about 20 at the 1888 marriage. Not yet proved.",
-     "rating": "Uncertain",
+     "text": "Robert James Wilson died at Cunninghame (Lakes Entrance) in 1935 aged 67, son of Henry Wilson and Arabella Winters (14054/1935).",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "Robert James Wilson, son of William Henry Wilson and Arabella Winters, was born at Amphitheatre, near Avoca, in 1864 (19345/1864).",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "INFERENCE: the 1935 death is his. The name and the place agree (his daughter Hazel was born at Cunninghame in 1889 and his daughter Elsie lived at Lakes Entrance), and it is the only Robert James Wilson with these parents. The age at death (67) is about four years short of the 1864 birth; ages at death were often given by others and are often out.",
+     "rating": "Probable",
      "src": "S11"
     }
    ],
-   "open": "His death and parents. If the 1935 Lakes Entrance death is his, his parents were Henry Wilson and Arabella Winters."
+   "open": "His death certificate (paid; ask first) would confirm his birthplace and age."
   },
   {
    "id": "P112",
@@ -3283,7 +3318,7 @@
    "gen": 5,
    "living": false,
    "rating": "Probable",
-   "dates": "c.1866-1939",
+   "dates": "1866-1939",
    "relation": "2x great-grandmother (Elsie Wilson's mother)",
    "facts": [
     {
@@ -3305,9 +3340,14 @@
      "text": "Probable brothers and sisters, all with a mother Mary Hogben and a father William Howlett: Sarah Ellis, died at Morwell 1895 aged 49 (14548/1895); John Howlett, died at Fitzroy North 1946 aged 83 (5661/1946); Susannah Williams, died at Morwell 1950, age given as 98 (17233/1950). None of their births, or Mary's, is in the Victorian index. INFERENCE: the family was born outside Victoria and arrived after about 1866, probably from England (Hogben is mainly a Kent surname).",
      "rating": "Probable",
      "src": "S11"
+    },
+    {
+     "text": "Mary Anne Temperance Howlett, birth registered at Strathalbyn, South Australia, in 1866 (book 47, page 12), father William Howlett. INFERENCE: this is Mary. Her age (73 in 1939) and her mother's family both fit, and her brother John was born near Strathalbyn.",
+     "rating": "Probable",
+     "src": "S81"
     }
    ],
-   "open": "Where she was born. Her 1939 death names her father John, but her three siblings' deaths all name William; INFERENCE: \"John\" is a slip, like the \"John Hall\" in Frank Hall's obituary."
+   "open": "Why and when the family left South Australia for Gippsland, after 1866."
   },
   {
    "id": "P113",
@@ -3323,9 +3363,19 @@
      "text": "Named as father on the Victorian deaths of Sarah Ellis (1895), John Howlett (1946) and Susannah Williams (1950), whose mother was Mary Hogben. Mary Anne Wilson's death (1939) names the father John.",
      "rating": "Probable",
      "src": "S11"
+    },
+    {
+     "text": "In South Australia, births registered with father William Howlett: Henry (Adelaide, 1844), Susannah (Adelaide, 1851), John (Strathalbyn, 1863) and Mary Anne Temperance (Strathalbyn, 1866). John's 1946 Victorian death gives his birthplace as Woodchester, South Australia, a village near Strathalbyn.",
+     "rating": "Probable",
+     "src": "S81"
+    },
+    {
+     "text": "A William Howlett married in South Australia in 1841, before civil registration began (bride's name members only). INFERENCE: probably his marriage to Mary Hogben, as their eldest known child, Sarah, was born about 1846 and Henry in 1844.",
+     "rating": "Uncertain",
+     "src": "S81"
     }
    ],
-   "open": "His birth, arrival and death. A William Howlett who died at Prahran in 1906 aged 78, parents not recorded (10668/1906), is a possible but unlinked match."
+   "open": "His arrival in South Australia and the 1841 marriage record (Genealogy SA lookup, paid; ask first)."
   },
   {
    "id": "P114",
@@ -3351,9 +3401,14 @@
      "text": "INFERENCE: an age of 98 in 1919 would put her birth about 1821 and make her about 45 when Mary was born; the age may be overstated.",
      "rating": "Uncertain",
      "src": "S11"
+    },
+    {
+     "text": "A Mary Hogben arrived in South Australia in 1839 (ship members only). INFERENCE: probably her, arriving single about age 18 before marrying William Howlett.",
+     "rating": "Uncertain",
+     "src": "S81"
     }
    ],
-   "open": "Her birthplace (probably England, perhaps Kent; INFERENCE) and her marriage to William Howlett."
+   "open": "Her ship in 1839 and her parents' arrival (Genealogy SA, paid; ask first)."
   },
   {
    "id": "P115",
@@ -3843,6 +3898,86 @@
     }
    ],
    "open": "Her first name. Sarah's middle name, Higgins, is not explained."
+  },
+  {
+   "id": "P135",
+   "name": "Henry Wilson",
+   "side": "congdon",
+   "gen": 6,
+   "living": false,
+   "rating": "Probable",
+   "dates": "?",
+   "relation": "3x great-grandfather (Robert James Wilson's father)",
+   "facts": [
+    {
+     "text": "Named as William Henry, Henry or Hy Wilson in the births of children with Arabella Winters: an unnamed son at Kingower (1858), an unnamed son (1862), Robert James (1864), Isabella Ada (1866), Alice May (1869), Emily Florence (1871), Henry Curtis Lincoln (1873), Arthur Ernest (1875) and Bertha Maude (1877), all at Amphitheatre apart from the first. Elvin Lincoln died at Amphitheatre in 1872 aged 10 and Bertha Maud in 1881 aged 3.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "INFERENCE: a family of the central Victorian goldfields; Kingower and Amphitheatre were both gold-rush districts.",
+     "rating": "Uncertain",
+     "src": "S11"
+    }
+   ],
+   "open": "His marriage, birth and death; none found in the Victorian index so far."
+  },
+  {
+   "id": "P136",
+   "name": "Arabella Winters",
+   "side": "congdon",
+   "gen": 6,
+   "living": false,
+   "rating": "Probable",
+   "dates": "?",
+   "relation": "3x great-grandmother (Robert James Wilson's mother)",
+   "facts": [
+    {
+     "text": "Named as mother, maiden name Winters, in the births of ten Wilson children from 1858 to 1877 and in Robert James Wilson's 1935 death.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "An Arabella Winters married Jeremiah Cullum in Victoria in 1854 (1949/1854). INFERENCE: possibly the same woman, widowed or separated before 1858; not tested.",
+     "rating": "Uncertain",
+     "src": "S11"
+    }
+   ],
+   "open": "Her parents and death."
+  },
+  {
+   "id": "P137",
+   "name": "George Siefkin",
+   "also": "Seifkin",
+   "side": "gordon",
+   "gen": 6,
+   "living": false,
+   "rating": "Probable",
+   "dates": "?-1896",
+   "relation": "3x great-grandfather (Dedrick's father)",
+   "facts": [
+    {
+     "text": "Died in late March 1896 at his farm four or five miles south of Sutherland, O'Brien County, Iowa, after five days' illness that began as la grippe and turned to congestion of the lungs. He had lived in the county for some years.",
+     "rating": "Probable",
+     "src": "S82"
+    },
+    {
+     "text": "The Dixon paper reprinted the notice because he had been \"a resident of this vicinity for a number of years\" and had many old friends there.",
+     "rating": "Probable",
+     "src": "S82"
+    },
+    {
+     "text": "Survived by his wife, three sons and two daughters. \"Of his sons, D. R. lives at\" a town the scan does not show clearly; Henry and Charles are also named.",
+     "rating": "Probable",
+     "src": "S82"
+    },
+    {
+     "text": "INFERENCE on the link: the son D. R., the Dixon connection (D. R. Siefkin married at Dixon in 1888) and O'Brien County (where \"Deitrick Seifkin\" farmed in 1892) agree with Dedrick. Dedrick also named a son George.",
+     "rating": "Probable",
+     "src": "S82"
+    }
+   ],
+   "open": "His birthplace (very likely Germany), age, wife's name and burial. The Sutherland Courier itself, an Iowa death record or a 1880 or 1885 census entry would settle these."
   }
  ],
  "unlinked": [
@@ -4129,6 +4264,14 @@
   "P126": [
    "P132",
    "P133"
+  ],
+  "P111": [
+   "P135",
+   "P136"
+  ],
+  "P14": [
+   "P137",
+   null
   ]
  }
 }
