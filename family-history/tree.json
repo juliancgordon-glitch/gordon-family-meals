@@ -397,6 +397,16 @@
    "title": "Portrait and Biographical Album of Morgan and Scott Counties, Illinois (Chicago: Chapman Bros., 1889), sketch of Stephen H. Reid (Jr.), pp. 497-498",
    "url": "https://archive.org/details/morganscottco00chic",
    "note": "OCR text read"
+  },
+  "S79": {
+   "title": "\"American Professor in Greece. Col. Edward Capps, American Red Cross Commissioner to Greece\", American Red Cross photograph, about 1920, Library of Congress (via Wikimedia Commons, File:Edward_Capps.png)",
+   "url": "https://en.wikipedia.org/wiki/File:Edward_Capps.png",
+   "note": "public domain; file page read"
+  },
+  "S80": {
+   "title": "\"Alfred O. P. Nicholson\", glass-plate negative, Brady-Handy collection, Library of Congress (LC-BH82-232; via Wikimedia Commons, File:Alfred_Osborn_Pope_Nicholson.jpg)",
+   "url": "https://en.wikipedia.org/wiki/File:Alfred_Osborn_Pope_Nicholson.jpg",
+   "note": "public domain; file page read"
   }
  },
  "people": [
@@ -1737,7 +1747,15 @@
      "src": "S55"
     }
    ],
-   "open": "INFERENCE: the A. O. P. Nicholson of the 1934 genealogy is taken to be the senator, as both lived at Columbia, Tennessee, and the name is unusual. Not yet shown by a record naming Anna as his daughter."
+   "open": "INFERENCE: the A. O. P. Nicholson of the 1934 genealogy is taken to be the senator, as both lived at Columbia, Tennessee, and the name is unusual. Not yet shown by a record naming Anna as his daughter.",
+   "photos": [
+    {
+     "f": "photos/LOC_Alfred_OP_Nicholson.jpg",
+     "kind": "portrait",
+     "cap": "Alfred O. P. Nicholson, photographed by the Brady studio, probably while he was a senator (1859-61).",
+     "credit": "Brady-Handy collection, Library of Congress, via Wikimedia Commons; public domain (S80)"
+    }
+   ]
   },
   {
    "id": "P45",
@@ -1859,6 +1877,14 @@
    ],
    "memory": [
     "The family confirms that Alfred Tomlin Capps was a son of Stephen R. Capps and Rhoda Tomlin, and a brother of Edward Capps and Stephen R. Capps Jr."
+   ],
+   "photos": [
+    {
+     "f": "photos/WikiCommons_Edward_Capps_1920.jpg",
+     "kind": "portrait",
+     "cap": "Col. Edward Capps, American Red Cross Commissioner to Greece, about 1920.",
+     "credit": "American Red Cross photograph, Library of Congress, via Wikimedia Commons; public domain (S79)"
+    }
    ]
   },
   {
