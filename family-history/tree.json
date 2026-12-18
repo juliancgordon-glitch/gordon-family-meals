@@ -392,6 +392,11 @@
    "title": "Public Record Office Victoria, VPRS 14 Register of Assisted Immigrants from the United Kingdom, Book 6, p. 21: ship Bourneuf, master Robert Biddy, arrived September 1852",
    "url": "https://prov.vic.gov.au/",
    "note": "index read via PROV API; page image saved as Documents/PROV_VPRS14_Bourneuf_1852_p21_Sharp.jpg and read"
+  },
+  "S78": {
+   "title": "Portrait and Biographical Album of Morgan and Scott Counties, Illinois (Chicago: Chapman Bros., 1889), sketch of Stephen H. Reid (Jr.), pp. 497-498",
+   "url": "https://archive.org/details/morganscottco00chic",
+   "note": "OCR text read"
   }
  },
  "people": [
@@ -3063,7 +3068,27 @@
     }
    ],
    "dates": "1889-1939",
-   "open": "His father. The birth indexes for Frank (1889), John (1880) and Robert's death (1938) all name the father James Stimpson Hall, so the obituary's \"John Hall\" is a slip. A James \"Simpson\" Hall died at Devenish, next to Goorambat, in 1892 aged 52 (parents James Hall and Susannah Haley, 6020/1892); he may be Frank's father, but only the name and place match so far. Not yet explained: a Margaret Hall born at Benalla in 1878 is indexed with James Hall and Matilda Sharp. His full AIF service file (National Archives B2455) has not been seen."
+   "open": "His father. The birth indexes for Frank (1889), John (1880) and Robert's death (1938) all name the father James Stimpson Hall, so the obituary's \"John Hall\" is a slip. A James \"Simpson\" Hall died at Devenish, next to Goorambat, in 1892 aged 52 (parents James Hall and Susannah Haley, 6020/1892); he may be Frank's father, but only the name and place match so far. Not yet explained: a Margaret Hall born at Benalla in 1878 is indexed with James Hall and Matilda Sharp. His full AIF service file (National Archives B2455) has not been seen.",
+   "photos": [
+    {
+     "f": "photos/AWM_C01679_Wiltshire_PortSaid_1914.jpg",
+     "kind": "context",
+     "cap": "Troops on the deck of HMAT Wiltshire (A18) at Port Said, about December 1914. Frank sailed on this ship with the 4th Light Horse in the first convoy; whether he is in the picture is not known.",
+     "credit": "Australian War Memorial C01679, public domain"
+    },
+    {
+     "f": "photos/AWM_A04186_HMAT_Wiltshire.jpg",
+     "kind": "context",
+     "cap": "HMAT Wiltshire (A18), the transport that took Frank from Melbourne in October 1914.",
+     "credit": "Australian War Memorial A04186, public domain"
+    },
+    {
+     "f": "photos/AWM_EmbarkationRoll_1914_Hall_crop.jpg",
+     "kind": "record",
+     "cap": "Frank's entry on the 1914 embarkation roll, \"B\" Squadron, 4th Light Horse Regiment (last line).",
+     "credit": "Australian War Memorial, AWM8 10/9/1 p. 7"
+    }
+   ]
   },
   {
    "id": "P108",
@@ -3187,7 +3212,15 @@
      "src": "S77"
     }
    ],
-   "open": "Her baptism in Dumfriesshire, probably St Mungo parish, where her brother Robert was born."
+   "open": "Her baptism in Dumfriesshire, probably St Mungo parish, where her brother Robert was born.",
+   "photos": [
+    {
+     "f": "photos/PROV_Bourneuf_1852_Sharp_crop.jpg",
+     "kind": "record",
+     "cap": "The Sharp family in the register of assisted immigrants, ship Bourneuf, September 1852: John (32, from Dumfries), Marion (40), Robert (10), Thomas (8) and Nicholas (4).",
+     "credit": "Public Record Office Victoria, VPRS 14 Book 6 p. 21"
+    }
+   ]
   },
   {
    "id": "P111",
@@ -3441,6 +3474,11 @@
      "text": "INFERENCE: Caleb is Joseph's father. Two independent details agree: Clark County, Kentucky, and the father's death in 1864. Neither source names both Joseph and Caleb together.",
      "rating": "Probable",
      "src": "S73"
+    },
+    {
+     "text": "Supporting detail: Joseph's brother-in-law Stephen H. Reid Jr. married a Martha Capps 'a native of Clark County' in 1837 and named a son Caleb C. Reid.",
+     "rating": "Probable",
+     "src": "S78"
     }
    ],
    "open": "A Clark County will or deed naming Joseph as Caleb's son would confirm this."
@@ -3464,12 +3502,12 @@
   },
   {
    "id": "P123",
-   "name": "Stephen Reid",
+   "name": "Stephen H. Reid (senior)",
    "side": "gordon",
    "gen": 8,
    "living": false,
    "rating": "Probable",
-   "dates": "?-c.1826",
+   "dates": "?-c.1828",
    "relation": "5x great-grandfather (Sarah's father)",
    "facts": [
     {
@@ -3481,9 +3519,19 @@
      "text": "The journal's editor footnotes him as 'Stephen Reid, father of Sarah Anne Higgins Ried (Mrs. Joseph Capps)'.",
      "rating": "Probable",
      "src": "S75"
+    },
+    {
+     "text": "His son Stephen H. Reid Jr. (born Lexington, Kentucky, 23 April 1815, the seventh of twelve children and the eldest son) said in 1889 that his father was a native of Boston, Massachusetts, served as a marine in the United States Navy in John Adams's presidency, then came to Kentucky, married a Miss Prather, and worked at Lexington as a house carpenter. He took up about two sections of land in Morgan County, four tracts of which later fell inside Jacksonville, brought the family overland with two six-horse wagons and a carriage, reaching Morgan County on 1 May, and died the next year as their framed house was nearly finished, leaving his widow with nine children.",
+     "rating": "Probable",
+     "src": "S78"
+    },
+    {
+     "text": "The same sketch says Stephen Jr. married Martha Capps of Clark County, Kentucky, in 1837 (they named a son Caleb C.), and that his mother spent her last years in the home of her daughter, Mrs. Capps, dying at about eighty. INFERENCE: Mrs. Capps is Sarah, wife of Joseph; the second Reid-Capps marriage and the son named Caleb strengthen the link of Joseph to Caleb Capps of Clark County.",
+     "rating": "Probable",
+     "src": "S78"
     }
    ],
-   "open": "His wife's name. Sarah's middle name, Higgins, may be her mother's surname (INFERENCE, untested)."
+   "open": "His birth in Boston and his naval service; the 1889 dates (arrival 1826 or 1827) differ slightly from John Henry's memoir."
   },
   {
    "id": "P124",
@@ -3587,7 +3635,15 @@
      "src": "S11"
     }
    ],
-   "open": "Where he died; the family's records in Dumfriesshire (ScotlandsPeople, paid; ask first)."
+   "open": "Where he died; the family's records in Dumfriesshire (ScotlandsPeople, paid; ask first).",
+   "photos": [
+    {
+     "f": "photos/PROV_Bourneuf_1852_Sharp_crop.jpg",
+     "kind": "record",
+     "cap": "The Sharp family in the register of assisted immigrants, ship Bourneuf, September 1852: John (32, from Dumfries), Marion (40), Robert (10), Thomas (8) and Nicholas (4).",
+     "credit": "Public Record Office Victoria, VPRS 14 Book 6 p. 21"
+    }
+   ]
   },
   {
    "id": "P127",
@@ -3610,7 +3666,15 @@
      "src": "S11"
     }
    ],
-   "open": "Her death in Victoria: no Marion Sharp death between 1852 and 1925 matches, so she may be indexed under another spelling or have died before 1876 under another name."
+   "open": "Her death in Victoria: no Marion Sharp death between 1852 and 1925 matches, so she may be indexed under another spelling or have died before 1876 under another name.",
+   "photos": [
+    {
+     "f": "photos/PROV_Bourneuf_1852_Sharp_crop.jpg",
+     "kind": "record",
+     "cap": "The Sharp family in the register of assisted immigrants, ship Bourneuf, September 1852: John (32, from Dumfries), Marion (40), Robert (10), Thomas (8) and Nicholas (4).",
+     "credit": "Public Record Office Victoria, VPRS 14 Book 6 p. 21"
+    }
+   ]
   },
   {
    "id": "P128",
@@ -3735,6 +3799,24 @@
      "src": "S11"
     }
    ]
+  },
+  {
+   "id": "P134",
+   "name": "Miss Prather",
+   "side": "gordon",
+   "gen": 8,
+   "living": false,
+   "rating": "Probable",
+   "dates": "?",
+   "relation": "5x great-grandmother (Sarah Reid's mother)",
+   "facts": [
+    {
+     "text": "Married Stephen H. Reid Sr. in Kentucky; mother of twelve children. Widowed at Jacksonville about 1828, she kept the farm and family together and spent her last years with her daughter, Mrs. Capps, dying at about eighty. Her first name is not given.",
+     "rating": "Probable",
+     "src": "S78"
+    }
+   ],
+   "open": "Her first name. Sarah's middle name, Higgins, is not explained."
   }
  ],
  "unlinked": [
@@ -4000,7 +4082,7 @@
   ],
   "P35": [
    "P123",
-   null
+   "P134"
   ],
   "P109": [
    "P124",
