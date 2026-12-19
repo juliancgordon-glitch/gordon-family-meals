@@ -422,6 +422,31 @@
    "title": "Dixon (Illinois) Evening Telegraph, 25 January 1902, obituary of John Siefkin of South Dixon Township",
    "url": "https://archive.org/details/dixon-evening-telegraph-1902-01-25",
    "note": "OCR text"
+  },
+  "S84": {
+   "title": "PROV, VPRS 28/P0000, 50/361: estate of James Stimpson Hall, late of Goorambat, miller, deceased intestate (administration granted 15 Nov 1892); affidavits of Nicholes Johnstone Hall (widow), Joseph Hall and William Hall, inventory and accounts",
+   "url": "https://prov.vic.gov.au/search_journey/select?keywords=VPRS%2028%2FP0000%2C%2050%2F361",
+   "note": "digitised images read 19 Dec 2026"
+  },
+  "S85": {
+   "title": "PROV, VPRS 7591/P0002 and VPRS 28/P0000, 16/300: will of James Hall, late of the Broken Creek near Benalla, farmer (dated 18 Nov 1875), with affidavits of his son James Hall and the account of 1880",
+   "url": "https://prov.vic.gov.au/search_journey/select?keywords=VPRS%207591%2FP0002%2C%2016%2F300",
+   "note": "digitised images read 19 Dec 2026"
+  },
+  "S86": {
+   "title": "PROV, VPRS 7591/P0002 and VPRS 28/P0000, 15/141: will of John Sharp, late of the Broken Creek near Benalla, farmer (dated 11 Aug 1876), with affidavits of Thomas and Robert Sharp and Hugh Moodie",
+   "url": "https://prov.vic.gov.au/search_journey/select?keywords=VPRS%207591%2FP0002%2C%2015%2F141",
+   "note": "digitised images read 19 Dec 2026"
+  },
+  "S87": {
+   "title": "PROV probate index (VPRS 28): William Hall, Goorambat, merchant MLA, died 25 Apr 1903 (87/195); Joseph Hall, Goorambat, farmer, died 13 Jul 1912 (127/647); Nicholes J. Hall, Goorambat, widow, died 21 Apr 1921 (179/019)",
+   "url": "https://api.prov.vic.gov.au/search/query?q=series_id:28%20AND%20family_name:Hall%20AND%20description.residence:Goorambat",
+   "note": "index entries only"
+  },
+  "S88": {
+   "title": "Wikipedia, \"Electoral district of Benalla and Yarrawonga\": members list (William Hall, 1901-1903)",
+   "url": "https://en.wikipedia.org/wiki/Electoral_district_of_Benalla_and_Yarrawonga",
+   "note": "read 19 Dec 2026"
   }
  },
  "people": [
@@ -3116,6 +3141,11 @@
      "text": "His brother Robert William Hall died at Benalla in 1938 aged 56; parents James Stimpson Hall and Nicholas Johnstone Sharp (15583/1938). This fits the obituary's \"Robert (dead)\".",
      "rating": "Probable",
      "src": "S11"
+    },
+    {
+     "text": "Named as the youngest of eight surviving children in his father's 1892 estate papers.",
+     "rating": "Confirmed",
+     "src": "S84"
     }
    ],
    "dates": "1889-1939",
@@ -3195,7 +3225,7 @@
    "side": "congdon",
    "gen": 5,
    "living": false,
-   "rating": "Probable",
+   "rating": "Confirmed",
    "dates": "1841-1892",
    "relation": "2x great-grandfather (Frank Hall's father)",
    "facts": [
@@ -3210,11 +3240,6 @@
      "src": "S61"
     },
     {
-     "text": "Candidate death: James Simpson Hall, died at Devenish in 1892 aged 52, parents James Hall and Susannah Haley (6020/1892). Devenish adjoins Goorambat. A Joseph Hall who died at Benalla in 1912 aged 63 also had a father James Stimpson Hall and a mother Susannah Haley (8587/1912), so the Stimpson name ran in that Haley family. INFERENCE: the man of 1892 is probably Frank's father, and a son of an older James Stimpson Hall and Susannah Haley. Not yet proven.",
-     "rating": "Uncertain",
-     "src": "S11"
-    },
-    {
      "text": "Married Nicholes Johnstone Sharp in Victoria in 1871 (1859/1871).",
      "rating": "Confirmed",
      "src": "S11"
@@ -3225,12 +3250,35 @@
      "src": "S11"
     },
     {
-     "text": "INFERENCE: the 1892 Devenish death is his. Two of his children were born at Devenish in 1882-87, his mother died there in 1883, and the age (52) fits the 1841 Melbourne birth of a James Timson Hall to James and Susannah Hall. Moved from Uncertain to Probable.",
-     "rating": "Probable",
-     "src": "S11"
+     "text": "Died intestate on 22 June 1892, \"James Stimpson Hall late of Goorambat ... Miller\". His widow Nicholes Johnstone Hall swore that he left her and eight children: Marion Rogerson, Susannah Ellen, Margaret Ann, John Stimpson, Robert William, Bessie Rachel, Mary and Frank Rogerson Hall. Administration was granted to her on 15 November 1892.",
+     "rating": "Confirmed",
+     "src": "S84"
+    },
+    {
+     "text": "His estate was sworn at £9,810 (land £6,069, personal property £3,740), less debts of £6,449, much of it his quarter share of the mortgage and bank overdraft of Hall Brothers, the Goorambat business he owned with his brothers Joseph, Benjamin and William. He also held 25 shares in the Goorambat Butter Factory; the last bill was Dr Nicholson's, for medical attendance.",
+     "rating": "Confirmed",
+     "src": "S84"
+    },
+    {
+     "text": "From his father's 1875 will he received allotments 71A to 73B in the parish of Goorambat and, with his brother Joseph, the steam engine known as \"Mansfield\".",
+     "rating": "Confirmed",
+     "src": "S85"
+    },
+    {
+     "text": "His father-in-law John Sharp's 1876 will calls him \"James Hall Junior of the Broken Creek\".",
+     "rating": "Confirmed",
+     "src": "S86"
     }
    ],
-   "open": "His death certificate would confirm the 1892 death (paid; ask first)."
+   "open": "His baptism or birth registration in 1841 (indexed as James Timson Hall, Melbourne).",
+   "photos": [
+    {
+     "f": "photos/PROV_Admin_James_Stimpson_Hall_1892_crop.jpg",
+     "kind": "record",
+     "cap": "From Nicholas's sworn statement of August 1892: James died on 22 June 1892, leaving her and eight children, the youngest Frank Rogerson Hall.",
+     "credit": "Public Record Office Victoria, VPRS 28/P0000, 50/361 (S84)"
+    }
+   ]
   },
   {
    "id": "P110",
@@ -3238,7 +3286,7 @@
    "side": "congdon",
    "gen": 5,
    "living": false,
-   "rating": "Probable",
+   "rating": "Confirmed",
    "dates": "c.1848-1921",
    "relation": "2x great-grandmother (Frank Hall's mother)",
    "facts": [
@@ -3261,10 +3309,31 @@
      "text": "Came out as a child of four with her parents John and Marion Sharp and brothers Robert and Thomas on the assisted-immigrant ship Bourneuf, arriving September 1852; the family was from Dumfriesshire, Scotland. She is entered in the girls' column.",
      "rating": "Probable",
      "src": "S77"
+    },
+    {
+     "text": "Her father's will of 11 August 1876 left \"my daughter Nicholas Hall the wife of James Hall Junior of the Broken Creek\" £100 \"for her sole and separate use free from the debts and control of her husband\", and four young cattle then on Hopefield farm.",
+     "rating": "Confirmed",
+     "src": "S86"
+    },
+    {
+     "text": "Widowed in June 1892; as \"Nicholes Johnstone Hall of Goorambat, widow\" she administered her husband's estate, signing the final account in December 1894.",
+     "rating": "Confirmed",
+     "src": "S84"
+    },
+    {
+     "text": "Died at Goorambat on 21 April 1921, a widow; her will was proved (PROV 179/019, not yet digitised).",
+     "rating": "Probable",
+     "src": "S87"
     }
    ],
    "open": "Her baptism in Dumfriesshire, probably St Mungo parish, where her brother Robert was born.",
    "photos": [
+    {
+     "f": "photos/PROV_Will_John_Sharp_1876_crop.jpg",
+     "kind": "record",
+     "cap": "Her father's will, 11 August 1876, leaving £100 and cattle to \"my daughter Nicholas Hall the wife of James Hall Junior\".",
+     "credit": "Public Record Office Victoria, VPRS 7591/P0002, 15/141 (S86)"
+    },
     {
      "f": "photos/PROV_Bourneuf_1852_Sharp_crop.jpg",
      "kind": "record",
@@ -3616,11 +3685,11 @@
   },
   {
    "id": "P124",
-   "name": "James Stimpson Hall (senior)",
+   "name": "James Hall (senior)",
    "side": "congdon",
    "gen": 6,
    "living": false,
-   "rating": "Probable",
+   "rating": "Confirmed",
    "dates": "c.1811-1877",
    "relation": "4x great-grandfather (James Stimpson Hall's father)",
    "facts": [
@@ -3648,9 +3717,43 @@
      "text": "Not found in Victoria's register of assisted immigrants (searched 14 Dec 2026). A James Hall, 30, on the Westminster in July 1841 travelled with an Elizabeth, 24, and children Edmund and Silvanus, so is a different man. The family may have come unassisted, or by way of Sydney or Van Diemen's Land, before 1841.",
      "rating": "Probable",
      "src": "S77"
+    },
+    {
+     "text": "Farmer of the Broken Creek near Benalla. Died 24 February 1877 (Bain and Co. of Benalla, undertakers). His will of 18 November 1875 left his wife Susannah the use of everything for her life, then land to each son: James Stimpson Hall (Goorambat 71A-73B), Joseph (Goorambat 70A-B), Benjamin (Devenish 8A-B and Stewarton 25A-B) and William (Devenish 5-7). His daughters Rachel, Mary (Mrs Johnston), Ann (Mrs Ellis) and Susannah were to have cash legacies from the sale of land at Dookie.",
+     "rating": "Confirmed",
+     "src": "S85"
+    },
+    {
+     "text": "He owned two steam engines: \"Mansfield\", left to James Stimpson and Joseph, and a \"truss frame engine\", left to Benjamin and William.",
+     "rating": "Confirmed",
+     "src": "S85"
+    },
+    {
+     "text": "He named his neighbour John Sharp of the Broken Creek, Nicholas's father, as executor. John died first, so in 1877 the eldest son James took out administration with the will annexed. He swore that his father left a widow and eight children, then all living: James, Ann (wife of Cornelius Ellis), Mary (wife of Frederick Johnson), Joseph, Susannah (wife of James Sharp), William and Rachel (both under 21). The list misses Benjamin, who is named in the will and the 1880 account. Estate: land £2,592, other property £810.",
+     "rating": "Confirmed",
+     "src": "S85"
+    },
+    {
+     "text": "He signed his will simply \"James Hall\". INFERENCE: the 1877 death indexed as James Stimpson Hall (age 66, parents William Hall and Mary Stimpson) is still his: the year and his wife Susannah Haley match, though the indexer may have borrowed the middle name from his son.",
+     "rating": "Probable",
+     "src": "S11"
+    },
+    {
+     "text": "INFERENCE: his youngest son William is very probably the William Hall of Goorambat, merchant, who sat in the Victorian Legislative Assembly for Benalla and Yarrawonga from 1901 and died on 25 April 1903. A William Hall of Goorambat, merchant, was James Stimpson Hall's brother and business partner in 1892.",
+     "rating": "Probable",
+     "src": "S87"
     }
    ],
-   "open": "Where he died in 1877 and where he came from; his death certificate (paid; ask first) would give his birthplace and years in the colony."
+   "open": "Where he was born, about 1811, and when he and Susannah reached Port Phillip (before 1841).",
+   "also": "James Stimpson Hall (death index)",
+   "photos": [
+    {
+     "f": "photos/PROV_Will_James_Hall_1875_crop.jpg",
+     "kind": "record",
+     "cap": "The opening of his will, 18 November 1875: John Sharp is executor, his wife Susannah has the estate for life, then land goes to his sons James Stimpson, Joseph, Benjamin and William, and the engines are shared out.",
+     "credit": "Public Record Office Victoria, VPRS 7591/P0002, 16/300 (S85)"
+    }
+   ]
   },
   {
    "id": "P125",
@@ -3671,6 +3774,11 @@
      "text": "INFERENCE: she is the Susannah Haley named as mother of the Hall children above. The maiden name and the place (Devenish, where her son James died in 1892 and two of his children were born) both match.",
      "rating": "Probable",
      "src": "S11"
+    },
+    {
+     "text": "Widow in 1877; her husband's will gave her the use of the whole estate for her life. She was still living in November 1880.",
+     "rating": "Confirmed",
+     "src": "S85"
     }
    ],
    "open": "Her marriage to James Hall; probably before 1841, outside Victoria."
@@ -3681,7 +3789,7 @@
    "side": "congdon",
    "gen": 6,
    "living": false,
-   "rating": "Probable",
+   "rating": "Confirmed",
    "dates": "c.1819-1876",
    "relation": "4x great-grandfather (Nicholas's father)",
    "facts": [
@@ -3714,10 +3822,26 @@
      "text": "A John Sharp, son of John and Marion, died in 1855 aged 4 months (47/1855). INFERENCE: possibly a son born in Victoria after the family arrived; the names are common, so not linked.",
      "rating": "Uncertain",
      "src": "S11"
+    },
+    {
+     "text": "Farmer of Hopefield Farm, the Broken Creek near Benalla. Made his will on 11 August 1876 and died two days later, on 13 August. He left the farm to his son Thomas, who was to pay £150 to his brother Robert (then of Burramine) and £100 to their sister Nicholas Hall. Estate: land £960, other property £456.",
+     "rating": "Confirmed",
+     "src": "S86"
+    },
+    {
+     "text": "He was the executor named in the 1875 will of his neighbour James Hall, father of his son-in-law.",
+     "rating": "Confirmed",
+     "src": "S85"
     }
    ],
    "open": "Where he died; the family's records in Dumfriesshire (ScotlandsPeople, paid; ask first).",
    "photos": [
+    {
+     "f": "photos/PROV_Will_John_Sharp_1876_crop.jpg",
+     "kind": "record",
+     "cap": "His will, 11 August 1876: Hopefield farm to his son Thomas, money to his son Robert and to \"my daughter Nicholas Hall the wife of James Hall Junior\".",
+     "credit": "Public Record Office Victoria, VPRS 7591/P0002, 15/141 (S86)"
+    },
     {
      "f": "photos/PROV_Bourneuf_1852_Sharp_crop.jpg",
      "kind": "record",
@@ -3745,9 +3869,14 @@
      "text": "Named as mother, maiden name Rogerson, in her daughter Nicholas's 1921 death entry; her son Robert's 1898 entry calls her Mary Rogerson. Her granddaughter Marion Rogerson Hall (born Benalla 1872) and grandson Frank Rogerson Hall carried her name.",
      "rating": "Probable",
      "src": "S11"
+    },
+    {
+     "text": "INFERENCE: John Sharp's will of August 1876 mentions no wife, so Marion had very probably died before then.",
+     "rating": "Probable",
+     "src": "S86"
     }
    ],
-   "open": "Her death in Victoria: no Marion Sharp death between 1852 and 1925 matches, so she may be indexed under another spelling or have died before 1876 under another name.",
+   "open": "Her death, probably between 1852 and 1876 (no Marion or Mary Sharp death found in the index yet).",
    "photos": [
     {
      "f": "photos/PROV_Bourneuf_1852_Sharp_crop.jpg",
