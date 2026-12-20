@@ -447,6 +447,26 @@
    "title": "Wikipedia, \"Electoral district of Benalla and Yarrawonga\": members list (William Hall, 1901-1903)",
    "url": "https://en.wikipedia.org/wiki/Electoral_district_of_Benalla_and_Yarrawonga",
    "note": "read 19 Dec 2026"
+  },
+  "S89": {
+   "title": "Wikipedia, \"Daniel Keen Congdon\": born Chatham, Kent, August 1836, to William John Congdon and Sarah Ann Scott; to Western Australia 1853; married Jane Ainslie Fairbairn 1861; Mayor of Fremantle; MLC 1892-1900; died 1907",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Keen_Congdon",
+   "note": "read 20 Dec 2026; cites Western Mail obituaries of Jan-Feb 1907 and the Biographical Register of Members of the Parliament of Western Australia"
+  },
+  "S90": {
+   "title": "Who's Who, 1940 (London: A. & C. Black), p. 2448: PARKES, Ernest William, C.M.G. 1935",
+   "url": "https://archive.org/details/whos-who_1940",
+   "note": "read 20 Dec 2026"
+  },
+  "S91": {
+   "title": "Wikipedia, \"Clerk of the Australian House of Representatives\": list of clerks (Ernest William Parkes CMG, 27 Oct 1927 to 22 Mar 1937)",
+   "url": "https://en.wikipedia.org/wiki/Clerk_of_the_Australian_House_of_Representatives",
+   "note": "read 20 Dec 2026"
+  },
+  "S92": {
+   "title": "Terence Maher, Bond (Melbourne: William Heinemann Australia, 1990), search snippets only (book is lending-restricted): \"entrepreneur extraordinaire John Rogerson Hall had sold Slater Walker subsidiary, St James...\" and \"Melbourne-based, listed property developer, the Savoy Corporation Ltd.\"; also a 1973 conference membership list giving \"John Rogerson Hall, P.O. Box 421, Southport, Queensland\"",
+   "url": "https://archive.org/details/bond0000mahe",
+   "note": "snippets read via archive.org full-text search, 20 Dec 2026; second item archive.org/details/proceedingsoffou0004jame"
   }
  },
  "people": [
@@ -1140,10 +1160,20 @@
      "text": "Two of his children, Daniel James Farmer and Lavinia Rosina Congdon, were baptised in South Australia in 1884, father Edward.",
      "rating": "Probable",
      "src": "S47"
+    },
+    {
+     "text": "INFERENCE: Edward was probably a younger brother of Daniel Keen Congdon (1836-1907) of Fremantle, Western Australia, son of William John Congdon and Sarah Ann Scott, who came from Chatham, Kent, to Western Australia in 1853. Edward named sons Daniel Edward Fairbairn (died 1882) and Edward Charles Keen (died 1886), and later Kean Charles (1890); Daniel Keen Congdon's wife was Jane Ainslie Fairbairn. Separately, a William John Congdon who died at South Melbourne in 1894 aged 43 had parents William Congdon and Sarah Scott, so another son of that couple came to Victoria. No record yet names Edward's parents. Lead from Ted (family).",
+     "rating": "Uncertain",
+     "src": "S89"
+    },
+    {
+     "text": "A son, Henry Edgar Congdon, died at Footscray in 1890 aged 10 (11847/1890), parents Edward and Sophia (Jury).",
+     "rating": "Confirmed",
+     "src": "S11"
     }
    ],
    "dates": "c.1840-?",
-   "open": "Where he was born. No Edward Congdon birth is in the South Australian index, but registration there began only in 1842. A William, Sophia, James, Timothy and Elizabeth Congdon arrived in South Australia in 1839 (ship and birthplaces members only); INFERENCE, untested: if this William was Edward's father, Edward may have been born at sea or in Adelaide about 1840. Genealogy SA's Biographical Index of South Australians has an entry for him, with members-only life details. The Biographical Index of South Australians has an entry for him (parents not recorded; other fields members only). Free sources are exhausted; a Genealogy SA lookup or his 1867 marriage certificate (paid; ask first) are the next steps."
+   "open": "Where he was born and who his parents were. The strongest lead is now Western Australia: the names Daniel, Keen and Fairbairn among his children point to Daniel Keen Congdon's family (William John Congdon and Sarah Ann Scott, of Chatham, Kent; to WA in 1853). If so, he was probably born in Kent about 1839-40, which would also explain why he is not in the South Australian birth index. The older idea, that he belonged to the William Congdon family that reached South Australia in 1839, is untested. The record that would settle it is his 1915 Victorian death certificate (informant's statement of parents and birthplace; paid, ask first), or his 1867 Adelaide marriage certificate (paid). Daniel Keen Congdon's 1907 obituaries in the Western Mail are on Trove, which blocks automated reading."
   },
   {
    "id": "P25",
@@ -2513,9 +2543,14 @@
      "text": "Given as the father of Edward Congdon in a descendant tree compiled from indexes.",
      "rating": "Uncertain",
      "src": "S44"
+    },
+    {
+     "text": "A William John Congdon died at South Melbourne in 1894 aged 43 (14289/1894); the index names his parents as William Congdon and Sarah Scott. These are the parents of Daniel Keen Congdon of Fremantle (born Chatham, Kent, 1836; to Western Australia with his parents in 1853, where his father was a pharmacist with the Penal Department). INFERENCE: Edward's father William may be this William John Congdon. Unproven: no record yet names Edward as his son.",
+     "rating": "Uncertain",
+     "src": "S11"
     }
    ],
-   "open": "Whether he is the William Congdon who arrived in South Australia in 1839 with a Sophia, James, Timothy and Elizabeth Congdon."
+   "open": "Whether he is William John Congdon, pharmacist, of Chatham, Kent, and Fremantle, Western Australia (wife Sarah Ann Scott), or the William Congdon who arrived in South Australia in 1839. The naming evidence favours the first."
   },
   {
    "id": "P76",
@@ -3146,6 +3181,16 @@
      "text": "Named as the youngest of eight surviving children in his father's 1892 estate papers.",
      "rating": "Confirmed",
      "src": "S84"
+    },
+    {
+     "text": "His sister Susannah Ellen (\"Susanne\") married Ernest William Parkes in 1902 (6466/1902). Who's Who 1940 describes Parkes as husband of \"late Susannah Ellen, 2nd d. of late James Stimpson Hall, Goorambat, Victoria\" (two sons); he joined the Government Printing Office in Melbourne in 1887, was on the first staff of the federal House of Representatives in 1901, was Clerk of the House of Representatives at Canberra from 1927 to 1937, and was made C.M.G. in 1935. He remarried in 1928.",
+     "rating": "Confirmed",
+     "src": "S90"
+    },
+    {
+     "text": "Ted (family) suggests a link with John Rogerson Hall of the Savoy Corporation. A John Rogerson Hall was a Melbourne entrepreneur in the 1970s, connected with the Savoy Corporation Ltd, a listed Melbourne property developer, and was listed at Southport, Queensland, in 1973. INFERENCE: Rogerson was Frank's own middle name, from his grandmother Marion Rogerson, so this may be Frank's son Jack (born about 1926). Not yet tested against any record.",
+     "rating": "Family",
+     "src": "S92"
     }
    ],
    "dates": "1889-1939",

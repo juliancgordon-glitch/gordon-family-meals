@@ -608,3 +608,17 @@ Next: AIF service record of Frank Rogerson Hall (NAA B2455); Frank's birth certi
 - Index only (S87): William Hall, Goorambat, merchant MLA, died 25 Apr 1903; Joseph Hall, Goorambat, farmer, died 13 Jul 1912; Nicholes J. Hall, Goorambat, widow, died 21 Apr 1921 (not digitised). Wikipedia (S88): William Hall member for Benalla and Yarrawonga 1901-1903, no article. INFERENCE: the MLA is James senior's son William.
 - Other Goorambat Halls in the probate index, not linked: Charles R. Hall, member AIF, died 29 Jul 1916; Emma Hall, married, died 1914; Benjamin Hall "the younger", farmer, died 1934.
 - Parliament of Victoria "Re-Member" biography of William Hall would likely give his birthplace and parents; host not allowed yet.
+
+## Round 55 (20 Dec 2026): Ted's leads
+
+Leads from Ted (family, by email): Keen Congdon of Fremantle; John Rogerson Hall and the Savoy Corporation; the Mouchemores of Queenscliff; Hall Brothers, Goorambat; the Congdons of Williamstown and the Congdon Coaches Cup; a FamilySearch tree for Geoffrey Mouchemore Congdon (KCRB-XYL).
+
+- Keen Congdon: Wikipedia "Daniel Keen Congdon" (S89): born Chatham, Kent, 1836, son of William John Congdon and Sarah Ann Scott; to WA 1853; married Jane Ainslie Fairbairn; Mayor of Fremantle; MLC; died 1907. Victorian death index: William John Congdon, South Melbourne, 1894, aged 43, parents Wm and Sarah (Scott) (S11). With Edward's sons Daniel Edward Fairbairn, Edward Charles Keen and Kean Charles, this makes Edward very probably Daniel's brother. Kept as INFERENCE (Uncertain) on P24 and P75: no record names Edward's parents. Also found Henry Edgar Congdon, died Footscray 1890 aged 10, parents Edward and Sophia (Jury).
+- Searched: NSW and WA Blue Books 1862-70 on archive.org (those years are NSW; WA series starts 1883; no Congdon before D. K. Congdon). WA BDM online index no longer served at bdm.justice.wa.gov.au (redirects to wa.gov.au). Trove blocked.
+- Hall: Who's Who 1940 (S90): Ernest William Parkes CMG married 1902 Susannah Ellen, 2nd daughter of the late James Stimpson Hall of Goorambat; Clerk of the House of Representatives 1927-37 (S91). Marriage confirmed in Victorian index 6466/1902. Added to P107 and the narrative.
+- John Rogerson Hall: 1970s Melbourne entrepreneur linked with the Savoy Corporation Ltd; listed at Southport, Qld, in 1973 (S92, snippets only; book is lending-restricted). INFERENCE only that he may be Frank's son Jack. Rated Family.
+- Hall Brothers, Goorambat: already covered by S84 and S85; nothing new found.
+- Congdons of Williamstown / Congdon Coaches Cup: nothing found in archive.org or Wikipedia. Trove would be the source but is blocked.
+- Mouchemores of Queenscliff: already well covered.
+- FamilySearch KCRB-XYL: ancestors.familysearch.org is not on the allowed network list; not read.
+- Paid options (not bought): Edward Congdon's 1915 Victorian death certificate (reg. 1433/1915) should name his parents and birthplace.
