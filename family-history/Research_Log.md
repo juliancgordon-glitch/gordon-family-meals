@@ -622,3 +622,12 @@ Leads from Ted (family, by email): Keen Congdon of Fremantle; John Rogerson Hall
 - Mouchemores of Queenscliff: already well covered.
 - FamilySearch KCRB-XYL: ancestors.familysearch.org is not on the allowed network list; not read.
 - Paid options (not bought): Edward Congdon's 1915 Victorian death certificate (reg. 1433/1915) should name his parents and birthplace.
+
+## Round 56 (20 Dec 2026): FamilySearch tree and photos (Ted's link)
+
+User asked to check the FamilySearch link KCRB-XYL. Network access added (approved): ancestors.familysearch.org, edge.fscdn.org, foundry.familysearch.org, sg30p0.familysearch.org, tree-portraits-pgp.familysearchcdn.org. Read the public profile data for Geoffrey (KCRB-XYL), Edward Randolph (LZ8K-VZS), Olive (KHD1-TCX), Margaret (LX1T-927), Daniel Mouchemore (G2M9-S7Q) and Elsie Wilson (KHPV-796) (S93). No login.
+
+- Records among the uploads: the 1914 Congdon-Mouchemore marriage certificate (S94), Daniel Mouchemore's 1911 death certificate (S95), the Williamstown Chronicle obituary of Olive (26 Apr 1946) and the 1946 notices (S96), and headstones at Queenscliff and for Elsie Hall (S98). Rated Confirmed where the image of the record was read.
+- Key findings: in 1914 the elder Edward Congdon was alive, a labourer at Yarraville, which upgrades the 1915 Footscray death to Probable for P24. Edward Randolph was "Ted". The 1946 notices list the children Daphne, Mona, Nellie, Joan, Keenie, Geoffrey and Jack; Daphne is probably the 1909 daughter of the first marriage (INFERENCE). Daniel Mouchemore's certificate lists seven living children and his parents. Mary Mouchemore died 26 Dec 1928 (headstone). Elsie's headstone names her children John and Margaret.
+- FamilySearch-only dates (Margaret b. 11 May 1929 Lakes Entrance; Olive b. 18 Nov 1887; Edward Randolph b. 14 Mar 1879, d. 1 Oct 1953; Elsie b. 29 Oct 1895, d. 27 Feb 1978) entered as Uncertain or Probable with the FamilySearch source.
+- Photos added (taken before 1955, out of copyright in Australia; credited to FamilySearch Memories, S97): the 1950 wedding and wedding party; Ted and Olive 1938; two of Olive; Daniel Mouchemore; Edward Randolph's brothers and sisters (cropped to the photograph; family labels summarised without the one non-family name); Elsie as a girl (two); Margaret as a child (three). Not used: headstone photos and screenshots (kept in Documents only), and later colour snapshots.

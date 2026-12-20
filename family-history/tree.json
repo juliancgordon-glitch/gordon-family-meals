@@ -467,6 +467,36 @@
    "title": "Terence Maher, Bond (Melbourne: William Heinemann Australia, 1990), search snippets only (book is lending-restricted): \"entrepreneur extraordinaire John Rogerson Hall had sold Slater Walker subsidiary, St James...\" and \"Melbourne-based, listed property developer, the Savoy Corporation Ltd.\"; also a 1973 conference membership list giving \"John Rogerson Hall, P.O. Box 421, Southport, Queensland\"",
    "url": "https://archive.org/details/bond0000mahe",
    "note": "snippets read via archive.org full-text search, 20 Dec 2026; second item archive.org/details/proceedingsoffou0004jame"
+  },
+  "S93": {
+   "title": "FamilySearch Family Tree, published profiles: Geoffrey Mouchemore Congdon (KCRB-XYL), Edward Randolph Congdon (LZ8K-VZS), Olive Grace Mouchemore (KHD1-TCX), Margaret Jean Hall (LX1T-927), Daniel Mouchemore (G2M9-S7Q), Elsie Wilson (KHPV-796)",
+   "url": "https://ancestors.familysearch.org/en/KCRB-XYL/geoffrey-mouchemore-congdon-1917-1957",
+   "note": "user-contributed tree, read 20 Dec 2026; lead from Ted (family). Dates not found in other records are rated Uncertain."
+  },
+  "S94": {
+   "title": "Certificate of marriage, Edward Randolph Congdon and Olive Grace Mouchemore, Bay Street, Queenscliff, 25 March 1914 (Queenscliff district, no. 122 in register); image shared on FamilySearch Memories",
+   "url": "https://www.familysearch.org/photos/artifacts/51789293",
+   "note": "read 20 Dec 2026"
+  },
+  "S95": {
+   "title": "Victorian death certificate, Daniel Mouchemore, died 4 November 1911 at Geelong Hospital (Geelong district); image shared on FamilySearch Memories",
+   "url": "https://www.familysearch.org/photos/artifacts/51789835",
+   "note": "read 20 Dec 2026"
+  },
+  "S96": {
+   "title": "Williamstown Chronicle, 26 April 1946, p. 3: \"Mrs O. G. Congdon\" obituary, and Congdon in memoriam notices for Olive (April 1946); screenshots from Trove shared on FamilySearch Memories",
+   "url": "https://www.familysearch.org/photos/artifacts/110736795",
+   "note": "notices image: familysearch.org/photos/artifacts/212085735; read 20 Dec 2026"
+  },
+  "S97": {
+   "title": "Family photographs shared publicly on FamilySearch Memories by a family member (artifacts 47085737, 47085839, 47674892, 47674713, 75109740, 53838137, 47675934, 48032121, 48032120, 47675947, 48032290, 48032289); all taken before 1955 and out of copyright in Australia",
+   "url": "https://www.familysearch.org/photos/artifacts/47085737",
+   "note": "downloaded 20 Dec 2026"
+  },
+  "S98": {
+   "title": "Headstone photographs on FamilySearch Memories: Daniel and Mary Mouchemore, Queenscliff (artifact 48032291); Elsie Hall (artifact 142422630)",
+   "url": "https://www.familysearch.org/photos/artifacts/48032291",
+   "note": "read 20 Dec 2026; images kept in Documents only"
   }
  },
  "people": [
@@ -1084,6 +1114,51 @@
      "text": "A compiled tree gives a first marriage in 1908 to Hilda Jane Hannaford, who died in 1911, with a daughter born in 1909.",
      "rating": "Uncertain",
      "src": "S44"
+    },
+    {
+     "text": "Married Olive Grace Mouchemore at Bay Street, Queenscliff, on 25 March 1914, by licence, by the rites of the Methodist Church of Australasia. He was 34, an engine driver, of 47 Thompson Street, Williamstown; a widower whose wife had died in August (1911), with one child living. He gave his birthplace as Fitzroy and his parents as Edward Congdon, labourer, of Yarraville, and Sophia Jury. One witness signed as Rubin (Reuben) Congdon, his younger brother; the other was Hilda Jane Mouchemore, the bride's sister.",
+     "rating": "Confirmed",
+     "src": "S94"
+    },
+    {
+     "text": "His wife called him Ted: her 1946 notice was \"inserted by her loving husband, Ted\".",
+     "rating": "Confirmed",
+     "src": "S96"
+    },
+    {
+     "text": "The FamilySearch tree gives his birth as 14 March 1879 (South Australia) and death as 1 October 1953 at Williamstown; his first marriage, to Hilda Jane Hannaford, on 5 August 1908; a child born 29 June 1909 at North Fitzroy; and Hilda's death on 22 August 1911 at Fitzroy. The 1914 certificate agrees that his first wife died in August.",
+     "rating": "Probable",
+     "src": "S93"
+    },
+    {
+     "text": "A family photograph labelled \"The Congdons, Dad's brothers & sisters\" shows his brothers and sisters (he is not in it): the labels name Uncle Rubin, Great Aunt Rose, Aunt Rose, Uncle Keene, Aunt Fan and Uncle Ralph. INFERENCE: Rubin is Reuben Cheveley, Keene is Kean Charles, Fan is Fanny and Ralph is Ralph Herbert; \"Great Aunt Rose\" may be a sister of Edward or Sophia.",
+     "rating": "Family",
+     "src": "S97"
+    },
+    {
+     "text": "INFERENCE: the daughter Daphne named in the 1946 notices, who is not among the Williamstown births, is probably his daughter by Hilda, born in 1909.",
+     "rating": "Uncertain",
+     "src": "S96"
+    }
+   ],
+   "photos": [
+    {
+     "f": "photos/FS_Edward_Olive_Congdon_1938.jpg",
+     "kind": "portrait",
+     "cap": "Edward Randolph (\"Ted\") and Olive Congdon, labelled \"Dad Mum 1938\".",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    },
+    {
+     "f": "photos/FS_Congdon_siblings.jpg",
+     "kind": "context",
+     "cap": "His brothers and sisters, about 1905-10. The family's labels name Reuben, Kean, Ralph, Fan, Rose and a Great Aunt Rose.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    },
+    {
+     "f": "photos/FS_Marriage_Congdon_Mouchemore_1914_crop.jpg",
+     "kind": "record",
+     "cap": "His 1914 marriage certificate, giving his parents as Edward Congdon, labourer, of Yarraville, and Sophia Jury.",
+     "credit": "Victorian marriage certificate, Queenscliff 1914, shared on FamilySearch Memories (S94)"
     }
    ]
   },
@@ -1106,10 +1181,45 @@
      "text": "Died at Williamstown in 1946 aged 58 (reg. 3070/1946); notice in The Age, 16 April 1946.",
      "rating": "Probable",
      "src": "S11"
+    },
+    {
+     "text": "Married at Bay Street, Queenscliff, on 25 March 1914: aged 26, home duties, spinster, born at Queenscliff; father Daniel Mouchemore, deceased; mother Mary Carver.",
+     "rating": "Confirmed",
+     "src": "S94"
+    },
+    {
+     "text": "Died suddenly on 15 April 1946, of 165 Aitken Street, Williamstown, \"born at Queenscliff 58 years ago\"; buried in Williamstown Cemetery after a Methodist service. Notices were placed by her husband Ted and the children, by her sister Hilda and Hilda's husband Jack Stafford, by Keenie and her family, and by her daughter Nell and Nell's family.",
+     "rating": "Confirmed",
+     "src": "S96"
+    },
+    {
+     "text": "The FamilySearch tree gives her birth as 18 November 1887 at Queenscliff.",
+     "rating": "Uncertain",
+     "src": "S93"
     }
    ],
    "memory": [
     "The family name Mouchemore."
+   ],
+   "photos": [
+    {
+     "f": "photos/FS_Olive_Mouchemore_young.jpg",
+     "kind": "portrait",
+     "cap": "Olive Grace Mouchemore as a young woman.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    },
+    {
+     "f": "photos/FS_Olive_Mouchemore_portrait.jpg",
+     "kind": "portrait",
+     "cap": "Olive Congdon, studio portrait.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    },
+    {
+     "f": "photos/FS_Edward_Olive_Congdon_1938.jpg",
+     "kind": "context",
+     "cap": "Olive with her husband Ted, 1938.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    }
    ]
   },
   {
@@ -1127,8 +1237,8 @@
      "src": "S11"
     },
     {
-     "text": "An Edw. Congdon died at Footscray in 1915 aged 76 (reg. 1433/1915); parents not stated. INFERENCE: probably this Edward, as the age fits a birth about 1839-40 and the family lived at Footscray.",
-     "rating": "Uncertain",
+     "text": "An Edw. Congdon died at Footscray in 1915 aged 76 (reg. 1433/1915); parents not stated. INFERENCE: probably this Edward, as the age fits a birth about 1839-40 and the family lived at Footscray. The 1914 marriage certificate of his son Edward Randolph shows him alive in March 1914 as a labourer at Yarraville, in the Footscray district, and the FamilySearch tree dates his death to 18 February 1915 at Yarraville (S94, S93).",
+     "rating": "Probable",
      "src": "S11"
     },
     {
@@ -1170,6 +1280,16 @@
      "text": "A son, Henry Edgar Congdon, died at Footscray in 1890 aged 10 (11847/1890), parents Edward and Sophia (Jury).",
      "rating": "Confirmed",
      "src": "S11"
+    },
+    {
+     "text": "Alive on 25 March 1914, described on his son's marriage certificate as \"Edward Congdon, labourer, Yarraville\".",
+     "rating": "Confirmed",
+     "src": "S94"
+    },
+    {
+     "text": "The FamilySearch tree gives him the dates 1841-1915 and his marriage to Sophia as 30 September 1867.",
+     "rating": "Uncertain",
+     "src": "S93"
     }
    ],
    "dates": "c.1840-?",
@@ -1236,10 +1356,34 @@
      "text": "Helped save a seaman swept overboard in March 1886; one of the Queenscliff lifeboat crew that rescued the crew of the Gange in July 1887, and of the crew that went to the Alert when she sank off Sorrento in December 1893. Lived in Fish Street (1903) and Bay Street (1909), Queenscliff.",
      "rating": "Probable",
      "src": "S48"
+    },
+    {
+     "text": "Death certificate: died 4 November 1911 at Geelong Hospital, a fisherman, aged 53, after an operation (carcinoma of the colon). Parents: Daniel Lavercence (Laverance) Mouchimore, fisherman, and Caroline Mouchimore, formerly Mouritz. Born in Victoria and lived there all his life; married at Drysdale at 21 to Mary Carver. Children then living: Catherine 30, Alice 28, Ellen 26, Olive 23, Hilda 21, Cecily 19 and William 15. Buried at Queenscliff on 5 November.",
+     "rating": "Confirmed",
+     "src": "S95"
+    },
+    {
+     "text": "His headstone at Queenscliff reads \"our dear parents Daniel Mouchemore, died 4 Nov. 1911, aged 52 years; Mary Mouchemore, died 26 Dec. 1928, aged 69 years; also Norman Groves, grandson of the above, died 17 March 1922, aged 7 years\".",
+     "rating": "Confirmed",
+     "src": "S98"
     }
    ],
    "dates": "1858-1911",
-   "open": "His mother. His death entry names Caroline Mouritz, but she was married to Thomas Longridge Wayth until 1856 and married Daniel's father only in 1870; the surname study asks whether the older children had a different mother, possibly a Brooks."
+   "open": "His mother. His death entry names Caroline Mouritz, but she was married to Thomas Longridge Wayth until 1856 and married Daniel's father only in 1870; the surname study asks whether the older children had a different mother, possibly a Brooks.",
+   "photos": [
+    {
+     "f": "photos/FS_Daniel_Mouchemore.jpg",
+     "kind": "portrait",
+     "cap": "Daniel Mouchemore, fisherman and lifeboatman of Queenscliff.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    },
+    {
+     "f": "photos/FS_Death_Daniel_Mouchemore_1911_crop.jpg",
+     "kind": "record",
+     "cap": "His 1911 death certificate, naming his parents.",
+     "credit": "Victorian death certificate, 1911, shared on FamilySearch Memories (S95)"
+    }
+   ]
   },
   {
    "id": "P27",
@@ -1259,6 +1403,11 @@
      "text": "Birth registered at Indented Head in 1860 (2566/1860), a twin of Catherine (2565/1860); parents Richard Carver and Catherine Barrey. The surname study gives her birth date as 7 March 1860, at Indented Head.",
      "rating": "Probable",
      "src": "S11"
+    },
+    {
+     "text": "Died 26 December 1928, aged 69, according to the family headstone at Queenscliff.",
+     "rating": "Confirmed",
+     "src": "S98"
     }
    ],
    "dates": "1860-1928"
@@ -1322,6 +1471,25 @@
      "text": "Married Miss Margaret Hall at the Independent Church, Collins Street, Melbourne, on 4 March 1950. His brother Mr. Jack Congdon was one of his attendants and two of his nieces were flower girls; the couple's future home was to be Williamstown.",
      "rating": "Confirmed",
      "src": "S60"
+    },
+    {
+     "text": "The 1946 notices for his mother name her children as daughters Daphne, Mona, Nellie, Joan and Keenie and sons Geoffrey and Jack. The FamilySearch tree gives a younger brother John Edward Daniel Congdon (1928-2011), probably the Jack who was his attendant in 1950.",
+     "rating": "Probable",
+     "src": "S96"
+    }
+   ],
+   "photos": [
+    {
+     "f": "photos/FS_Congdon_Hall_wedding_1950.jpg",
+     "kind": "portrait",
+     "cap": "Geoffrey and Margaret on their wedding day, 4 March 1950.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    },
+    {
+     "f": "photos/FS_Congdon_Hall_wedding_party_1950.jpg",
+     "kind": "context",
+     "cap": "The wedding party, Melbourne, 4 March 1950.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
     }
    ]
   },
@@ -1370,14 +1538,44 @@
      "text": "Married Geoffrey Congdon of Williamstown at the Independent Church, Collins Street, Melbourne, on 4 March 1950. Described as the daughter of the late Mr. Frank Hall of Daadenning Creek, Western Australia, and Mrs. Hall, now of Kooyong, Victoria. Given away by her brother, Mr. Jack Hall; a cousin, Miss Betty Williams, was a bridesmaid. The reception was at the Masonic Hall, Kew. The wedding was reported in the Kellerberrin paper as \"of interest to many folk in the District\", and old friends in WA sent telegrams.",
      "rating": "Confirmed",
      "src": "S60"
+    },
+    {
+     "text": "The FamilySearch tree gives her birth as 11 May 1929 at Lakes Entrance, Victoria, her mother's home town.",
+     "rating": "Uncertain",
+     "src": "S93"
+    },
+    {
+     "text": "Her mother's headstone calls Elsie \"beloved mother of John and Margaret\".",
+     "rating": "Probable",
+     "src": "S98"
     }
    ],
    "memory": [
     "Maiden name Hall.",
     "Lived in Clunes, near Ballarat."
    ],
-   "open": "Her birth: probably in Victoria about 1928-29, before the family moved to Western Australia (INFERENCE from the 1939 obituary); the Victorian birth index is closed after 1924. Her brother Jack Hall was probably born about 1926.",
-   "nickname": "Grandma Woolie"
+   "open": "Her birth: the FamilySearch tree says 11 May 1929 at Lakes Entrance, which fits the 1939 obituary and her mother's family there; the Victorian birth index is closed after 1924, so this is not yet confirmed. Her brother John (\"Jack\") Hall was probably born at Benalla in October 1926 (the FamilySearch tree gives a child of Elsie born there on 5 October 1926).",
+   "nickname": "Grandma Woolie",
+   "photos": [
+    {
+     "f": "photos/FS_Margaret_Hall_child.jpg",
+     "kind": "portrait",
+     "cap": "Margaret as a small girl, probably early 1930s.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    },
+    {
+     "f": "photos/FS_Margaret_Hall_rooster.jpg",
+     "kind": "context",
+     "cap": "Margaret with a rooster, probably on the farm at Daadenning Creek, Western Australia, in the 1930s.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    },
+    {
+     "f": "photos/FS_Margaret_Hall_sheep.jpg",
+     "kind": "context",
+     "cap": "Margaret with sheep, probably at Daadenning Creek, about the 1940s.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    }
+   ]
   },
   {
    "id": "P4",
@@ -3259,10 +3457,29 @@
      "text": "Probable sisters (Wilson children with a mother born Mary Howlett): Hazel May, born 1889 at Cunninghame, the old name of Lakes Entrance (11571/1889, father \"James\"); Alice Ruby, born 1890 at Morwell (34812/1890, father \"Robt Jas\"); Vera, born 1907 at Morwell (20836/1907, father \"Jas\"). INFERENCE: the father's name is written three ways, but the mother is the same each time.",
      "rating": "Probable",
      "src": "S11"
+    },
+    {
+     "text": "The FamilySearch tree gives her birth as 29 October 1895 at Genoa, her marriage to Frank as 7 March 1925, and her death as 27 February 1978. Her headstone reads \"Elsie Hall ... loved wife of Frank, beloved mother of John and Margaret\".",
+     "rating": "Probable",
+     "src": "S98"
     }
    ],
    "open": "When she left Lakes Entrance and how she met Frank Hall of Goorambat. The family thought one of Margaret's parents might be called Anne; the records name her mother Elsie.",
-   "dates": "1895-1978"
+   "dates": "1895-1978",
+   "photos": [
+    {
+     "f": "photos/FS_Elsie_Wilson_young.jpg",
+     "kind": "portrait",
+     "cap": "Elsie Wilson as a girl, before her marriage.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    },
+    {
+     "f": "photos/FS_Elsie_Wilson_portrait.jpg",
+     "kind": "portrait",
+     "cap": "Elsie Wilson, about the 1910s.",
+     "credit": "Family photograph shared on FamilySearch Memories; taken before 1955, out of copyright in Australia (S97)"
+    }
+   ]
   },
   {
    "id": "P109",
